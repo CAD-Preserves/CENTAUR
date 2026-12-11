@@ -1,0 +1,32 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "inspected_at": "2026-11-18T16:35:00Z",
+  "figures": [
+    {
+      "file": "fig1_upper_mississippi_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Crisp HU 07 vector sub-regions with Great Lakes shoreline and 40N/100W graticules; 7 separated badges mark Cahokia (18k), Zimmerman (1,8k), Dickson Mounds (1,1k), Bryan Fortified O... (950), Carcajou Point On... (850), Kathio (820), Oak Forest Longho... (800)."
+    },
+    {
+      "file": "fig2_upper_mississippi_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A captures American Bottom Cahokian spike to ~126k followed by sharp Vacant Quarter drop; Panel B shows aggregate peaking ~290k and ending near ~150k at 1600AD inside +/-8% envelope with zero scientific notation."
+    },
+    {
+      "file": "fig3_upper_mississippi_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A share area shows American Bottom falling from ~43% peak to ~16% by 1600AD; Panel B paired bars contrast 126k peak vs ~24k terminal alongside 86k and 82k upper basin bars."
+    },
+    {
+      "file": "fig4_upper_mississippi_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A log-log rank-size distribution (n=159, ticks 1/10/100 and 100/1k/10k with zero scientific notation) spans ~50 to Cahokia's 18k primate outlier; Panel B bars label Cahokia (18k), East St. Louis Mound... (5,2k), St. Louis Mound Group (2,6k) down to Oak Forest Longhouse... (800)."
+    }
+  ]
+}

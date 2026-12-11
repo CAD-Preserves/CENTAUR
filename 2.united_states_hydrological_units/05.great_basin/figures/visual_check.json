@@ -1,0 +1,32 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "inspected_at": "2026-11-18T16:35:00Z",
+  "figures": [
+    {
+      "file": "fig1_great_basin_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Three-part HU 16 Great Basin vector map framing Nevada sinks and Bonneville basin; 7 clean callouts mark Lovelock Big Mead... (1,2k), Fallon Carson Sin... (1,1k), Provo River Timpa... (1,1k), Nephi Mounds (1,1k), Pharo Village (1,1k), Backhoe Village (1,1k), Five Finger Ridge (1,1k)."
+    },
+    {
+      "file": "fig2_great_basin_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A tracks Lake Bonneville (~28,5k), Humboldt Sink (~24,2k), and Central Nevada (~12k) through 1300sAD trough and recovery; Panel B shows aggregate peaking ~64,3k and rebounding to ~60,5k at 1600AD with clean 10k-70k ticks and zero scientific notation."
+    },
+    {
+      "file": "fig3_great_basin_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A share bands stay balanced near 40%/40%/20% across 10000BC-1600AD; Panel B paired bars compare peak vs 1600AD terminal counts with 28,5k, 24,2k, and 12k European-decimal labels."
+    },
+    {
+      "file": "fig4_great_basin_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A rank-size scatter (n=146) descends smoothly from 1,2k to ~30; Panel B bars rank Lovelock Big Meadow... (1,2k), Fallon Carson Sink... (1,1k), Provo River... (1,1k) down to Lehi Jordan Outlet... (920)."
+    }
+  ]
+}

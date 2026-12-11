@@ -1,0 +1,32 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "inspected_at": "2026-11-18T16:35:00Z",
+  "figures": [
+    {
+      "file": "fig1_northern_cascadia_and_alaska_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Crisp 5-polygon vector map from Aleutians to Salish Sea; 7 non-overlapping callouts led by Keatley Creek (1,4k), Marpole (1,4k), Yuquot (1,2k), Laxgalts'ap (920), Karluk (820), Ipiutak (800), and Sitka (680) with 60N-40N/170W-120W graticules."
+    },
+    {
+      "file": "fig2_northern_cascadia_and_alaska_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Dual-panel trajectory 10000BC-1600AD with 4-sided spines; Panel A plots 5 sub-regions up to ~72k in Salish Sea (y-ticks 0-70k), Panel B plots aggregate total peaking ~182k (y-ticks 0-200k) with +/-8% envelope and bottom 2-row legend."
+    },
+    {
+      "file": "fig3_northern_cascadia_and_alaska_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A shows 0-100% stacked shares 10000BC-1600AD as Salish Sea grows from ~7% to ~40%; Panel B paired bars label peaks 72k, 46k, 28k, 24k, 12k across 0-90k ticks with clean bottom-right legend and no overlaps."
+    },
+    {
+      "file": "fig4_northern_cascadia_and_alaska_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A log-log rank-size scatter for n=225 settlements spanning 20 to 1,45k with plain human log ticks (1-100, 20-1k) and zero scientific notation; Panel B ranks top 15 sites from Marpole (1,4k) and Keatley Creek (1,4k) down to Ts'ishaa Capital (610) across 0-1,6k ticks."
+    }
+  ]
+}

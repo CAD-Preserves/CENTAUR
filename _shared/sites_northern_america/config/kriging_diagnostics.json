@@ -1,0 +1,670 @@
+{
+  "active_domestic_catchments": 2800,
+  "adm2_coverage_ratio": 0.6547,
+  "domestic_catchments": 4277,
+  "domestic_site_count_unique_sum": 275073.45000000024,
+  "generated_at_gmt0": "2026-12-07T23:28:45.224Z",
+  "kriged_raster_stats": {
+    "palaeoindian_early_archaic": {
+      "active_cells": 136937,
+      "filename": "01_palaeoindian_early_archaic_h1.png",
+      "max_value": 0.253056,
+      "mean_value": 0.020314,
+      "p50_value": 0.017377,
+      "p90_value": 0.037217,
+      "p99_value": 0.084403,
+      "valid_mask_cells": 551448
+    },
+    "middle_archaic": {
+      "active_cells": 154090,
+      "filename": "02_middle_archaic_h2.png",
+      "max_value": 0.555098,
+      "mean_value": 0.035189,
+      "p50_value": 0.027035,
+      "p90_value": 0.067567,
+      "p99_value": 0.164444,
+      "valid_mask_cells": 551448
+    },
+    "late_archaic": {
+      "active_cells": 168832,
+      "filename": "03_late_archaic_h3.png",
+      "max_value": 1.5065,
+      "mean_value": 0.060753,
+      "p50_value": 0.045038,
+      "p90_value": 0.128938,
+      "p99_value": 0.286403,
+      "valid_mask_cells": 551448
+    },
+    "early_woodland_formative": {
+      "active_cells": 169974,
+      "filename": "04_early_woodland_formative_h4.png",
+      "max_value": 5.450498,
+      "mean_value": 0.062584,
+      "p50_value": 0.04214,
+      "p90_value": 0.139362,
+      "p99_value": 0.343623,
+      "valid_mask_cells": 551448
+    },
+    "middle_woodland_hopewell": {
+      "active_cells": 172506,
+      "filename": "05_middle_woodland_hopewell_h5.png",
+      "max_value": 15.719995,
+      "mean_value": 0.13893,
+      "p50_value": 0.086894,
+      "p90_value": 0.318329,
+      "p99_value": 0.826877,
+      "valid_mask_cells": 551448
+    },
+    "late_woodland_dorset": {
+      "active_cells": 170421,
+      "filename": "06_late_woodland_dorset_h6.png",
+      "max_value": 22.017141,
+      "mean_value": 0.174183,
+      "p50_value": 0.106853,
+      "p90_value": 0.39994,
+      "p99_value": 1.10111,
+      "valid_mask_cells": 551448
+    },
+    "early_mississippian_pueblo_ii": {
+      "active_cells": 169311,
+      "filename": "07_early_mississippian_pueblo_ii_h7.png",
+      "max_value": 18.860506,
+      "mean_value": 0.243287,
+      "p50_value": 0.128467,
+      "p90_value": 0.586243,
+      "p99_value": 1.78002,
+      "valid_mask_cells": 551448
+    },
+    "middle_mississippian_pueblo_iii": {
+      "active_cells": 171434,
+      "filename": "08_middle_mississippian_pueblo_iii_h8.png",
+      "max_value": 19.891016,
+      "mean_value": 0.292915,
+      "p50_value": 0.145386,
+      "p90_value": 0.708486,
+      "p99_value": 2.259719,
+      "valid_mask_cells": 551448
+    },
+    "late_precontact_thule_oneota": {
+      "active_cells": 172812,
+      "filename": "09_late_precontact_thule_oneota_h9.png",
+      "max_value": 36.358128,
+      "mean_value": 0.316851,
+      "p50_value": 0.144149,
+      "p90_value": 0.770307,
+      "p99_value": 2.642695,
+      "valid_mask_cells": 551448
+    },
+    "protohistoric_contact_horizon": {
+      "active_cells": 172370,
+      "filename": "10_protohistoric_contact_horizon_h10.png",
+      "max_value": 21.146921,
+      "mean_value": 0.267805,
+      "p50_value": 0.115474,
+      "p90_value": 0.650867,
+      "p99_value": 2.329659,
+      "valid_mask_cells": 551448
+    }
+  },
+  "median_voronoi_radius_km": 29.61,
+  "p90_voronoi_radius_km": 35.92,
+  "raw_tau1_dimensionless": 1.5912,
+  "residual_kriging_wls_betas": {
+    "palaeoindian_early_archaic": {
+      "beta_0_hab": 0.3103,
+      "beta_1_nat": 0.0777,
+      "beta_2_eco": 0.0671,
+      "beta_3_fluvial": 0.1104,
+      "beta_4_coastal": 0.1119
+    },
+    "middle_archaic": {
+      "beta_0_hab": 0.2973,
+      "beta_1_nat": 0.0659,
+      "beta_2_eco": 0.061,
+      "beta_3_fluvial": 0.1059,
+      "beta_4_coastal": 0.1109
+    },
+    "late_archaic": {
+      "beta_0_hab": 0.2868,
+      "beta_1_nat": 0.0523,
+      "beta_2_eco": 0.0573,
+      "beta_3_fluvial": 0.1029,
+      "beta_4_coastal": 0.1103
+    },
+    "early_woodland_formative": {
+      "beta_0_hab": 0.2666,
+      "beta_1_nat": 0.0328,
+      "beta_2_eco": 0.047,
+      "beta_3_fluvial": 0.0972,
+      "beta_4_coastal": 0.1086
+    },
+    "middle_woodland_hopewell": {
+      "beta_0_hab": 0.2719,
+      "beta_1_nat": 0.0331,
+      "beta_2_eco": 0.0478,
+      "beta_3_fluvial": 0.0973,
+      "beta_4_coastal": 0.1092
+    },
+    "late_woodland_dorset": {
+      "beta_0_hab": 0.2552,
+      "beta_1_nat": 0.0159,
+      "beta_2_eco": 0.0392,
+      "beta_3_fluvial": 0.092,
+      "beta_4_coastal": 0.108
+    },
+    "early_mississippian_pueblo_ii": {
+      "beta_0_hab": 0.2538,
+      "beta_1_nat": 0.0119,
+      "beta_2_eco": 0.0353,
+      "beta_3_fluvial": 0.0916,
+      "beta_4_coastal": 0.1085
+    },
+    "middle_mississippian_pueblo_iii": {
+      "beta_0_hab": 0.234,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.0251,
+      "beta_3_fluvial": 0.0864,
+      "beta_4_coastal": 0.1075
+    },
+    "late_precontact_thule_oneota": {
+      "beta_0_hab": 0.217,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.0172,
+      "beta_3_fluvial": 0.0821,
+      "beta_4_coastal": 0.1068
+    },
+    "protohistoric_contact_horizon": {
+      "beta_0_hab": 0.199,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.0114,
+      "beta_3_fluvial": 0.0768,
+      "beta_4_coastal": 0.1058
+    }
+  },
+  "tau1_dimensionless": 1.35,
+  "tau2_dimensionless": 2.9025,
+  "urban_mask_applied": true,
+  "urban_mask_buffer_radius": 3,
+  "valid_cells": 551448,
+  "variogram_models": {
+    "palaeoindian_early_archaic": {
+      "c0_nugget": 0.000009,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 47.24,
+      "empirical_gammas": [
+        0.000032,
+        0.000032,
+        0.000199,
+        0.000198,
+        0.000212,
+        0.000214,
+        0.000219,
+        0.000221,
+        0.000224
+      ],
+      "empirical_u_lags": [
+        0.85,
+        1.4017,
+        1.8108,
+        2.5036,
+        3.5678,
+        4.9066,
+        6.7606,
+        9.3763,
+        12.7296
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.5957,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.3103,
+        "beta_1_nat": 0.0777,
+        "beta_2_eco": 0.0671,
+        "beta_3_fluvial": 0.1104,
+        "beta_4_coastal": 0.1119
+      },
+      "residual_r2": 0.9991,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "middle_archaic": {
+      "c0_nugget": 0.000016,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 47.75,
+      "empirical_gammas": [
+        0.000032,
+        0.000032,
+        0.000317,
+        0.000325,
+        0.000337,
+        0.000341,
+        0.000361,
+        0.000365,
+        0.000372
+      ],
+      "empirical_u_lags": [
+        0.85,
+        1.4017,
+        1.8108,
+        2.5036,
+        3.5678,
+        4.9066,
+        6.7606,
+        9.3763,
+        12.7296
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.6129,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.2973,
+        "beta_1_nat": 0.0659,
+        "beta_2_eco": 0.061,
+        "beta_3_fluvial": 0.1059,
+        "beta_4_coastal": 0.1109
+      },
+      "residual_r2": 0.9991,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "late_archaic": {
+      "c0_nugget": 0.000027,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 47.17,
+      "empirical_gammas": [
+        0.000084,
+        0.000084,
+        0.000488,
+        0.000494,
+        0.000515,
+        0.000524,
+        0.000548,
+        0.000562,
+        0.00057
+      ],
+      "empirical_u_lags": [
+        0.85,
+        1.4017,
+        1.8108,
+        2.5036,
+        3.5678,
+        4.9066,
+        6.7606,
+        9.3763,
+        12.7296
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.5931,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.2868,
+        "beta_1_nat": 0.0523,
+        "beta_2_eco": 0.0573,
+        "beta_3_fluvial": 0.1029,
+        "beta_4_coastal": 0.1103
+      },
+      "residual_r2": 0.9991,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "early_woodland_formative": {
+      "c0_nugget": 0.00003,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 46.56,
+      "empirical_gammas": [
+        0.000134,
+        0.000134,
+        0.000532,
+        0.000536,
+        0.000565,
+        0.00058,
+        0.000599,
+        0.000614,
+        0.000623
+      ],
+      "empirical_u_lags": [
+        0.85,
+        1.4017,
+        1.8108,
+        2.5036,
+        3.5678,
+        4.9066,
+        6.7606,
+        9.3763,
+        12.7296
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.5725,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.2666,
+        "beta_1_nat": 0.0328,
+        "beta_2_eco": 0.047,
+        "beta_3_fluvial": 0.0972,
+        "beta_4_coastal": 0.1086
+      },
+      "residual_r2": 0.9991,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "middle_woodland_hopewell": {
+      "c0_nugget": 0.000065,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 46.93,
+      "empirical_gammas": [
+        0.000305,
+        0.000305,
+        0.000982,
+        0.001057,
+        0.001121,
+        0.001168,
+        0.001245,
+        0.001328,
+        0.001383
+      ],
+      "empirical_u_lags": [
+        0.85,
+        1.4017,
+        1.8108,
+        2.5036,
+        3.5678,
+        4.9066,
+        6.7606,
+        9.3763,
+        12.7296
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.5852,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.2719,
+        "beta_1_nat": 0.0331,
+        "beta_2_eco": 0.0478,
+        "beta_3_fluvial": 0.0973,
+        "beta_4_coastal": 0.1092
+      },
+      "residual_r2": 0.9992,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "late_woodland_dorset": {
+      "c0_nugget": 0.000077,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 46.89,
+      "empirical_gammas": [
+        0.000376,
+        0.000376,
+        0.001125,
+        0.001234,
+        0.001294,
+        0.001373,
+        0.001453,
+        0.00157,
+        0.001632
+      ],
+      "empirical_u_lags": [
+        0.85,
+        1.4017,
+        1.8108,
+        2.5036,
+        3.5678,
+        4.9066,
+        6.7606,
+        9.3763,
+        12.7296
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.5837,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.2552,
+        "beta_1_nat": 0.0159,
+        "beta_2_eco": 0.0392,
+        "beta_3_fluvial": 0.092,
+        "beta_4_coastal": 0.108
+      },
+      "residual_r2": 0.9992,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "early_mississippian_pueblo_ii": {
+      "c0_nugget": 0.000102,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 46.2,
+      "empirical_gammas": [
+        0.00072,
+        0.00072,
+        0.001587,
+        0.001772,
+        0.001916,
+        0.002054,
+        0.002163,
+        0.002307,
+        0.0024
+      ],
+      "empirical_u_lags": [
+        0.85,
+        1.4017,
+        1.8108,
+        2.5036,
+        3.5678,
+        4.9066,
+        6.7606,
+        9.3763,
+        12.7296
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.5603,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.2538,
+        "beta_1_nat": 0.0119,
+        "beta_2_eco": 0.0353,
+        "beta_3_fluvial": 0.0916,
+        "beta_4_coastal": 0.1085
+      },
+      "residual_r2": 0.9992,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "middle_mississippian_pueblo_iii": {
+      "c0_nugget": 0.000125,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 47.13,
+      "empirical_gammas": [
+        0.000845,
+        0.000845,
+        0.001993,
+        0.002326,
+        0.0025,
+        0.002699,
+        0.002803,
+        0.002978,
+        0.00312
+      ],
+      "empirical_u_lags": [
+        0.85,
+        1.4017,
+        1.8108,
+        2.5036,
+        3.5678,
+        4.9066,
+        6.7606,
+        9.3763,
+        12.7296
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.5918,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.234,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.0251,
+        "beta_3_fluvial": 0.0864,
+        "beta_4_coastal": 0.1075
+      },
+      "residual_r2": 0.9992,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "late_precontact_thule_oneota": {
+      "c0_nugget": 0.000139,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 46.71,
+      "empirical_gammas": [
+        0.00102,
+        0.00102,
+        0.002321,
+        0.00265,
+        0.002872,
+        0.003096,
+        0.003201,
+        0.003376,
+        0.003546
+      ],
+      "empirical_u_lags": [
+        0.85,
+        1.4017,
+        1.8108,
+        2.5036,
+        3.5678,
+        4.9066,
+        6.7606,
+        9.3763,
+        12.7296
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.5775,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.217,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.0172,
+        "beta_3_fluvial": 0.0821,
+        "beta_4_coastal": 0.1068
+      },
+      "residual_r2": 0.9992,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "protohistoric_contact_horizon": {
+      "c0_nugget": 0.000122,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 47.83,
+      "empirical_gammas": [
+        0.00056,
+        0.00056,
+        0.001979,
+        0.002246,
+        0.002386,
+        0.002556,
+        0.002614,
+        0.002782,
+        0.002922
+      ],
+      "empirical_u_lags": [
+        0.85,
+        1.4017,
+        1.8108,
+        2.5036,
+        3.5678,
+        4.9066,
+        6.7606,
+        9.3763,
+        12.7296
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.6153,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.199,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.0114,
+        "beta_3_fluvial": 0.0768,
+        "beta_4_coastal": 0.1058
+      },
+      "residual_r2": 0.9992,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    }
+  },
+  "wls_covariates_active": true,
+  "arch_crowd_share": 0,
+  "arch_regional_share": 0.8038,
+  "jurisdiction_arch_coverage": {
+    "united_states": {
+      "catchments": 2970,
+      "crowd_share": 0,
+      "primary_sites": 165143,
+      "regional_sites": 165143,
+      "registers": [
+        "Kelly & Robinson (2021/2025) L48",
+        "SWSN CriticalScales",
+        "VEP II Mesa Verde",
+        "Texas RCD3",
+        "NPS NRHP",
+        "Milner (2023)"
+      ],
+      "total_sites": 205454
+    },
+    "canada": {
+      "catchments": 955,
+      "crowd_share": 0,
+      "primary_sites": 43062,
+      "regional_sites": 43062,
+      "registers": [
+        "CARD Canadian Archaeological Radiocarbon Database",
+        "CENTAUR Regional Gazetteers",
+        "c14bazAAR"
+      ],
+      "total_sites": 53573
+    },
+    "alaska_hawaii_territories": {
+      "catchments": 352,
+      "crowd_share": 0,
+      "primary_sites": 26692,
+      "regional_sites": 26692,
+      "registers": [
+        "AHRS Alaska",
+        "CARD",
+        "Hawaii State GIS & Dye LKFS (paired sites_hawaii_polynesia)"
+      ],
+      "total_sites": 28162
+    },
+    "greenland": {
+      "catchments": 156,
+      "crowd_share": 0,
+      "primary_sites": 7068,
+      "regional_sites": 7068,
+      "registers": [
+        "NKA Greenland National Museum Nunniffiit"
+      ],
+      "total_sites": 10071
+    }
+  },
+  "source_provenance_breakdown": {
+    "crowd_share": 0,
+    "global_c14_share": 0.1962,
+    "regional_share": 0.8038
+  }
+}

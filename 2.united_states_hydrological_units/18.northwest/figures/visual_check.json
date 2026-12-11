@@ -1,0 +1,32 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "inspected_at": "2026-11-18T16:35:00Z",
+  "figures": [
+    {
+      "file": "fig1_northwest_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Four Columbia-Puget-Snake polygons with 120°W graticule and 7 non-overlapping callouts including Bellingham Whatco... (1,4k), Five Mile Rapids-... (1,6k), and Lapwai Council Ca... (1,8k)."
+    },
+    {
+      "file": "fig2_northwest_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A shows four rising curves spanning 23,5k-81k at 1600AD; Panel B aggregate exceeds 200k inside +/-8% uncertainty band with red endpoint marker; crisp 4-item legend below."
+    },
+    {
+      "file": "fig3_northwest_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A stacked area charts four watershed shares from 10000BC to 1600AD; Panel B horizontal bars label 81k, 56k, 49k, and 23,5k cleanly clear of bottom-right legend."
+    },
+    {
+      "file": "fig4_northwest_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A rank-size plot spans n=198 sites from 1,8k downward; Panel B ranks Oregon City Falls... (1,8k) through Ozette (1,1k) cleanly along x-ticks up to 2k."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "aligned_plates": [],
+  "approved_at": "2026-12-03T18:47:08.930Z",
+  "auditor_conv_id": "e2e0ebd5-85b2-4b38-9d00-b54203fe779e",
+  "auditor_role": "viscount_subadmin_auditor",
+  "inspected_blind_overlays": [],
+  "inspected_overlay_pngs": [],
+  "inspected_visual_pngs": [
+    {
+      "file": "centaur_qa_1600.png",
+      "notes": "Inspected 1600 QA PNG (1804x1349): Nuevo México (1598), Spanish Florida (1565), 17 Hawaiian mokupuni/moku, and Tutuila-Manu'a inset render cleanly (20 units, pop=516,600) with unadministered interior at uid=0."
+    },
+    {
+      "file": "centaur_qa_1700.png",
+      "notes": "Inspected 1700 QA PNG (2005x1011): Rupert's Land (HBC) cleanly trimmed to HydroBASINS Hudson/James Bay drainage (64,375 px) leaving High Arctic at uid=0; colonial counties, French Louisiana, New Mexico, and Hawaii inset clear."
+    },
+    {
+      "file": "centaur_qa_1730.png",
+      "notes": "Inspected 1730 QA PNG (2005x1029): West Greenland Danish missions follow organic HydroBASINS Level-4 fjord divide with zero straight cut; Lower/Upper Louisiana, Canada, and Rupert's Land fill cleanly."
+    },
+    {
+      "file": "centaur_qa_1780.png",
+      "notes": "Inspected 1780 QA PNG (2007x961): Colonial US counties, Virginia/Illinois County western claims, Province of Quebec, and West Greenland missions render cleanly without box cuts or interior ocean holes."
+    },
+    {
+      "file": "centaur_qa_1790.png",
+      "notes": "Inspected 1790 QA PNG (2002x961): US Census 1790 counties + Northwest Terr., Quebec (1783-1791), Spanish Louisiana, and Greenland Inspectorates (historical parallel flagged) render crisply with zero survey wobble."
+    },
+    {
+      "file": "centaur_qa_1800.png",
+      "notes": "Inspected 1800 QA PNG (2002x961): US Census 1800 (559 units, pop=6,468,275), Lower/Upper Canada Northern Shield, The Californias clipped cleanly at CENTAUR southern border, and non-overlapping Islands insets."
+    },
+    {
+      "file": "centaur_qa_1850.png",
+      "notes": "Inspected 1850 QA PNG (2003x936): US Census 1850 (1,831 units, pop=25,822,584) with Deseret (UT) outer remainder, New Mexico, California, Oregon, and Borealis 1851 Canadian CDs + Rupert's Land cleanly rendered."
+    },
+    {
+      "file": "centaur_qa_1890.png",
+      "notes": "Inspected 1890 QA PNG (2005x892): Oklahoma Terr. reservation Indians (13,167) + 8 OK counties + Indian Terr. (180,182), 7 Alaska Census districts, and UNI-CEN 1891 Canadian CDs render with zero holes or wobble."
+    },
+    {
+      "file": "centaur_qa_1930.png",
+      "notes": "Inspected 1930 QA PNG (2005x886): 3,309 enumerated units (null=0, pop=133,891,405) across US counties, UNI-CEN 1931 Canadian CDs, 24 Newfoundland districts + Labrador, and Greenland Inspectorates."
+    },
+    {
+      "file": "centaur_qa_2026.png",
+      "notes": "Inspected 2026 QA PNG (2005x886): All 3,400 units enumerated (null=0, pop=385,451,262) across CB2024 US counties/CT planning regions, StatCan 2021/2026 CDs, geoBoundaries GRL ADM1, SPM, and American Samoa."
+    }
+  ],
+  "plate_audits": [],
+  "plate_manifest": "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/plate_manifest.json5",
+  "region": "CENTAUR",
+  "round": 1,
+  "schema_version": "8.0_harbinger_vlm",
+  "status": "APPROVED",
+  "traced_overlays": [],
+  "verified_by_separate_auditor": true,
+  "worker_conv_id": "b77a4612-bfa6-462a-bb61-fe13d3c3f93d",
+  "worker_role": "viscount_subadmin_worker"
+}

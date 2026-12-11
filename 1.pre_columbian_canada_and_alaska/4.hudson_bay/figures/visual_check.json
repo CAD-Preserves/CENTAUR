@@ -1,0 +1,32 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "inspected_at": "2026-11-18T16:35:00Z",
+  "figures": [
+    {
+      "file": "fig1_hudson_bay_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Clean vector polygons ring Hudson and James bays in purple, green, and pink; 7 non-overlapping callouts mark Norway House Play... (620), Southern Indian L... (550), Garden Hill Islan... (530), Split Lake Cree C... (510), Tuvaaluk Longhous... (480), Nelson House Nisi... (470), and Kitchenuhmaykoosi... (460) inside bounds."
+    },
+    {
+      "file": "fig2_hudson_bay_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A tracks 3 sub-regions 10000BC-1600AD emerging around 7500BC to ~10,5k, ~8k, and ~4,5k (y-ticks 0-10k); Panel B aggregate line reaches ~23k inside +/-8% band (y-ticks 0-25k) with clean 4-sided spines and centred bottom legend."
+    },
+    {
+      "file": "fig3_hudson_bay_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A area share evolution emerges after 8000BC deglaciation and stabilises near 46%/34%/20% by 1600AD; Panel B paired bars label sub-regional peaks 10,5k, 8k, and 4,5k across 0-12k ticks with European decimal notation."
+    },
+    {
+      "file": "fig4_hudson_bay_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A log-log rank-size plot covers n=130 sites using plain human ticks (1-100, 100-500) and zero scientific notation; Panel B ranks top 15 settlements from Norway House... (620) and Southern Indian Lake... (550) down to Webequie Winisk Lake... (410) with crisp x-ticks 0-700."
+    }
+  ]
+}

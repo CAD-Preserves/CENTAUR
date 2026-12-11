@@ -1,0 +1,6269 @@
+{
+  "Aappalaartukajik-Greenland": {
+    "name": "Aappalaartukajik",
+    "other_names": [
+      "Nunniffiit Independence I",
+      "Nunniffiit Saqqaq",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      70.625,
+      -23.70833
+    ],
+    "country": "Greenland",
+    "key": "Aappalaartukajik-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "-2400": 6,
+      "-2200": 3,
+      "-2000": 8,
+      "-1700": 5,
+      "-1500": 3,
+      "-900": 3,
+      "1200": 4,
+      "1350": 9,
+      "1500": 12,
+      "1600": 11
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Aasivissuit-Greenland": {
+    "name": "Aasivissuit",
+    "other_names": [
+      "Arnangarnup Qoorua",
+      "Sisimiut Inland"
+    ],
+    "coords": [
+      67.075,
+      -51.1167
+    ],
+    "country": "Greenland",
+    "key": "Aasivissuit-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-1500": 17,
+      "1": 28,
+      "1300": 49,
+      "1600": 62
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Abverdjar-Canada": {
+    "name": "Abverdjar",
+    "other_names": [
+      "Avvajja",
+      "Igloolik North",
+      "NiHg-1"
+    ],
+    "coords": [
+      69.20833,
+      -81.70833
+    ],
+    "country": "Canada",
+    "key": "Abverdjar-Canada",
+    "region_id": "ncan_western_central_arctic",
+    "region": "ncan_western_central_arctic",
+    "population": {
+      "-1000": 75,
+      "0": 140,
+      "600": 210,
+      "1100": 160
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Akernernaq-Greenland": {
+    "name": "Akernernaq",
+    "other_names": [
+      "Nunniffiit Saqqaq",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      66.04167,
+      -38.04167
+    ],
+    "country": "Greenland",
+    "key": "Akernernaq-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "-2200": 3,
+      "-1500": 5,
+      "-900": 3,
+      "1200": 8,
+      "1350": 18,
+      "1500": 24,
+      "1600": 22
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Akitseq-Greenland": {
+    "name": "Akitseq",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      65.125,
+      -40.125
+    ],
+    "country": "Greenland",
+    "key": "Akitseq-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "1200": 3,
+      "1350": 8,
+      "1500": 10,
+      "1600": 9
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Alangoq-Greenland": {
+    "name": "Alangoq",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      63.04167,
+      -41.625
+    ],
+    "country": "Greenland",
+    "key": "Alangoq-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1200": 4,
+      "1350": 8,
+      "1500": 11,
+      "1600": 10
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Alarnerk Ridge Metropolis-Nunavut": {
+    "name": "Alarnerk Ridge Metropolis",
+    "other_names": [
+      "Alarnerk Prehistoric City"
+    ],
+    "coords": [
+      69.3167,
+      -82.3333
+    ],
+    "country": "Nunavut",
+    "key": "Alarnerk Ridge Metropolis-Nunavut",
+    "region_id": "ncan_western_central_arctic",
+    "region": "ncan_western_central_arctic",
+    "population": {
+      "-500": 220,
+      "400": 480,
+      "1000": 720,
+      "1400": 650
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Alarnerk-Canada": {
+    "name": "Alarnerk",
+    "other_names": [
+      "Igloolik Mainland",
+      "Melville Peninsula",
+      "NhHd-1"
+    ],
+    "coords": [
+      69.1833,
+      -82.0667
+    ],
+    "country": "Canada",
+    "key": "Alarnerk-Canada",
+    "region_id": "ncan_western_central_arctic",
+    "region": "ncan_western_central_arctic",
+    "population": {
+      "-1500": 95,
+      "-500": 190,
+      "200": 320,
+      "900": 380
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Anavik-Greenland": {
+    "name": "Anavik",
+    "other_names": [
+      "Ujarassuit",
+      "Nuup Kangerlua Western Settlement",
+      "V7"
+    ],
+    "coords": [
+      64.8333,
+      -50.15
+    ],
+    "country": "Greenland",
+    "key": "Anavik-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1050": 15,
+      "1200": 31,
+      "1340": 18
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Anders Olsens Sund-Greenland": {
+    "name": "Anders Olsens Sund",
+    "other_names": [
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Saqqaq",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      66.44367,
+      -53.6661
+    ],
+    "country": "Greenland",
+    "key": "Anders Olsens Sund-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2200": 4,
+      "-1500": 7,
+      "-900": 3,
+      "-400": 4,
+      "1": 8,
+      "350": 5,
+      "1200": 12,
+      "1350": 20,
+      "1500": 26,
+      "1600": 25
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Annertusoq-Greenland": {
+    "name": "Annertusoq",
+    "other_names": [
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Saqqaq",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      68.5543,
+      -52.0116
+    ],
+    "country": "Greenland",
+    "key": "Annertusoq-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2200": 7,
+      "-1500": 13,
+      "-900": 6,
+      "-400": 8,
+      "1": 14,
+      "350": 10,
+      "1200": 20,
+      "1350": 34,
+      "1500": 44,
+      "1600": 42
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Appat Kangilliit-Greenland": {
+    "name": "Appat Kangilliit",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      76.0917,
+      -68.3333
+    ],
+    "country": "Greenland",
+    "key": "Appat Kangilliit-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1200": 13,
+      "1350": 16,
+      "1500": 19,
+      "1600": 16
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Arsuk (Middle Settlement M4)-Greenland": {
+    "name": "Arsuk (Middle Settlement M4)",
+    "other_names": [
+      "Arsuk Fjord",
+      "M4"
+    ],
+    "coords": [
+      61.175,
+      -48.4417
+    ],
+    "country": "Greenland",
+    "key": "Arsuk (Middle Settlement M4)-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1100": 6,
+      "1250": 12,
+      "1360": 7
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Asorutit-Greenland": {
+    "name": "Asorutit",
+    "other_names": [
+      "Nunniffiit Norse",
+      "Nunniffiit Saqqaq",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      61.04167,
+      -46.20833
+    ],
+    "country": "Greenland",
+    "key": "Asorutit-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2200": 8,
+      "-1500": 15,
+      "-900": 7,
+      "1000": 20,
+      "1150": 43,
+      "1200": 28,
+      "1250": 45,
+      "1340": 33,
+      "1350": 47,
+      "1410": 15,
+      "1500": 60,
+      "1600": 57
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Asummiut-Greenland": {
+    "name": "Asummiut",
+    "other_names": [
+      "Sisimiut Coast",
+      "Holsteinsborg"
+    ],
+    "coords": [
+      66.95,
+      -53.6833
+    ],
+    "country": "Greenland",
+    "key": "Asummiut-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-1000": 19,
+      "500": 34,
+      "1400": 64,
+      "1600": 78
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Austmannadal (V53d)-Greenland": {
+    "name": "Austmannadal (V53d)",
+    "other_names": [
+      "Austmannadalen",
+      "Western Settlement Inland",
+      "V53d"
+    ],
+    "coords": [
+      64.2,
+      -49.75
+    ],
+    "country": "Greenland",
+    "key": "Austmannadal (V53d)-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1050": 7,
+      "1200": 13,
+      "1340": 6
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Avaqqat-Greenland": {
+    "name": "Avaqqat",
+    "other_names": [
+      "Nunniffiit Norse",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      61.30079,
+      -42.69318
+    ],
+    "country": "Greenland",
+    "key": "Avaqqat-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1000": 3,
+      "1150": 6,
+      "1200": 4,
+      "1250": 7,
+      "1340": 5,
+      "1350": 8,
+      "1410": 3,
+      "1500": 10,
+      "1600": 10
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Avvaq Winter Settlement-Northwest Territories": {
+    "name": "Avvaq Winter Settlement",
+    "other_names": [
+      "Avvaq Inuvialuit Town"
+    ],
+    "coords": [
+      69.2167,
+      -134.4
+    ],
+    "country": "Northwest Territories",
+    "key": "Avvaq Winter Settlement-Northwest Territories",
+    "region_id": "ncan_western_central_arctic",
+    "region": "ncan_western_central_arctic",
+    "population": {
+      "1350": 140,
+      "1480": 280,
+      "1580": 320
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Balkonen-Greenland": {
+    "name": "Balkonen",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      61.36944,
+      -45.2
+    ],
+    "country": "Greenland",
+    "key": "Balkonen-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1200": 12,
+      "1350": 20,
+      "1500": 25,
+      "1600": 24
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Bell Ekalluk Settlement-Nunavut": {
+    "name": "Bell Ekalluk Settlement",
+    "other_names": [
+      "Ekalluk River Dorset/Thule Town"
+    ],
+    "coords": [
+      69.4,
+      -106.2
+    ],
+    "country": "Nunavut",
+    "key": "Bell Ekalluk Settlement-Nunavut",
+    "region_id": "ncan_western_central_arctic",
+    "region": "ncan_western_central_arctic",
+    "population": {
+      "200": 90,
+      "800": 180,
+      "1300": 250
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Bellevue-Greenland": {
+    "name": "Bellevue",
+    "other_names": [
+      "Nunniffiit Independence I",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      81.72197,
+      -59.44983
+    ],
+    "country": "Greenland",
+    "key": "Bellevue-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2400": 3,
+      "-2000": 4,
+      "-1700": 3,
+      "1200": 5,
+      "1350": 6,
+      "1500": 7,
+      "1600": 6
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Black Lake Subarctic Town-Saskatchewan": {
+    "name": "Black Lake Subarctic Town",
+    "other_names": [
+      "Athabasca Taltheilei Village"
+    ],
+    "coords": [
+      59.1167,
+      -105.6
+    ],
+    "country": "Saskatchewan",
+    "key": "Black Lake Subarctic Town-Saskatchewan",
+    "region_id": "ncan_mackenzie_dene_subarctic",
+    "region": "ncan_mackenzie_dene_subarctic",
+    "population": {
+      "400": 70,
+      "1000": 180,
+      "1450": 240
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Blanknæs-Greenland": {
+    "name": "Blanknæs",
+    "other_names": [
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Independence I",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      82.2131,
+      -36.0182
+    ],
+    "country": "Greenland",
+    "key": "Blanknæs-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "-2400": 3,
+      "-2000": 5,
+      "-1700": 3,
+      "-400": 3,
+      "1": 3,
+      "350": 3,
+      "1200": 5,
+      "1350": 6,
+      "1500": 7,
+      "1600": 6
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Bloody Falls-Canada": {
+    "name": "Bloody Falls",
+    "other_names": [
+      "Kugluk",
+      "Coppermine River",
+      "MkPk-3"
+    ],
+    "coords": [
+      67.7417,
+      -115.3667
+    ],
+    "country": "Canada",
+    "key": "Bloody Falls-Canada",
+    "region_id": "ncan_western_central_arctic",
+    "region": "ncan_western_central_arctic",
+    "population": {
+      "-1500": 55,
+      "0": 95,
+      "1000": 140,
+      "1500": 180
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Blæsedalen-Greenland": {
+    "name": "Blæsedalen",
+    "other_names": [
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Independence I",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      74.29167,
+      -20.04167
+    ],
+    "country": "Greenland",
+    "key": "Blæsedalen-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "-2400": 5,
+      "-2000": 8,
+      "-1700": 4,
+      "-400": 3,
+      "1": 4,
+      "350": 3,
+      "1200": 8,
+      "1350": 10,
+      "1500": 12,
+      "1600": 10
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Brattahlid-Greenland": {
+    "name": "Brattahlid",
+    "other_names": [
+      "Brattahlíð",
+      "Qassiarsuk",
+      "Erik the Red's Farm",
+      "E29a",
+      "Brattahlid, Sydgârden.",
+      "Nunniffiit Norse",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      61.1486,
+      -45.5153
+    ],
+    "country": "Greenland",
+    "key": "Brattahlid-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "985": 24,
+      "1000": 16,
+      "1100": 54,
+      "1150": 34,
+      "1200": 19,
+      "1250": 68,
+      "1340": 26,
+      "1350": 32,
+      "1400": 32,
+      "1410": 12,
+      "1500": 41,
+      "1600": 39
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Brooman Point-Canada": {
+    "name": "Brooman Point",
+    "other_names": [
+      "Bathurst Island East",
+      "QiLd-1"
+    ],
+    "coords": [
+      75.45833,
+      -97.45833
+    ],
+    "country": "Canada",
+    "key": "Brooman Point-Canada",
+    "region_id": "ncan_eastern_high_arctic_baffin",
+    "region": "ncan_eastern_high_arctic_baffin",
+    "population": {
+      "700": 85,
+      "1050": 160,
+      "1250": 190
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Button Point Settlement-Nunavut": {
+    "name": "Button Point Settlement",
+    "other_names": [
+      "Bylot Island Dorset Town"
+    ],
+    "coords": [
+      72.875,
+      -76.45833
+    ],
+    "country": "Nunavut",
+    "key": "Button Point Settlement-Nunavut",
+    "region_id": "ncan_eastern_high_arctic_baffin",
+    "region": "ncan_eastern_high_arctic_baffin",
+    "population": {
+      "400": 100,
+      "800": 220,
+      "1150": 180
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Button Point-Canada": {
+    "name": "Button Point",
+    "other_names": [
+      "Bylot Island",
+      "Mittimatalik East",
+      "PfFm-1"
+    ],
+    "coords": [
+      72.875,
+      -76.20833
+    ],
+    "country": "Canada",
+    "key": "Button Point-Canada",
+    "region_id": "ncan_eastern_high_arctic_baffin",
+    "region": "ncan_eastern_high_arctic_baffin",
+    "population": {
+      "0": 75,
+      "700": 140,
+      "1300": 210
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "C. Drost Ø-Greenland": {
+    "name": "C. Drost Ø",
+    "other_names": [
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      77.70833,
+      -20.45833
+    ],
+    "country": "Greenland",
+    "key": "C. Drost Ø-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "-400": 3,
+      "1": 3,
+      "350": 3,
+      "1200": 4,
+      "1350": 5,
+      "1500": 5,
+      "1600": 5
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Cache Point Town-Northwest Territories": {
+    "name": "Cache Point Town",
+    "other_names": [
+      "Cache Point Inuvialuit Village"
+    ],
+    "coords": [
+      68.8667,
+      -136.2333
+    ],
+    "country": "Northwest Territories",
+    "key": "Cache Point Town-Northwest Territories",
+    "region_id": "ncan_mackenzie_dene_subarctic",
+    "region": "ncan_mackenzie_dene_subarctic",
+    "population": {
+      "1200": 110,
+      "1380": 240,
+      "1500": 290
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Cache Point-Canada": {
+    "name": "Cache Point",
+    "other_names": [
+      "Richards Island East Channel",
+      "NhTs-2"
+    ],
+    "coords": [
+      69.1167,
+      -134.2333
+    ],
+    "country": "Canada",
+    "key": "Cache Point-Canada",
+    "region_id": "ncan_western_central_arctic",
+    "region": "ncan_western_central_arctic",
+    "population": {
+      "1200": 140,
+      "1350": 260,
+      "1500": 220
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Cape Garry Whalebone Town-Nunavut": {
+    "name": "Cape Garry Whalebone Town",
+    "other_names": [
+      "Cape Garry Settlement"
+    ],
+    "coords": [
+      72.4833,
+      -93.6167
+    ],
+    "country": "Nunavut",
+    "key": "Cape Garry Whalebone Town-Nunavut",
+    "region_id": "ncan_eastern_high_arctic_baffin",
+    "region": "ncan_eastern_high_arctic_baffin",
+    "population": {
+      "1200": 110,
+      "1350": 240,
+      "1450": 220
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Clachan Settlement-Nunavut": {
+    "name": "Clachan Settlement",
+    "other_names": [
+      "Coronation Gulf Town"
+    ],
+    "coords": [
+      67.79167,
+      -115.125
+    ],
+    "country": "Nunavut",
+    "key": "Clachan Settlement-Nunavut",
+    "region_id": "ncan_western_central_arctic",
+    "region": "ncan_western_central_arctic",
+    "population": {
+      "1200": 70,
+      "1400": 170,
+      "1520": 190
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Clachan-Canada": {
+    "name": "Clachan",
+    "other_names": [
+      "Coronation Gulf",
+      "NaPi-2"
+    ],
+    "coords": [
+      68.1833,
+      -115.6
+    ],
+    "country": "Canada",
+    "key": "Clachan-Canada",
+    "region_id": "ncan_western_central_arctic",
+    "region": "ncan_western_central_arctic",
+    "population": {
+      "1200": 120,
+      "1400": 210,
+      "1550": 240
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Clavering Island (Dodemandsbugten)-Greenland": {
+    "name": "Clavering Island (Dodemandsbugten)",
+    "other_names": [
+      "Dødemandsbugten",
+      "Northeast Greenland",
+      "Store Finsch Ø",
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Independence I",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      74.20833,
+      -20.875
+    ],
+    "country": "Greenland",
+    "key": "Clavering Island (Dodemandsbugten)-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "-2400": 6,
+      "-2000": 9,
+      "-1700": 5,
+      "-400": 3,
+      "1": 4,
+      "350": 3,
+      "1200": 8,
+      "1350": 10,
+      "1400": 29,
+      "1500": 12,
+      "1550": 47,
+      "1600": 54
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Colville Lake Dene Village-Northwest Territories": {
+    "name": "Colville Lake Dene Village",
+    "other_names": [
+      "M&M Colville Lake Site"
+    ],
+    "coords": [
+      67.0333,
+      -126.1167
+    ],
+    "country": "Northwest Territories",
+    "key": "Colville Lake Dene Village-Northwest Territories",
+    "region_id": "ncan_mackenzie_dene_subarctic",
+    "region": "ncan_mackenzie_dene_subarctic",
+    "population": {
+      "200": 60,
+      "800": 140,
+      "1350": 210
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Comer's Midden-Greenland": {
+    "name": "Comer's Midden",
+    "other_names": [
+      "Uummannaq Pituffik",
+      "Thule Harbor",
+      "North Star Bay"
+    ],
+    "coords": [
+      76.5667,
+      -68.8333
+    ],
+    "country": "Greenland",
+    "key": "Comer's Midden-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1200": 52,
+      "1400": 88,
+      "1600": 104
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Creswell Bay Whalebone Metropolis-Nunavut": {
+    "name": "Creswell Bay Whalebone Metropolis",
+    "other_names": [
+      "Creswell Bay Thule Village"
+    ],
+    "coords": [
+      72.79167,
+      -93.625
+    ],
+    "country": "Nunavut",
+    "key": "Creswell Bay Whalebone Metropolis-Nunavut",
+    "region_id": "ncan_eastern_high_arctic_baffin",
+    "region": "ncan_eastern_high_arctic_baffin",
+    "population": {
+      "1180": 160,
+      "1320": 380,
+      "1450": 420
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Cumberland Sound (Kekerten)-Canada": {
+    "name": "Cumberland Sound (Kekerten)",
+    "other_names": [
+      "Qikiqtan",
+      "Pangnirtung",
+      "LlDj-1"
+    ],
+    "coords": [
+      66.04167,
+      -65.79167
+    ],
+    "country": "Canada",
+    "key": "Cumberland Sound (Kekerten)-Canada",
+    "region_id": "ncan_eastern_high_arctic_baffin",
+    "region": "ncan_eastern_high_arctic_baffin",
+    "population": {
+      "1200": 130,
+      "1400": 240,
+      "1600": 310
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Deblicquy-Canada": {
+    "name": "Deblicquy",
+    "other_names": [
+      "Bathurst Island North",
+      "QiLe-1"
+    ],
+    "coords": [
+      75.4333,
+      -97.9
+    ],
+    "country": "Canada",
+    "key": "Deblicquy-Canada",
+    "region_id": "ncan_eastern_high_arctic_baffin",
+    "region": "ncan_eastern_high_arctic_baffin",
+    "population": {
+      "1150": 80,
+      "1300": 140,
+      "1450": 110
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Deline (Great Bear Lake)-Canada": {
+    "name": "Deline (Great Bear Lake)",
+    "other_names": [
+      "Keith Arm",
+      "Sahtu Fishery",
+      "MjRh-1",
+      "Deline-Great Bear"
+    ],
+    "coords": [
+      65.1897,
+      -123.4189
+    ],
+    "country": "Canada",
+    "key": "Deline (Great Bear Lake)-Canada",
+    "region_id": "ncan_mackenzie_dene_subarctic",
+    "region": "ncan_mackenzie_dene_subarctic",
+    "population": {
+      "-2000": 75,
+      "0": 140,
+      "1000": 210,
+      "1500": 260
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Depothavnen-Greenland": {
+    "name": "Depothavnen",
+    "other_names": [
+      "Nunniffiit Saqqaq",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      67.48631,
+      -53.6531
+    ],
+    "country": "Greenland",
+    "key": "Depothavnen-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2200": 6,
+      "-1500": 10,
+      "-900": 5,
+      "1200": 16,
+      "1350": 26,
+      "1500": 34,
+      "1600": 32
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Drømmebugten-Greenland": {
+    "name": "Drømmebugten",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      72.18423,
+      -22.65777
+    ],
+    "country": "Greenland",
+    "key": "Drømmebugten-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "1200": 3,
+      "1350": 7,
+      "1500": 9,
+      "1600": 9
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Dyrnes-Greenland": {
+    "name": "Dyrnes",
+    "other_names": [
+      "Dýrnes",
+      "Narsaq Parish Farm",
+      "E17a"
+    ],
+    "coords": [
+      61.04167,
+      -46.04167
+    ],
+    "country": "Greenland",
+    "key": "Dyrnes-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1000": 13,
+      "1200": 27,
+      "1380": 17
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Einarsfjordur-Greenland": {
+    "name": "Einarsfjordur",
+    "other_names": [
+      "Einarsfjörður",
+      "Igalikup Kangerlua",
+      "E59"
+    ],
+    "coords": [
+      60.9333,
+      -45.4667
+    ],
+    "country": "Greenland",
+    "key": "Einarsfjordur-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1000": 12,
+      "1200": 25,
+      "1380": 15
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Ekalluk River (Bell Site)-Canada": {
+    "name": "Ekalluk River (Bell Site)",
+    "other_names": [
+      "Iqaluktuuq",
+      "Cambridge Bay",
+      "NiNg-2",
+      "Buchanan Site",
+      "Ekalluk River North",
+      "NiNg-1"
+    ],
+    "coords": [
+      69.3917,
+      -106.2667
+    ],
+    "country": "Canada",
+    "key": "Ekalluk River (Bell Site)-Canada",
+    "region_id": "ncan_western_central_arctic",
+    "region": "ncan_western_central_arctic",
+    "population": {
+      "-1500": 65,
+      "-1200": 55,
+      "0": 130,
+      "800": 140,
+      "1000": 210,
+      "1500": 260
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Ella Island (Kap Oswald)-Greenland": {
+    "name": "Ella Island (Kap Oswald)",
+    "other_names": [
+      "Kong Oscar Fjord",
+      "Ella Ø"
+    ],
+    "coords": [
+      72.8833,
+      -25.1
+    ],
+    "country": "Greenland",
+    "key": "Ella Island (Kap Oswald)-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "-500": 12,
+      "1400": 24,
+      "1600": 33
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Engigstciak-Canada": {
+    "name": "Engigstciak",
+    "other_names": [
+      "Firth River",
+      "Yukon North Slope",
+      "NiVk-1"
+    ],
+    "coords": [
+      69.3667,
+      -139.5667
+    ],
+    "country": "Canada",
+    "key": "Engigstciak-Canada",
+    "region_id": "ncan_mackenzie_dene_subarctic",
+    "region": "ncan_mackenzie_dene_subarctic",
+    "population": {
+      "-4000": 45,
+      "-1500": 80,
+      "500": 110,
+      "1400": 130
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Eqalugaarsuit-Greenland": {
+    "name": "Eqalugaarsuit",
+    "other_names": [
+      "Nunniffiit Norse",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      60.62174,
+      -45.91022
+    ],
+    "country": "Greenland",
+    "key": "Eqalugaarsuit-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1000": 8,
+      "1150": 17,
+      "1200": 14,
+      "1250": 18,
+      "1340": 13,
+      "1350": 23,
+      "1410": 6,
+      "1500": 29,
+      "1600": 28
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Eqaluit-Greenland": {
+    "name": "Eqaluit",
+    "other_names": [
+      "Nunniffiit Norse",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      63.04167,
+      -50.125
+    ],
+    "country": "Greenland",
+    "key": "Eqaluit-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1000": 7,
+      "1150": 14,
+      "1200": 17,
+      "1250": 15,
+      "1340": 11,
+      "1350": 29,
+      "1410": 5,
+      "1500": 37,
+      "1600": 36
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Eriksey-Greenland": {
+    "name": "Eriksey",
+    "other_names": [
+      "Eiriksey",
+      "Tuttutooq",
+      "Eastern Settlement Island"
+    ],
+    "coords": [
+      61.04167,
+      -46.29167
+    ],
+    "country": "Greenland",
+    "key": "Eriksey-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "985": 9,
+      "1100": 16,
+      "1300": 18
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Eskimobyen Settlement-Nunavut": {
+    "name": "Eskimobyen Settlement",
+    "other_names": [
+      "Knud Peninsula Sod Houses"
+    ],
+    "coords": [
+      79.1667,
+      -76.8333
+    ],
+    "country": "Nunavut",
+    "key": "Eskimobyen Settlement-Nunavut",
+    "region_id": "ncan_eastern_high_arctic_baffin",
+    "region": "ncan_eastern_high_arctic_baffin",
+    "population": {
+      "1200": 80,
+      "1350": 170,
+      "1450": 140
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Ferguson Lake Settlement-Nunavut": {
+    "name": "Ferguson Lake Settlement",
+    "other_names": [
+      "Ferguson Lake Winter Houses"
+    ],
+    "coords": [
+      69.4333,
+      -105.1
+    ],
+    "country": "Nunavut",
+    "key": "Ferguson Lake Settlement-Nunavut",
+    "region_id": "ncan_western_central_arctic",
+    "region": "ncan_western_central_arctic",
+    "population": {
+      "1200": 90,
+      "1380": 210,
+      "1500": 190
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Fisherman Lake-Canada": {
+    "name": "Fisherman Lake",
+    "other_names": [
+      "Fort Liard",
+      "Acasta",
+      "JcRw-2"
+    ],
+    "coords": [
+      60.35,
+      -123.75
+    ],
+    "country": "Canada",
+    "key": "Fisherman Lake-Canada",
+    "region_id": "ncan_mackenzie_dene_subarctic",
+    "region": "ncan_mackenzie_dene_subarctic",
+    "population": {
+      "-6500": 25,
+      "-3000": 50,
+      "0": 85,
+      "1200": 120
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Franklin Tanks Settlement-Northwest Territories": {
+    "name": "Franklin Tanks Settlement",
+    "other_names": [
+      "Great Bear Lake Outlet Town"
+    ],
+    "coords": [
+      65.1833,
+      -123.4667
+    ],
+    "country": "Northwest Territories",
+    "key": "Franklin Tanks Settlement-Northwest Territories",
+    "region_id": "ncan_mackenzie_dene_subarctic",
+    "region": "ncan_mackenzie_dene_subarctic",
+    "population": {
+      "-1000": 50,
+      "0": 110,
+      "1000": 190
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "GUS (Farm Beneath the Sand)-Greenland": {
+    "name": "GUS (Farm Beneath the Sand)",
+    "other_names": [
+      "Gården under Sandet",
+      "Ameralla Valley",
+      "V55a",
+      "Niaquusat",
+      "Niaqûssat",
+      "Ameralla Fjord",
+      "V48"
+    ],
+    "coords": [
+      64.3889,
+      -50.0667
+    ],
+    "country": "Greenland",
+    "key": "GUS (Farm Beneath the Sand)-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1025": 8,
+      "1050": 6,
+      "1200": 14,
+      "1340": 6,
+      "1350": 7
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Gardar-Greenland": {
+    "name": "Gardar",
+    "other_names": [
+      "Garðar",
+      "Igaliku",
+      "E47"
+    ],
+    "coords": [
+      60.9889,
+      -45.4194
+    ],
+    "country": "Greenland",
+    "key": "Gardar-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1000": 28,
+      "1126": 64,
+      "1300": 78,
+      "1400": 38
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Hazard Inlet Settlement-Nunavut": {
+    "name": "Hazard Inlet Settlement",
+    "other_names": [
+      "Hazard Inlet Thule Houses"
+    ],
+    "coords": [
+      72.3333,
+      -94.2
+    ],
+    "country": "Nunavut",
+    "key": "Hazard Inlet Settlement-Nunavut",
+    "region_id": "ncan_eastern_high_arctic_baffin",
+    "region": "ncan_eastern_high_arctic_baffin",
+    "population": {
+      "1250": 80,
+      "1380": 170,
+      "1480": 150
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Herjolfsnes-Greenland": {
+    "name": "Herjolfsnes",
+    "other_names": [
+      "Herjólfsnes",
+      "Ikigaat",
+      "E111",
+      "Siaqqissoq",
+      "Nunniffiit Norse",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      60.04167,
+      -44.70833
+    ],
+    "country": "Greenland",
+    "key": "Herjolfsnes-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1000": 17,
+      "1150": 12,
+      "1200": 38,
+      "1250": 13,
+      "1340": 9,
+      "1350": 31,
+      "1410": 4,
+      "1430": 14,
+      "1500": 22,
+      "1600": 21
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Holm Land-Greenland": {
+    "name": "Holm Land",
+    "other_names": [
+      "Nunniffiit Independence I",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      80.16894,
+      -17.34453
+    ],
+    "country": "Greenland",
+    "key": "Holm Land-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "-2400": 3,
+      "-2000": 4,
+      "-1700": 3,
+      "1200": 5,
+      "1350": 6,
+      "1500": 7,
+      "1600": 6
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Hvalnæs-Greenland": {
+    "name": "Hvalnæs",
+    "other_names": [
+      "Nunniffiit Independence I",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      81.375,
+      -17.79167
+    ],
+    "country": "Greenland",
+    "key": "Hvalnæs-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "-2400": 3,
+      "-2000": 3,
+      "-1700": 3,
+      "1200": 4,
+      "1350": 6,
+      "1500": 7,
+      "1600": 6
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Hvalsey-Greenland": {
+    "name": "Hvalsey",
+    "other_names": [
+      "Qaqortukulooq",
+      "Hvalsey Fjord",
+      "E83"
+    ],
+    "coords": [
+      60.8286,
+      -45.7819
+    ],
+    "country": "Greenland",
+    "key": "Hvalsey-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1050": 18,
+      "1250": 42,
+      "1408": 34
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Igalilik-Greenland": {
+    "name": "Igalilik",
+    "other_names": [
+      "Nunniffiit Saqqaq",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      66.04167,
+      -37.125
+    ],
+    "country": "Greenland",
+    "key": "Igalilik-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "-2200": 4,
+      "-1500": 8,
+      "-900": 4,
+      "1200": 10,
+      "1350": 23,
+      "1500": 30,
+      "1600": 28
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Igdlunguaq-Greenland": {
+    "name": "Igdlunguaq",
+    "other_names": [
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Saqqaq",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      68.95833,
+      -51.125
+    ],
+    "country": "Greenland",
+    "key": "Igdlunguaq-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2200": 7,
+      "-1500": 12,
+      "-900": 6,
+      "-400": 8,
+      "1": 13,
+      "350": 9,
+      "1200": 22,
+      "1350": 38,
+      "1500": 49,
+      "1600": 46
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Ikaasakajik-Greenland": {
+    "name": "Ikaasakajik",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      70.95833,
+      -27.20833
+    ],
+    "country": "Greenland",
+    "key": "Ikaasakajik-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "1200": 6,
+      "1350": 13,
+      "1500": 17,
+      "1600": 16
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Iliullup Qeqertaa-Greenland": {
+    "name": "Iliullup Qeqertaa",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      61.04167,
+      -42.79167
+    ],
+    "country": "Greenland",
+    "key": "Iliullup Qeqertaa-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1200": 4,
+      "1350": 9,
+      "1500": 11,
+      "1600": 11
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Illorpaat-Greenland": {
+    "name": "Illorpaat",
+    "other_names": [
+      "Igdlorpait",
+      "Nuuk Peninsula"
+    ],
+    "coords": [
+      64.15,
+      -51.75
+    ],
+    "country": "Greenland",
+    "key": "Illorpaat-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1300": 41,
+      "1500": 72,
+      "1600": 86
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Illorsuakasiit-Greenland": {
+    "name": "Illorsuakasiit",
+    "other_names": [
+      "Nunniffiit Norse",
+      "Nunniffiit Saqqaq",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      64.54167,
+      -50.04167
+    ],
+    "country": "Greenland",
+    "key": "Illorsuakasiit-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2200": 10,
+      "-1500": 19,
+      "-900": 9,
+      "1000": 23,
+      "1150": 44,
+      "1200": 29,
+      "1250": 47,
+      "1340": 17,
+      "1350": 49,
+      "1500": 63,
+      "1600": 59
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Illorsuit-Greenland": {
+    "name": "Illorsuit",
+    "other_names": [
+      "Nunniffiit Norse",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      60.35716,
+      -44.05056
+    ],
+    "country": "Greenland",
+    "key": "Illorsuit-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1000": 3,
+      "1150": 7,
+      "1200": 7,
+      "1250": 7,
+      "1340": 5,
+      "1350": 11,
+      "1410": 3,
+      "1500": 14,
+      "1600": 14
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Illuiartorfik-Greenland": {
+    "name": "Illuiartorfik",
+    "other_names": [
+      "Nunniffiit Saqqaq",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      72.70833,
+      -55.95833
+    ],
+    "country": "Greenland",
+    "key": "Illuiartorfik-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2200": 3,
+      "-1500": 3,
+      "-900": 3,
+      "1200": 5,
+      "1350": 9,
+      "1500": 11,
+      "1600": 11
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Illuluarsuit-Greenland": {
+    "name": "Illuluarsuit",
+    "other_names": [
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Saqqaq",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      70.0211,
+      -52.0011
+    ],
+    "country": "Greenland",
+    "key": "Illuluarsuit-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2200": 5,
+      "-1500": 9,
+      "-900": 4,
+      "-400": 5,
+      "1": 9,
+      "350": 6,
+      "1200": 15,
+      "1350": 25,
+      "1500": 32,
+      "1600": 31
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Illunnguaq-Greenland": {
+    "name": "Illunnguaq",
+    "other_names": [
+      "Nunniffiit Saqqaq",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      69.9754,
+      -50.3615
+    ],
+    "country": "Greenland",
+    "key": "Illunnguaq-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2200": 3,
+      "-1500": 5,
+      "-900": 3,
+      "1200": 9,
+      "1350": 16,
+      "1500": 20,
+      "1600": 19
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Illutalik (65.21,-52.21)-Greenland": {
+    "name": "Illutalik",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      65.20833,
+      -52.20833
+    ],
+    "country": "Greenland",
+    "key": "Illutalik (65.21,-52.21)-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1200": 10,
+      "1350": 16,
+      "1500": 21,
+      "1600": 20
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Illutalik-Greenland": {
+    "name": "Illutalik",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      62.29167,
+      -49.79167
+    ],
+    "country": "Greenland",
+    "key": "Illutalik-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1200": 15,
+      "1350": 25,
+      "1500": 33,
+      "1600": 31
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Ilorru-Greenland": {
+    "name": "Ilorru",
+    "other_names": [
+      "Nunniffiit Norse",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      61.04167,
+      -47.125
+    ],
+    "country": "Greenland",
+    "key": "Ilorru-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1000": 4,
+      "1150": 8,
+      "1200": 12,
+      "1250": 8,
+      "1340": 6,
+      "1350": 21,
+      "1410": 3,
+      "1500": 26,
+      "1600": 25
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Immikkeertaajiit-Greenland": {
+    "name": "Immikkeertaajiit",
+    "other_names": [
+      "Nunniffiit Saqqaq",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      70.875,
+      -22.45833
+    ],
+    "country": "Greenland",
+    "key": "Immikkeertaajiit-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "-2200": 3,
+      "-1500": 3,
+      "-900": 3,
+      "1200": 4,
+      "1350": 9,
+      "1500": 11,
+      "1600": 11
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Independence I (Peary Land)-Greenland": {
+    "name": "Independence I (Peary Land)",
+    "other_names": [
+      "Jørgen Brønlund Fjord",
+      "Adam C. Knuth Site",
+      "Deltaterrasserne"
+    ],
+    "coords": [
+      82.1833,
+      -30.5
+    ],
+    "country": "Greenland",
+    "key": "Independence I (Peary Land)-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "-2400": 11,
+      "-2000": 15,
+      "-800": 13
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Inerssussat-Greenland": {
+    "name": "Inerssussat",
+    "other_names": [
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      77.8667,
+      -71.4167
+    ],
+    "country": "Greenland",
+    "key": "Inerssussat-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-400": 3,
+      "1": 5,
+      "350": 3,
+      "1200": 8,
+      "1350": 11,
+      "1500": 12,
+      "1600": 10
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Innajuattoq-Greenland": {
+    "name": "Innajuattoq",
+    "other_names": [
+      "Nunniffiit Norse",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      64.79238,
+      -50.68616
+    ],
+    "country": "Greenland",
+    "key": "Innajuattoq-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1000": 13,
+      "1150": 25,
+      "1200": 20,
+      "1250": 26,
+      "1340": 9,
+      "1350": 33,
+      "1500": 42,
+      "1600": 40
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Innarsuatsiaaq-Greenland": {
+    "name": "Innarsuatsiaaq",
+    "other_names": [
+      "Nunniffiit Saqqaq",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      68.625,
+      -51.875
+    ],
+    "country": "Greenland",
+    "key": "Innarsuatsiaaq-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2200": 3,
+      "-1500": 6,
+      "-900": 3,
+      "1200": 10,
+      "1350": 17,
+      "1500": 22,
+      "1600": 21
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Inuarfigssuaq-Greenland": {
+    "name": "Inuarfigssuaq",
+    "other_names": [
+      "Marshall Bay",
+      "Inglefield Land"
+    ],
+    "coords": [
+      78.8833,
+      -68.9333
+    ],
+    "country": "Greenland",
+    "key": "Inuarfigssuaq-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-500": 17,
+      "500": 26,
+      "1250": 49,
+      "1500": 42
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Inuarfiusapaluk-Greenland": {
+    "name": "Inuarfiusapaluk",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      78.625,
+      -71.04167
+    ],
+    "country": "Greenland",
+    "key": "Inuarfiusapaluk-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1200": 4,
+      "1350": 5,
+      "1500": 6,
+      "1600": 5
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Inussuk-Greenland": {
+    "name": "Inussuk",
+    "other_names": [
+      "Inugsuk",
+      "Upernavik Archipelago",
+      "Upernavik Old Village",
+      "Upernavik",
+      "Kitsissut",
+      "Tununngasoq",
+      "Kingittorsuaq",
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Norse",
+      "Nunniffiit Saqqaq"
+    ],
+    "coords": [
+      72.79167,
+      -55.95833
+    ],
+    "country": "Greenland",
+    "key": "Inussuk-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2200": 4,
+      "-1500": 8,
+      "-900": 4,
+      "-400": 6,
+      "1": 10,
+      "350": 7,
+      "1000": 8,
+      "1150": 15,
+      "1200": 16,
+      "1250": 39,
+      "1300": 34,
+      "1340": 6,
+      "1350": 28,
+      "1400": 68,
+      "1450": 58,
+      "1500": 35,
+      "1600": 81
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Isortoq (67.21,-53.80)-Greenland": {
+    "name": "Isortoq",
+    "other_names": [
+      "Nunniffiit Saqqaq",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      67.21389,
+      -53.80296
+    ],
+    "country": "Greenland",
+    "key": "Isortoq (67.21,-53.80)-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2200": 3,
+      "-1500": 4,
+      "-900": 3,
+      "1200": 8,
+      "1350": 13,
+      "1500": 17,
+      "1600": 16
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Isortoq-Greenland": {
+    "name": "Isortoq",
+    "other_names": [
+      "Nunniffiit Norse",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      60.6223,
+      -44.7474
+    ],
+    "country": "Greenland",
+    "key": "Isortoq-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1000": 9,
+      "1150": 19,
+      "1200": 9,
+      "1250": 20,
+      "1340": 15,
+      "1350": 16,
+      "1410": 7,
+      "1500": 20,
+      "1600": 19
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Itinnera-Greenland": {
+    "name": "Itinnera",
+    "other_names": [
+      "Itivnera",
+      "Nuuk Fjord Caribou Camp"
+    ],
+    "coords": [
+      64.3833,
+      -50.45
+    ],
+    "country": "Greenland",
+    "key": "Itinnera-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-1600": 16,
+      "-1200": 26,
+      "-900": 19
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Itivdleq-Greenland": {
+    "name": "Itivdleq",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      70.54167,
+      -52.04167
+    ],
+    "country": "Greenland",
+    "key": "Itivdleq-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1200": 8,
+      "1350": 14,
+      "1500": 18,
+      "1600": 17
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Ivittuut (Middle Settlement)-Greenland": {
+    "name": "Ivittuut (Middle Settlement)",
+    "other_names": [
+      "Arsuk Fjord M1",
+      "Ivigtut",
+      "M1"
+    ],
+    "coords": [
+      61.2067,
+      -48.1667
+    ],
+    "country": "Greenland",
+    "key": "Ivittuut (Middle Settlement)-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1050": 7,
+      "1200": 13,
+      "1350": 8
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Jagtlejren-Greenland": {
+    "name": "Jagtlejren",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      68.29167,
+      -31.95833
+    ],
+    "country": "Greenland",
+    "key": "Jagtlejren-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "1200": 3,
+      "1350": 7,
+      "1500": 8,
+      "1600": 8
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Jameson Land (Kap Stewart)-Greenland": {
+    "name": "Jameson Land (Kap Stewart)",
+    "other_names": [
+      "Cape Stewart",
+      "Scoresby Sund North"
+    ],
+    "coords": [
+      70.54167,
+      -22.625
+    ],
+    "country": "Greenland",
+    "key": "Jameson Land (Kap Stewart)-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "1400": 22,
+      "1550": 36,
+      "1600": 42
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Juniskæret-Greenland": {
+    "name": "Juniskæret",
+    "other_names": [
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Independence I"
+    ],
+    "coords": [
+      81.189,
+      -22.1902
+    ],
+    "country": "Greenland",
+    "key": "Juniskæret-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "-2400": 3,
+      "-2000": 3,
+      "-1700": 3,
+      "-400": 3,
+      "1": 3,
+      "350": 3
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Kakwa-Canada": {
+    "name": "Kakwa",
+    "other_names": [
+      "FlQh-1",
+      "Kakwa Foothills Quarry Complex"
+    ],
+    "coords": [
+      54.155,
+      -119.515
+    ],
+    "country": "Canada",
+    "key": "Kakwa-Canada",
+    "region_id": "ncan_mackenzie_dene_subarctic",
+    "region": "ncan_mackenzie_dene_subarctic",
+    "population": {
+      "-3000": 45,
+      "200": 75,
+      "1200": 90
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Kangaarsuk-Greenland": {
+    "name": "Kangaarsuk",
+    "other_names": [
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Saqqaq",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      69.2678,
+      -53.8168
+    ],
+    "country": "Greenland",
+    "key": "Kangaarsuk-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2200": 4,
+      "-1500": 7,
+      "-900": 4,
+      "-400": 5,
+      "1": 8,
+      "350": 6,
+      "1200": 13,
+      "1350": 21,
+      "1500": 27,
+      "1600": 26
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Kangamiut-Greenland": {
+    "name": "Kangamiut",
+    "other_names": [
+      "Kangaamiut",
+      "Kangâmîut",
+      "Maniitsoq North"
+    ],
+    "coords": [
+      66.04167,
+      -53.375
+    ],
+    "country": "Greenland",
+    "key": "Kangamiut-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "500": 26,
+      "1200": 54,
+      "1500": 79,
+      "1600": 92
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Kangeq (60.17,-45.39)-Greenland": {
+    "name": "Kangeq",
+    "other_names": [
+      "Nunniffiit Norse",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      60.17287,
+      -45.38831
+    ],
+    "country": "Greenland",
+    "key": "Kangeq (60.17,-45.39)-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1000": 8,
+      "1150": 17,
+      "1200": 12,
+      "1250": 18,
+      "1340": 13,
+      "1350": 21,
+      "1410": 6,
+      "1500": 27,
+      "1600": 25
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Kangeq-Greenland": {
+    "name": "Kangeq",
+    "other_names": [
+      "Kangek",
+      "Håbets Ø",
+      "Nuuk Outer Fjord",
+      "Tuugaatilik",
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Saqqaq",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      64.20833,
+      -51.95833
+    ],
+    "country": "Greenland",
+    "key": "Kangeq-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2200": 7,
+      "-1500": 13,
+      "-900": 6,
+      "-400": 9,
+      "1": 24,
+      "350": 10,
+      "800": 41,
+      "1200": 24,
+      "1350": 40,
+      "1400": 89,
+      "1500": 51,
+      "1600": 112
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Kangersuneq (V16)-Greenland": {
+    "name": "Kangersuneq (V16)",
+    "other_names": [
+      "Kapisillit Inner Fjord",
+      "V16"
+    ],
+    "coords": [
+      64.45,
+      -50.1333
+    ],
+    "country": "Greenland",
+    "key": "Kangersuneq (V16)-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1050": 7,
+      "1200": 11,
+      "1330": 5
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Kangertertivarmiit-Greenland": {
+    "name": "Kangertertivarmiit",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      71.375,
+      -25.04167
+    ],
+    "country": "Greenland",
+    "key": "Kangertertivarmiit-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "1200": 6,
+      "1350": 14,
+      "1500": 17,
+      "1600": 17
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Kangilinnguit (M19)-Greenland": {
+    "name": "Kangilinnguit (M19)",
+    "other_names": [
+      "Grønnedal",
+      "Middle Settlement North",
+      "M19"
+    ],
+    "coords": [
+      61.2333,
+      -48.1
+    ],
+    "country": "Greenland",
+    "key": "Kangilinnguit (M19)-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1080": 6,
+      "1220": 10,
+      "1340": 6
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Kap Beurmann Næs,(Vesternæsset-Greenland": {
+    "name": "Kap Beurmann Næs,(Vesternæsset",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      75.875,
+      -19.79167
+    ],
+    "country": "Greenland",
+    "key": "Kap Beurmann Næs,(Vesternæsset-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "1200": 5,
+      "1350": 6,
+      "1500": 7,
+      "1600": 6
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Kap Hamilton-Greenland": {
+    "name": "Kap Hamilton",
+    "other_names": [
+      "Nunniffiit Late Dorset",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      80.29167,
+      -67.375
+    ],
+    "country": "Greenland",
+    "key": "Kap Hamilton-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "650": 5,
+      "900": 8,
+      "1150": 4,
+      "1200": 5,
+      "1350": 6,
+      "1500": 7,
+      "1600": 6
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Kap Holbaek-Greenland": {
+    "name": "Kap Holbaek",
+    "other_names": [
+      "Danmark Fjord",
+      "Independence II",
+      "Kap Holbæk",
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Independence I",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      80.65,
+      -23.3833
+    ],
+    "country": "Greenland",
+    "key": "Kap Holbaek-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "-2400": 4,
+      "-2000": 6,
+      "-1700": 3,
+      "-800": 11,
+      "-500": 15,
+      "-400": 3,
+      "1": 3,
+      "350": 3,
+      "1200": 5,
+      "1350": 6,
+      "1500": 7,
+      "1600": 6
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Kap Lagerberg-Greenland": {
+    "name": "Kap Lagerberg",
+    "other_names": [
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      72.5167,
+      -24.6667
+    ],
+    "country": "Greenland",
+    "key": "Kap Lagerberg-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "-400": 3,
+      "1": 4,
+      "350": 3,
+      "1200": 4,
+      "1350": 8,
+      "1500": 11,
+      "1600": 10
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Kap Ludovika-Greenland": {
+    "name": "Kap Ludovika",
+    "other_names": [
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Independence I",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      81.9981,
+      -23.1851
+    ],
+    "country": "Greenland",
+    "key": "Kap Ludovika-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "-2400": 4,
+      "-2000": 6,
+      "-1700": 3,
+      "-400": 3,
+      "1": 4,
+      "350": 3,
+      "1200": 5,
+      "1350": 7,
+      "1500": 8,
+      "1600": 7
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Kap Ovibos-Greenland": {
+    "name": "Kap Ovibos",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      73.375,
+      -24.375
+    ],
+    "country": "Greenland",
+    "key": "Kap Ovibos-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "1200": 9,
+      "1350": 11,
+      "1500": 13,
+      "1600": 11
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Kap York (Savissivik)-Greenland": {
+    "name": "Kap York (Savissivik)",
+    "other_names": [
+      "Cape York Meteorite Site",
+      "Avanersuaq South"
+    ],
+    "coords": [
+      76.20833,
+      -65.125
+    ],
+    "country": "Greenland",
+    "key": "Kap York (Savissivik)-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1100": 24,
+      "1350": 44,
+      "1600": 56
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Kapuivik-Canada": {
+    "name": "Kapuivik",
+    "other_names": [
+      "Jens Munk Island",
+      "Foxe Basin",
+      "NjHa-1"
+    ],
+    "coords": [
+      69.70833,
+      -79.95833
+    ],
+    "country": "Canada",
+    "key": "Kapuivik-Canada",
+    "region_id": "ncan_eastern_high_arctic_baffin",
+    "region": "ncan_eastern_high_arctic_baffin",
+    "population": {
+      "-1800": 80,
+      "-500": 160,
+      "500": 240,
+      "1300": 290
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Ketilsfjordur-Greenland": {
+    "name": "Ketilsfjordur",
+    "other_names": [
+      "Ketilsfjörður",
+      "Tasermiut Monastery",
+      "E105"
+    ],
+    "coords": [
+      60.375,
+      -44.79167
+    ],
+    "country": "Greenland",
+    "key": "Ketilsfjordur-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1100": 14,
+      "1250": 28,
+      "1400": 16
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Kitsissut-Greenland": {
+    "name": "Kitsissut",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      69.20833,
+      -53.54167
+    ],
+    "country": "Greenland",
+    "key": "Kitsissut-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1200": 9,
+      "1350": 15,
+      "1500": 20,
+      "1600": 19
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Kittigazuit-Canada": {
+    "name": "Kittigazuit",
+    "other_names": [
+      "Kitigaaryuit",
+      "Mackenzie Beluga Village",
+      "NiTr-2"
+    ],
+    "coords": [
+      69.3422,
+      -133.6889
+    ],
+    "country": "Canada",
+    "key": "Kittigazuit-Canada",
+    "region_id": "ncan_western_central_arctic",
+    "region": "ncan_western_central_arctic",
+    "population": {
+      "1300": 380,
+      "1400": 680,
+      "1500": 920,
+      "1600": 1000
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Krumme Langsø-Greenland": {
+    "name": "Krumme Langsø",
+    "other_names": [
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      73.9813,
+      -23.8049
+    ],
+    "country": "Greenland",
+    "key": "Krumme Langsø-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "-400": 3,
+      "1": 5,
+      "350": 4,
+      "1200": 9,
+      "1350": 11,
+      "1500": 13,
+      "1600": 11
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Kuhn Ø, sydspids-Greenland": {
+    "name": "Kuhn Ø, sydspids",
+    "other_names": [
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Independence I",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      74.70399,
+      -20.23972
+    ],
+    "country": "Greenland",
+    "key": "Kuhn Ø, sydspids-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "-2400": 5,
+      "-2000": 7,
+      "-1700": 4,
+      "-400": 3,
+      "1": 4,
+      "350": 3,
+      "1200": 6,
+      "1350": 8,
+      "1500": 9,
+      "1600": 8
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Kunana-Canada": {
+    "name": "Kunana",
+    "other_names": [
+      "Holman",
+      "Ulukhaktok",
+      "OdPq-1"
+    ],
+    "coords": [
+      70.7333,
+      -117.75
+    ],
+    "country": "Canada",
+    "key": "Kunana-Canada",
+    "region_id": "ncan_western_central_arctic",
+    "region": "ncan_western_central_arctic",
+    "population": {
+      "1200": 95,
+      "1400": 160,
+      "1600": 210
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Kuukpak Sod Metropolis-Northwest Territories": {
+    "name": "Kuukpak Sod Metropolis",
+    "other_names": [
+      "Kuukpak Winter Town",
+      "Richards Island Settlement"
+    ],
+    "coords": [
+      69.3667,
+      -134.15
+    ],
+    "country": "Northwest Territories",
+    "key": "Kuukpak Sod Metropolis-Northwest Territories",
+    "region_id": "ncan_western_central_arctic",
+    "region": "ncan_western_central_arctic",
+    "population": {
+      "1250": 350,
+      "1400": 750,
+      "1550": 920
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Kuukpak-Canada": {
+    "name": "Kuukpak",
+    "other_names": [
+      "Kugmallit Bay West",
+      "NiTs-1"
+    ],
+    "coords": [
+      69.2583,
+      -134.1833
+    ],
+    "country": "Canada",
+    "key": "Kuukpak-Canada",
+    "region_id": "ncan_western_central_arctic",
+    "region": "ncan_western_central_arctic",
+    "population": {
+      "1300": 210,
+      "1400": 380,
+      "1500": 520,
+      "1600": 580
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Kuussuaq (70.38,-51.12)-Greenland": {
+    "name": "Kuussuaq",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      70.375,
+      -51.125
+    ],
+    "country": "Greenland",
+    "key": "Kuussuaq (70.38,-51.12)-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1200": 7,
+      "1350": 12,
+      "1500": 15,
+      "1600": 14
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Kuussuaq-Greenland": {
+    "name": "Kuussuaq",
+    "other_names": [
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Norse",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      60.26746,
+      -44.72302
+    ],
+    "country": "Greenland",
+    "key": "Kuussuaq-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-400": 5,
+      "1": 9,
+      "350": 6,
+      "1000": 13,
+      "1150": 27,
+      "1200": 15,
+      "1250": 29,
+      "1340": 21,
+      "1350": 26,
+      "1410": 10,
+      "1500": 33,
+      "1600": 31
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Kærnæs-Greenland": {
+    "name": "Kærnæs",
+    "other_names": [
+      "Nunniffiit Independence I",
+      "Nunniffiit Late Dorset",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      81.70833,
+      -61.375
+    ],
+    "country": "Greenland",
+    "key": "Kærnæs-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2400": 3,
+      "-2000": 4,
+      "-1700": 3,
+      "650": 7,
+      "900": 11,
+      "1150": 6,
+      "1200": 5,
+      "1350": 6,
+      "1500": 7,
+      "1600": 6
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Lady Franklin Point Town-Nunavut": {
+    "name": "Lady Franklin Point Town",
+    "other_names": [
+      "Lady Franklin Thule Village"
+    ],
+    "coords": [
+      68.54167,
+      -113.04167
+    ],
+    "country": "Nunavut",
+    "key": "Lady Franklin Point Town-Nunavut",
+    "region_id": "ncan_western_central_arctic",
+    "region": "ncan_western_central_arctic",
+    "population": {
+      "1150": 90,
+      "1350": 210,
+      "1500": 180
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Lady Franklin Point-Canada": {
+    "name": "Lady Franklin Point",
+    "other_names": [
+      "Nuvuk",
+      "Dolphin and Union Strait",
+      "Victoria Island",
+      "NgNc-1"
+    ],
+    "coords": [
+      68.625,
+      -113.04167
+    ],
+    "country": "Canada",
+    "key": "Lady Franklin Point-Canada",
+    "region_id": "ncan_western_central_arctic",
+    "region": "ncan_western_central_arctic",
+    "population": {
+      "-1000": 90,
+      "400": 150,
+      "1200": 260,
+      "1400": 190,
+      "1500": 310,
+      "1600": 230
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Lagoon Site-Canada": {
+    "name": "Lagoon Site",
+    "other_names": [
+      "Banks Island South",
+      "OjRl-3"
+    ],
+    "coords": [
+      71.5667,
+      -123.5167
+    ],
+    "country": "Canada",
+    "key": "Lagoon Site-Canada",
+    "region_id": "ncan_western_central_arctic",
+    "region": "ncan_western_central_arctic",
+    "population": {
+      "-500": 45,
+      "0": 75
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Lake Harbour (Kimmirut)-Canada": {
+    "name": "Lake Harbour (Kimmirut)",
+    "other_names": [
+      "Kimmirut",
+      "Tanfield Valley",
+      "KdDq-1"
+    ],
+    "coords": [
+      62.8472,
+      -69.8833
+    ],
+    "country": "Canada",
+    "key": "Lake Harbour (Kimmirut)-Canada",
+    "region_id": "ncan_western_central_arctic",
+    "region": "ncan_western_central_arctic",
+    "population": {
+      "-1800": 70,
+      "-500": 150,
+      "500": 210,
+      "1300": 260
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Lake Hazen (Ruggles Outlet)-Canada": {
+    "name": "Lake Hazen (Ruggles Outlet)",
+    "other_names": [
+      "Ellesmere Island",
+      "SjFa-1"
+    ],
+    "coords": [
+      81.75,
+      -70.4167
+    ],
+    "country": "Canada",
+    "key": "Lake Hazen (Ruggles Outlet)-Canada",
+    "region_id": "ncan_eastern_high_arctic_baffin",
+    "region": "ncan_eastern_high_arctic_baffin",
+    "population": {
+      "-2000": 25,
+      "1000": 45,
+      "1300": 65
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Life Boat Cove-Greenland": {
+    "name": "Life Boat Cove",
+    "other_names": [
+      "Nunniffiit Late Dorset",
+      "Nunniffiit Norse",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      78.37167,
+      -72.30083
+    ],
+    "country": "Greenland",
+    "key": "Life Boat Cove-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "650": 19,
+      "900": 31,
+      "1000": 5,
+      "1150": 17,
+      "1200": 15,
+      "1250": 9,
+      "1340": 3,
+      "1350": 19,
+      "1500": 22,
+      "1600": 19
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Maniitsoq-Greenland": {
+    "name": "Maniitsoq",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      62.54167,
+      -42.20833
+    ],
+    "country": "Greenland",
+    "key": "Maniitsoq-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1200": 3,
+      "1350": 8,
+      "1500": 10,
+      "1600": 10
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Maxwell Bay-Canada": {
+    "name": "Maxwell Bay",
+    "other_names": [
+      "Devon Island South",
+      "OkLe-1"
+    ],
+    "coords": [
+      74.6667,
+      -88.8333
+    ],
+    "country": "Canada",
+    "key": "Maxwell Bay-Canada",
+    "region_id": "ncan_eastern_high_arctic_baffin",
+    "region": "ncan_eastern_high_arctic_baffin",
+    "population": {
+      "1150": 75,
+      "1300": 130,
+      "1450": 95
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Memnon II-Greenland": {
+    "name": "Memnon II",
+    "other_names": [
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Independence I"
+    ],
+    "coords": [
+      81.5133,
+      -51.2478
+    ],
+    "country": "Greenland",
+    "key": "Memnon II-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "-2400": 3,
+      "-2000": 3,
+      "-1700": 3,
+      "-400": 3,
+      "1": 3,
+      "350": 3
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Memorana Thule Village-Nunavut": {
+    "name": "Memorana Thule Village",
+    "other_names": [
+      "Victoria Island Memorana"
+    ],
+    "coords": [
+      69.29167,
+      -114.70833
+    ],
+    "country": "Nunavut",
+    "key": "Memorana Thule Village-Nunavut",
+    "region_id": "ncan_western_central_arctic",
+    "region": "ncan_western_central_arctic",
+    "population": {
+      "1250": 80,
+      "1400": 190,
+      "1520": 160
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Mitimatalik Winter Town-Nunavut": {
+    "name": "Mitimatalik Winter Town",
+    "other_names": [
+      "Pond Inlet Thule Houses"
+    ],
+    "coords": [
+      72.7,
+      -77.9667
+    ],
+    "country": "Nunavut",
+    "key": "Mitimatalik Winter Town-Nunavut",
+    "region_id": "ncan_eastern_high_arctic_baffin",
+    "region": "ncan_eastern_high_arctic_baffin",
+    "population": {
+      "1200": 120,
+      "1380": 280,
+      "1520": 310
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Myggebugten-Greenland": {
+    "name": "Myggebugten",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      73.4778,
+      -21.6
+    ],
+    "country": "Greenland",
+    "key": "Myggebugten-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "1200": 6,
+      "1350": 8,
+      "1500": 9,
+      "1600": 7
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Naajaat-Greenland": {
+    "name": "Naajaat",
+    "other_names": [
+      "Nunniffiit Norse",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      63.22511,
+      -50.29572
+    ],
+    "country": "Greenland",
+    "key": "Naajaat-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1000": 6,
+      "1150": 11,
+      "1200": 13,
+      "1250": 12,
+      "1340": 4,
+      "1350": 22,
+      "1500": 28,
+      "1600": 27
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Nadlok-Canada": {
+    "name": "Nadlok",
+    "other_names": [
+      "Burnside River",
+      "Bathurst Inlet",
+      "MbNs-1"
+    ],
+    "coords": [
+      66.65,
+      -108.95
+    ],
+    "country": "Canada",
+    "key": "Nadlok-Canada",
+    "region_id": "ncan_western_central_arctic",
+    "region": "ncan_western_central_arctic",
+    "population": {
+      "1400": 95,
+      "1550": 160,
+      "1600": 190
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Nanortalik (Alluitsoq)-Greenland": {
+    "name": "Nanortalik (Alluitsoq)",
+    "other_names": [
+      "Lichtenau",
+      "Tasermiut Outer"
+    ],
+    "coords": [
+      60.1417,
+      -45.2417
+    ],
+    "country": "Greenland",
+    "key": "Nanortalik (Alluitsoq)-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1300": 36,
+      "1500": 64,
+      "1600": 76
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Nansenip tupeqarfia-Greenland": {
+    "name": "Nansenip tupeqarfia",
+    "other_names": [
+      "Nunniffiit Norse"
+    ],
+    "coords": [
+      64.20465,
+      -50.09817
+    ],
+    "country": "Greenland",
+    "key": "Nansenip tupeqarfia-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1000": 7,
+      "1150": 14,
+      "1250": 14,
+      "1340": 5
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Narsaq (60.50,-43.41)-Greenland": {
+    "name": "Narsaq",
+    "other_names": [
+      "Nunniffiit Norse",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      60.4997,
+      -43.4113
+    ],
+    "country": "Greenland",
+    "key": "Narsaq (60.50,-43.41)-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1000": 5,
+      "1150": 10,
+      "1200": 5,
+      "1250": 11,
+      "1340": 8,
+      "1350": 13,
+      "1410": 4,
+      "1500": 16,
+      "1600": 15
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Narsaq-Greenland": {
+    "name": "Narsaq",
+    "other_names": [
+      "Nunniffiit Norse",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      60.47384,
+      -45.24849
+    ],
+    "country": "Greenland",
+    "key": "Narsaq-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1000": 21,
+      "1150": 45,
+      "1200": 27,
+      "1250": 48,
+      "1340": 34,
+      "1350": 45,
+      "1410": 16,
+      "1500": 58,
+      "1600": 55
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Nassuttuutaa-Greenland": {
+    "name": "Nassuttuutaa",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      67.68833,
+      -52.71625
+    ],
+    "country": "Greenland",
+    "key": "Nassuttuutaa-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1200": 7,
+      "1350": 12,
+      "1500": 15,
+      "1600": 15
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Naujan-Canada": {
+    "name": "Naujan",
+    "other_names": [
+      "Naujaat",
+      "Repulse Bay",
+      "MdHs-1"
+    ],
+    "coords": [
+      66.525,
+      -86.2333
+    ],
+    "country": "Canada",
+    "key": "Naujan-Canada",
+    "region_id": "ncan_western_central_arctic",
+    "region": "ncan_western_central_arctic",
+    "population": {
+      "1150": 180,
+      "1300": 310,
+      "1450": 280
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Nerterit Kangersivat-Greenland": {
+    "name": "Nerterit Kangersivat",
+    "other_names": [
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Saqqaq",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      70.375,
+      -26.45833
+    ],
+    "country": "Greenland",
+    "key": "Nerterit Kangersivat-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "-2200": 3,
+      "-1500": 3,
+      "-900": 3,
+      "-400": 3,
+      "1": 4,
+      "350": 3,
+      "1200": 3,
+      "1350": 8,
+      "1500": 10,
+      "1600": 10
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Niaqulik Whaling Settlement-Northwest Territories": {
+    "name": "Niaqulik Whaling Settlement",
+    "other_names": [
+      "Niaqulik Village"
+    ],
+    "coords": [
+      69.4,
+      -133.3
+    ],
+    "country": "Northwest Territories",
+    "key": "Niaqulik Whaling Settlement-Northwest Territories",
+    "region_id": "ncan_western_central_arctic",
+    "region": "ncan_western_central_arctic",
+    "population": {
+      "1300": 90,
+      "1450": 190,
+      "1550": 230
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Nipaatsoq-Greenland": {
+    "name": "Nipaatsoq",
+    "other_names": [
+      "Nipáitsoq",
+      "Ameragdla Delta",
+      "V54"
+    ],
+    "coords": [
+      64.4,
+      -50.0333
+    ],
+    "country": "Greenland",
+    "key": "Nipaatsoq-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1050": 6,
+      "1200": 11,
+      "1345": 5
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Nipisat-Greenland": {
+    "name": "Nipisat",
+    "other_names": [
+      "Nipisat Island",
+      "Sisimiut South",
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Saqqaq",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      66.95833,
+      -53.54167
+    ],
+    "country": "Greenland",
+    "key": "Nipisat-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2200": 13,
+      "-2000": 18,
+      "-1500": 24,
+      "-1200": 29,
+      "-900": 11,
+      "-800": 23,
+      "-400": 13,
+      "1": 23,
+      "350": 16,
+      "1200": 33,
+      "1350": 57,
+      "1500": 73,
+      "1600": 69
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Niviarsiatorkap aussivâ-Greenland": {
+    "name": "Niviarsiatorkap aussivâ",
+    "other_names": [
+      "Nunniffiit Saqqaq",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      66.59772,
+      -51.06029
+    ],
+    "country": "Greenland",
+    "key": "Niviarsiatorkap aussivâ-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2200": 5,
+      "-1500": 10,
+      "-900": 5,
+      "1200": 16,
+      "1350": 28,
+      "1500": 36,
+      "1600": 34
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Nukingiitsut-Greenland": {
+    "name": "Nukingiitsut",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      63.10505,
+      -50.99503
+    ],
+    "country": "Greenland",
+    "key": "Nukingiitsut-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1200": 16,
+      "1350": 27,
+      "1500": 34,
+      "1600": 32
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Nulorsuit Qeqertaat-Greenland": {
+    "name": "Nulorsuit Qeqertaat",
+    "other_names": [
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Saqqaq",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      68.621,
+      -52.8206
+    ],
+    "country": "Greenland",
+    "key": "Nulorsuit Qeqertaat-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2200": 9,
+      "-1500": 16,
+      "-900": 7,
+      "-400": 9,
+      "1": 16,
+      "350": 11,
+      "1200": 22,
+      "1350": 37,
+      "1500": 48,
+      "1600": 46
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Nunaluk Sod Village-Yukon": {
+    "name": "Nunaluk Sod Village",
+    "other_names": [
+      "Nunaluk Spit Settlement"
+    ],
+    "coords": [
+      69.4833,
+      -139.85
+    ],
+    "country": "Yukon",
+    "key": "Nunaluk Sod Village-Yukon",
+    "region_id": "ncan_mackenzie_dene_subarctic",
+    "region": "ncan_mackenzie_dene_subarctic",
+    "population": {
+      "1300": 120,
+      "1450": 260,
+      "1550": 310
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Nunatu-Greenland": {
+    "name": "Nunatu",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      60.125,
+      -43.125
+    ],
+    "country": "Greenland",
+    "key": "Nunatu-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1200": 5,
+      "1350": 11,
+      "1500": 14,
+      "1600": 13
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Nunguvik-Canada": {
+    "name": "Nunguvik",
+    "other_names": [
+      "Navy Board Inlet",
+      "Baffin North",
+      "PgHb-1"
+    ],
+    "coords": [
+      72.79167,
+      -80.45833
+    ],
+    "country": "Canada",
+    "key": "Nunguvik-Canada",
+    "region_id": "ncan_eastern_high_arctic_baffin",
+    "region": "ncan_eastern_high_arctic_baffin",
+    "population": {
+      "-500": 75,
+      "500": 160,
+      "1100": 220,
+      "1400": 180
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Nuuk Qaqortoq-Greenland": {
+    "name": "Nuuk Qaqortoq",
+    "other_names": [
+      "Nunniffiit Saqqaq",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      66.95833,
+      -52.45833
+    ],
+    "country": "Greenland",
+    "key": "Nuuk Qaqortoq-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2200": 5,
+      "-1500": 8,
+      "-900": 4,
+      "1200": 14,
+      "1350": 24,
+      "1500": 31,
+      "1600": 30
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Nuulliit East-Greenland": {
+    "name": "Nuulliit East",
+    "other_names": [
+      "Nunniffiit Independence I",
+      "Nunniffiit Late Dorset",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      76.875,
+      -70.54167
+    ],
+    "country": "Greenland",
+    "key": "Nuulliit East-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2400": 8,
+      "-2000": 12,
+      "-1700": 7,
+      "650": 17,
+      "900": 27,
+      "1150": 15,
+      "1200": 15,
+      "1350": 20,
+      "1500": 23,
+      "1600": 19
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Nuulliit-Greenland": {
+    "name": "Nuulliit",
+    "other_names": [
+      "Nugdlit",
+      "Avanersuaq",
+      "Wolstenholme Fjord"
+    ],
+    "coords": [
+      76.875,
+      -70.625
+    ],
+    "country": "Greenland",
+    "key": "Nuulliit-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1150": 46,
+      "1300": 76,
+      "1500": 91,
+      "1600": 96
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Nuussuaq (Uummannaq)-Greenland": {
+    "name": "Nuussuaq (Uummannaq)",
+    "other_names": [
+      "Nugssuaq",
+      "Niaqornat West"
+    ],
+    "coords": [
+      70.70833,
+      -53.95833
+    ],
+    "country": "Greenland",
+    "key": "Nuussuaq (Uummannaq)-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1200": 31,
+      "1400": 56,
+      "1600": 69
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Nuvugak-Canada": {
+    "name": "Nuvugak",
+    "other_names": [
+      "Nuvugaq",
+      "Atkinson Point",
+      "Tuktoyaktuk Peninsula",
+      "NjTr-1"
+    ],
+    "coords": [
+      69.875,
+      -131.45833
+    ],
+    "country": "Canada",
+    "key": "Nuvugak-Canada",
+    "region_id": "ncan_western_central_arctic",
+    "region": "ncan_western_central_arctic",
+    "population": {
+      "1300": 140,
+      "1450": 260,
+      "1600": 320
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Nûgârfik-Greenland": {
+    "name": "Nûgârfik",
+    "other_names": [
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Saqqaq",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      63.36619,
+      -41.12876
+    ],
+    "country": "Greenland",
+    "key": "Nûgârfik-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2200": 3,
+      "-1500": 4,
+      "-900": 3,
+      "-400": 4,
+      "1": 6,
+      "350": 4,
+      "1200": 6,
+      "1350": 14,
+      "1500": 19,
+      "1600": 18
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Pauline Cove-Canada": {
+    "name": "Pauline Cove",
+    "other_names": [
+      "Qikiqtaruk",
+      "Herschel Island",
+      "NjVi-3",
+      "Washout",
+      "Herschel Island South",
+      "NjVi-2"
+    ],
+    "coords": [
+      69.375,
+      -138.875
+    ],
+    "country": "Canada",
+    "key": "Pauline Cove-Canada",
+    "region_id": "ncan_mackenzie_dene_subarctic",
+    "region": "ncan_mackenzie_dene_subarctic",
+    "population": {
+      "1050": 85,
+      "1200": 160,
+      "1250": 140,
+      "1400": 290,
+      "1450": 160,
+      "1550": 360,
+      "1600": 390
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Peale Point-Canada": {
+    "name": "Peale Point",
+    "other_names": [
+      "Frobisher Bay",
+      "Baffin Island",
+      "KkDo-1"
+    ],
+    "coords": [
+      63.79167,
+      -68.54167
+    ],
+    "country": "Canada",
+    "key": "Peale Point-Canada",
+    "region_id": "ncan_eastern_high_arctic_baffin",
+    "region": "ncan_eastern_high_arctic_baffin",
+    "population": {
+      "1100": 95,
+      "1350": 180,
+      "1550": 230
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Pearce Point-Canada": {
+    "name": "Pearce Point",
+    "other_names": [
+      "Amundsen Gulf",
+      "Darnley Bay",
+      "NcRn-1"
+    ],
+    "coords": [
+      69.8167,
+      -122.6833
+    ],
+    "country": "Canada",
+    "key": "Pearce Point-Canada",
+    "region_id": "ncan_western_central_arctic",
+    "region": "ncan_western_central_arctic",
+    "population": {
+      "1100": 85,
+      "1300": 150,
+      "1500": 195
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Pelly Bay (Kugaaruk)-Canada": {
+    "name": "Pelly Bay (Kugaaruk)",
+    "other_names": [
+      "Arviligjuaq",
+      "Simpson Peninsula",
+      "OgId-1"
+    ],
+    "coords": [
+      68.5333,
+      -89.825
+    ],
+    "country": "Canada",
+    "key": "Pelly Bay (Kugaaruk)-Canada",
+    "region_id": "ncan_western_central_arctic",
+    "region": "ncan_western_central_arctic",
+    "population": {
+      "1100": 85,
+      "1350": 150,
+      "1550": 195
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Pembroke Site-Canada": {
+    "name": "Pembroke Site",
+    "other_names": [
+      "Cambridge Bay East",
+      "NgNc-2"
+    ],
+    "coords": [
+      69.1167,
+      -104.9667
+    ],
+    "country": "Canada",
+    "key": "Pembroke Site-Canada",
+    "region_id": "ncan_western_central_arctic",
+    "region": "ncan_western_central_arctic",
+    "population": {
+      "1250": 80,
+      "1400": 130,
+      "1550": 150
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Pingerpoint Settlement-Nunavut": {
+    "name": "Pingerpoint Settlement",
+    "other_names": [
+      "Foxe Basin Thule Village"
+    ],
+    "coords": [
+      69.29167,
+      -82.29167
+    ],
+    "country": "Nunavut",
+    "key": "Pingerpoint Settlement-Nunavut",
+    "region_id": "ncan_western_central_arctic",
+    "region": "ncan_western_central_arctic",
+    "population": {
+      "1150": 110,
+      "1350": 250,
+      "1500": 290
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Pisuffik-Greenland": {
+    "name": "Pisuffik",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      64.625,
+      -51.95833
+    ],
+    "country": "Greenland",
+    "key": "Pisuffik-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1200": 13,
+      "1350": 22,
+      "1500": 28,
+      "1600": 27
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Porden Point Settlement-Nunavut": {
+    "name": "Porden Point Settlement",
+    "other_names": [
+      "Devon Island Winter Village"
+    ],
+    "coords": [
+      75.25,
+      -92.25
+    ],
+    "country": "Nunavut",
+    "key": "Porden Point Settlement-Nunavut",
+    "region_id": "ncan_eastern_high_arctic_baffin",
+    "region": "ncan_eastern_high_arctic_baffin",
+    "population": {
+      "1200": 90,
+      "1350": 190,
+      "1450": 160
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Porden Point-Canada": {
+    "name": "Porden Point",
+    "other_names": [
+      "Grinnell Peninsula",
+      "Devon Island",
+      "RbJr-1"
+    ],
+    "coords": [
+      76.29167,
+      -93.79167
+    ],
+    "country": "Canada",
+    "key": "Porden Point-Canada",
+    "region_id": "ncan_eastern_high_arctic_baffin",
+    "region": "ncan_eastern_high_arctic_baffin",
+    "population": {
+      "1200": 110,
+      "1350": 190,
+      "1500": 140
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Port Arthur-Greenland": {
+    "name": "Port Arthur",
+    "other_names": [
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      76.79167,
+      -21.20833
+    ],
+    "country": "Greenland",
+    "key": "Port Arthur-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "-400": 3,
+      "1": 3,
+      "350": 3,
+      "1200": 5,
+      "1350": 6,
+      "1500": 7,
+      "1600": 6
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Port Refuge-Canada": {
+    "name": "Port Refuge",
+    "other_names": [
+      "Devon Island West",
+      "Cold Component",
+      "RbJu-1"
+    ],
+    "coords": [
+      76.2833,
+      -94.7
+    ],
+    "country": "Canada",
+    "key": "Port Refuge-Canada",
+    "region_id": "ncan_eastern_high_arctic_baffin",
+    "region": "ncan_eastern_high_arctic_baffin",
+    "population": {
+      "-2000": 45,
+      "-1500": 75,
+      "-500": 55
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Poulsen Klipper-Greenland": {
+    "name": "Poulsen Klipper",
+    "other_names": [
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Late Dorset",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      80.09536,
+      -64.60703
+    ],
+    "country": "Greenland",
+    "key": "Poulsen Klipper-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-400": 3,
+      "1": 5,
+      "350": 3,
+      "650": 10,
+      "900": 16,
+      "1150": 9,
+      "1200": 7,
+      "1350": 9,
+      "1500": 11,
+      "1600": 9
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Prinsesse Ingeborg Halvo-Greenland": {
+    "name": "Prinsesse Ingeborg Halvo",
+    "other_names": [
+      "Station Nord Peninsula",
+      "Northeast Peary"
+    ],
+    "coords": [
+      81.6,
+      -16.6667
+    ],
+    "country": "Greenland",
+    "key": "Prinsesse Ingeborg Halvo-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "-2200": 9,
+      "1450": 18,
+      "1600": 21
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Qaamarfiit-Greenland": {
+    "name": "Qaamarfiit",
+    "other_names": [
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Late Dorset",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      78.46667,
+      -70.56667
+    ],
+    "country": "Greenland",
+    "key": "Qaamarfiit-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-400": 3,
+      "1": 6,
+      "350": 4,
+      "650": 12,
+      "900": 20,
+      "1150": 11,
+      "1200": 10,
+      "1350": 13,
+      "1500": 15,
+      "1600": 13
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Qaanaaq-Greenland": {
+    "name": "Qaanaaq",
+    "other_names": [
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Saqqaq",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      77.54167,
+      -69.20833
+    ],
+    "country": "Greenland",
+    "key": "Qaanaaq-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2200": 3,
+      "-1500": 6,
+      "-900": 3,
+      "-400": 5,
+      "1": 9,
+      "350": 6,
+      "1200": 18,
+      "1350": 23,
+      "1500": 26,
+      "1600": 22
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Qaarsut Kussinersuat-Greenland": {
+    "name": "Qaarsut Kussinersuat",
+    "other_names": [
+      "Nunniffiit Saqqaq",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      70.7323,
+      -52.6427
+    ],
+    "country": "Greenland",
+    "key": "Qaarsut Kussinersuat-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2200": 3,
+      "-1500": 5,
+      "-900": 3,
+      "1200": 10,
+      "1350": 16,
+      "1500": 21,
+      "1600": 20
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Qajaa-Greenland": {
+    "name": "Qajaa",
+    "other_names": [
+      "Ilulissat Icefjord South",
+      "Disko Bugt"
+    ],
+    "coords": [
+      69.04167,
+      -50.70833
+    ],
+    "country": "Greenland",
+    "key": "Qajaa-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2200": 19,
+      "-1200": 31,
+      "-300": 36
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Qallunaalik-Greenland": {
+    "name": "Qallunaalik",
+    "other_names": [
+      "Nunniffiit Late Dorset",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      78.54167,
+      -72.29167
+    ],
+    "country": "Greenland",
+    "key": "Qallunaalik-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "650": 4,
+      "900": 7,
+      "1150": 4,
+      "1200": 4,
+      "1350": 5,
+      "1500": 6,
+      "1600": 5
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Qaqortorsuaq-Greenland": {
+    "name": "Qaqortorsuaq",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      66.56664,
+      -52.15733
+    ],
+    "country": "Greenland",
+    "key": "Qaqortorsuaq-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1200": 8,
+      "1350": 14,
+      "1500": 18,
+      "1600": 17
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Qaqqatsiaq-Greenland": {
+    "name": "Qaqqatsiaq",
+    "other_names": [
+      "Nunniffiit Norse",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      61.09766,
+      -48.02133
+    ],
+    "country": "Greenland",
+    "key": "Qaqqatsiaq-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1000": 15,
+      "1150": 31,
+      "1200": 27,
+      "1250": 33,
+      "1340": 24,
+      "1350": 46,
+      "1410": 11,
+      "1500": 59,
+      "1600": 56
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Qariaraqyuk (72.17,-94.15)-Canada": {
+    "name": "Qariaraqyuk",
+    "other_names": [
+      "Hazard Inlet",
+      "Somerset Island",
+      "PaJs-4"
+    ],
+    "coords": [
+      72.1667,
+      -94.15
+    ],
+    "country": "Canada",
+    "key": "Qariaraqyuk (72.17,-94.15)-Canada",
+    "region_id": "ncan_eastern_high_arctic_baffin",
+    "region": "ncan_eastern_high_arctic_baffin",
+    "population": {
+      "1200": 210,
+      "1350": 380,
+      "1500": 310
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Qariaraqyuk-Canada": {
+    "name": "Qariaraqyuk",
+    "other_names": [
+      "Somerset Island Thule",
+      "Creswell Bay"
+    ],
+    "coords": [
+      72.6667,
+      -94.55
+    ],
+    "country": "Canada",
+    "key": "Qariaraqyuk-Canada",
+    "region_id": "ncan_eastern_high_arctic_baffin",
+    "region": "ncan_eastern_high_arctic_baffin",
+    "population": {
+      "1100": 180,
+      "1200": 420,
+      "1300": 480,
+      "1400": 340,
+      "1500": 220
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Qarlissuit-Greenland": {
+    "name": "Qarlissuit",
+    "other_names": [
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      67.14124,
+      -50.80557
+    ],
+    "country": "Greenland",
+    "key": "Qarlissuit-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-400": 4,
+      "1": 6,
+      "350": 4,
+      "1200": 6,
+      "1350": 11,
+      "1500": 14,
+      "1600": 13
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Qasigissat 1-Greenland": {
+    "name": "Qasigissat 1",
+    "other_names": [
+      "Nunniffiit Norse",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      60.125,
+      -44.04167
+    ],
+    "country": "Greenland",
+    "key": "Qasigissat 1-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1000": 4,
+      "1150": 9,
+      "1200": 11,
+      "1250": 10,
+      "1340": 7,
+      "1350": 19,
+      "1410": 3,
+      "1500": 24,
+      "1600": 23
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Qeqertaasaq-Greenland": {
+    "name": "Qeqertaasaq",
+    "other_names": [
+      "Nunniffiit Norse",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      60.81667,
+      -45.46667
+    ],
+    "country": "Greenland",
+    "key": "Qeqertaasaq-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1000": 18,
+      "1150": 39,
+      "1200": 22,
+      "1250": 42,
+      "1340": 30,
+      "1350": 37,
+      "1410": 14,
+      "1500": 48,
+      "1600": 45
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Qeqertaq-Greenland": {
+    "name": "Qeqertaq",
+    "other_names": [
+      "Disko Bay Island",
+      "Nuussuaq",
+      "Ikerasannguaq",
+      "Nunniffiit Saqqaq",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      70.04167,
+      -51.29167
+    ],
+    "country": "Greenland",
+    "key": "Qeqertaq-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2200": 3,
+      "-1500": 18,
+      "-900": 3,
+      "500": 31,
+      "1200": 12,
+      "1350": 20,
+      "1400": 47,
+      "1500": 26,
+      "1600": 58
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Qeqertasussuk-Greenland": {
+    "name": "Qeqertasussuk",
+    "other_names": [
+      "Southern Disko Bay",
+      "Saqqaq Frozen Site"
+    ],
+    "coords": [
+      68.375,
+      -52.95833
+    ],
+    "country": "Greenland",
+    "key": "Qeqertasussuk-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2400": 21,
+      "-1800": 34,
+      "-1400": 24
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Qeqertat Island Town-Nunavut": {
+    "name": "Qeqertat Island Town",
+    "other_names": [
+      "Igloolik Island Dorset/Thule Town",
+      "Igloolik",
+      "Iglulik",
+      "Foxe Basin Dorset-Thule"
+    ],
+    "coords": [
+      69.20833,
+      -81.79167
+    ],
+    "country": "Nunavut",
+    "key": "Qeqertat Island Town-Nunavut",
+    "region_id": "ncan_western_central_arctic",
+    "region": "ncan_western_central_arctic",
+    "population": {
+      "-1000": 110,
+      "-800": 140,
+      "200": 290,
+      "400": 180,
+      "1100": 550,
+      "1200": 320,
+      "1500": 620
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Qilakitsoq-Greenland": {
+    "name": "Qilakitsoq",
+    "other_names": [
+      "Uummannaq Mummies",
+      "Nuussuaq North"
+    ],
+    "coords": [
+      70.625,
+      -52.375
+    ],
+    "country": "Greenland",
+    "key": "Qilakitsoq-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1300": 19,
+      "1475": 36,
+      "1600": 44
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Qilertaasalik-Greenland": {
+    "name": "Qilertaasalik",
+    "other_names": [
+      "Nunniffiit Saqqaq",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      72.79167,
+      -55.04167
+    ],
+    "country": "Greenland",
+    "key": "Qilertaasalik-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2200": 3,
+      "-1500": 4,
+      "-900": 3,
+      "1200": 6,
+      "1350": 9,
+      "1500": 12,
+      "1600": 12
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Qimatulivissaa (Pukkitsoq)-Greenland": {
+    "name": "Qimatulivissaa (Pukkitsoq)",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      61.04167,
+      -46.79167
+    ],
+    "country": "Greenland",
+    "key": "Qimatulivissaa (Pukkitsoq)-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1200": 9,
+      "1350": 15,
+      "1500": 20,
+      "1600": 19
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Qinngua (63.93,-50.92)-Greenland": {
+    "name": "Qinngua",
+    "other_names": [
+      "Nunniffiit Norse",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      63.92798,
+      -50.92096
+    ],
+    "country": "Greenland",
+    "key": "Qinngua (63.93,-50.92)-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1000": 13,
+      "1150": 26,
+      "1200": 24,
+      "1250": 27,
+      "1340": 10,
+      "1350": 41,
+      "1500": 53,
+      "1600": 50
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Qinngua (64.26,-50.86)-Greenland": {
+    "name": "Qinngua",
+    "other_names": [
+      "Nunniffiit Norse",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      64.25693,
+      -50.85562
+    ],
+    "country": "Greenland",
+    "key": "Qinngua (64.26,-50.86)-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1000": 21,
+      "1150": 41,
+      "1200": 29,
+      "1250": 43,
+      "1340": 16,
+      "1350": 50,
+      "1500": 64,
+      "1600": 60
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Qinngua-Greenland": {
+    "name": "Qinngua",
+    "other_names": [
+      "Nunniffiit Norse",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      61.26558,
+      -48.46037
+    ],
+    "country": "Greenland",
+    "key": "Qinngua-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1000": 5,
+      "1150": 11,
+      "1200": 13,
+      "1250": 12,
+      "1340": 8,
+      "1350": 23,
+      "1410": 4,
+      "1500": 29,
+      "1600": 27
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Qissivik-Greenland": {
+    "name": "Qissivik",
+    "other_names": [
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Independence I",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      83.10625,
+      -32.89238
+    ],
+    "country": "Greenland",
+    "key": "Qissivik-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "-2400": 3,
+      "-2000": 4,
+      "-1700": 3,
+      "-400": 3,
+      "1": 3,
+      "350": 3,
+      "1200": 5,
+      "1350": 6,
+      "1500": 7,
+      "1600": 6
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Qitermiut-Greenland": {
+    "name": "Qitermiut",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      69.54167,
+      -50.79167
+    ],
+    "country": "Greenland",
+    "key": "Qitermiut-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1200": 9,
+      "1350": 16,
+      "1500": 20,
+      "1600": 19
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Qoornoq-Greenland": {
+    "name": "Qoornoq",
+    "other_names": [
+      "Nuuk Fjord Island",
+      "Qornoq",
+      "Nunniffiit Norse",
+      "Nunniffiit Saqqaq",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      64.5333,
+      -51.1
+    ],
+    "country": "Greenland",
+    "key": "Qoornoq-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2200": 3,
+      "-1500": 6,
+      "-900": 3,
+      "1000": 5,
+      "1150": 11,
+      "1200": 29,
+      "1250": 11,
+      "1340": 4,
+      "1350": 19,
+      "1450": 52,
+      "1500": 25,
+      "1600": 64
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Qorlortoq (Norse E34)-Greenland": {
+    "name": "Qorlortoq (Norse E34)",
+    "other_names": [
+      "Tunulliarfik Waterfall Farm",
+      "E34"
+    ],
+    "coords": [
+      61.2,
+      -45.5167
+    ],
+    "country": "Greenland",
+    "key": "Qorlortoq (Norse E34)-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1020": 7,
+      "1220": 15,
+      "1380": 9
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Qunneq-Greenland": {
+    "name": "Qunneq",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      65.60931,
+      -51.80352
+    ],
+    "country": "Greenland",
+    "key": "Qunneq-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1200": 10,
+      "1350": 17,
+      "1500": 22,
+      "1600": 21
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Reliance Taltheilei Village-Northwest Territories": {
+    "name": "Reliance Taltheilei Village",
+    "other_names": [
+      "Fort Reliance East Arm Settlement"
+    ],
+    "coords": [
+      62.7,
+      -109.1667
+    ],
+    "country": "Northwest Territories",
+    "key": "Reliance Taltheilei Village-Northwest Territories",
+    "region_id": "ncan_mackenzie_dene_subarctic",
+    "region": "ncan_mackenzie_dene_subarctic",
+    "population": {
+      "300": 80,
+      "900": 190,
+      "1400": 260
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Resolute (M1)-Canada": {
+    "name": "Resolute (M1)",
+    "other_names": [
+      "Qausuittuq",
+      "Cornwallis Island",
+      "QdLe-1"
+    ],
+    "coords": [
+      74.6833,
+      -94.8833
+    ],
+    "country": "Canada",
+    "key": "Resolute (M1)-Canada",
+    "region_id": "ncan_eastern_high_arctic_baffin",
+    "region": "ncan_eastern_high_arctic_baffin",
+    "population": {
+      "1100": 110,
+      "1300": 195,
+      "1500": 160
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Revet-Greenland": {
+    "name": "Revet",
+    "other_names": [
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      74.45833,
+      -21.79167
+    ],
+    "country": "Greenland",
+    "key": "Revet-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "-400": 3,
+      "1": 3,
+      "350": 3,
+      "1200": 6,
+      "1350": 8,
+      "1500": 9,
+      "1600": 8
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Ruin Island-Greenland": {
+    "name": "Ruin Island",
+    "other_names": [
+      "Ruinø",
+      "Inglefield Land",
+      "Marshall Bay",
+      "Glacier Bugt",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      78.8333,
+      -69.1667
+    ],
+    "country": "Greenland",
+    "key": "Ruin Island-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1200": 26,
+      "1300": 37,
+      "1350": 7,
+      "1500": 8,
+      "1600": 6
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Saattormiut-Greenland": {
+    "name": "Saattormiut",
+    "other_names": [
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Saqqaq",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      65.54167,
+      -52.95833
+    ],
+    "country": "Greenland",
+    "key": "Saattormiut-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2200": 10,
+      "-1500": 18,
+      "-900": 9,
+      "-400": 11,
+      "1": 19,
+      "350": 13,
+      "1200": 31,
+      "1350": 52,
+      "1500": 67,
+      "1600": 63
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Saattut-Greenland": {
+    "name": "Saattut",
+    "other_names": [
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Saqqaq",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      68.625,
+      -51.04167
+    ],
+    "country": "Greenland",
+    "key": "Saattut-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2200": 6,
+      "-1500": 11,
+      "-900": 5,
+      "-400": 7,
+      "1": 11,
+      "350": 8,
+      "1200": 17,
+      "1350": 28,
+      "1500": 36,
+      "1600": 34
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Sakiviup Qeqertaa-Greenland": {
+    "name": "Sakiviup Qeqertaa",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      72.50366,
+      -54.75222
+    ],
+    "country": "Greenland",
+    "key": "Sakiviup Qeqertaa-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1200": 9,
+      "1350": 15,
+      "1500": 19,
+      "1600": 18
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Sandhavn (Norse E131)-Greenland": {
+    "name": "Sandhavn (Norse E131)",
+    "other_names": [
+      "Qoornoq South",
+      "Kitsissut Harbor",
+      "E131"
+    ],
+    "coords": [
+      60.05,
+      -44.8
+    ],
+    "country": "Greenland",
+    "key": "Sandhavn (Norse E131)-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1050": 11,
+      "1250": 24,
+      "1400": 13
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Sandnes-Greenland": {
+    "name": "Sandnes",
+    "other_names": [
+      "Kilaersarfik",
+      "Ameralik Fjord",
+      "V51"
+    ],
+    "coords": [
+      64.2439,
+      -50.175
+    ],
+    "country": "Greenland",
+    "key": "Sandnes-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1020": 21,
+      "1200": 44,
+      "1340": 24
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Sandodden-Greenland": {
+    "name": "Sandodden",
+    "other_names": [
+      "Nunniffiit Saqqaq",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      70.625,
+      -25.875
+    ],
+    "country": "Greenland",
+    "key": "Sandodden-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "-2200": 3,
+      "-1500": 3,
+      "-900": 3,
+      "1200": 4,
+      "1350": 10,
+      "1500": 13,
+      "1600": 12
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Saqqaq-Greenland": {
+    "name": "Saqqaq",
+    "other_names": [
+      "Sarqaq",
+      "Niaqornak",
+      "Disko Bay North"
+    ],
+    "coords": [
+      70.0111,
+      -51.9472
+    ],
+    "country": "Greenland",
+    "key": "Saqqaq-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2200": 22,
+      "-1200": 36,
+      "1400": 54,
+      "1600": 66
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Sarqarmiut-Greenland": {
+    "name": "Sarqarmiut",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      66.375,
+      -35.45833
+    ],
+    "country": "Greenland",
+    "key": "Sarqarmiut-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "1200": 5,
+      "1350": 12,
+      "1500": 15,
+      "1600": 15
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Saskatoon Mountain-Canada": {
+    "name": "Saskatoon Mountain",
+    "other_names": [
+      "GhQq-1",
+      "Grande Prairie Beaverlodge"
+    ],
+    "coords": [
+      55.225,
+      -119.295
+    ],
+    "country": "Canada",
+    "key": "Saskatoon Mountain-Canada",
+    "region_id": "ncan_mackenzie_dene_subarctic",
+    "region": "ncan_mackenzie_dene_subarctic",
+    "population": {
+      "-7400": 50,
+      "-3000": 75,
+      "300": 95
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Scoresbysund (Kangikajik)-Greenland": {
+    "name": "Scoresbysund (Kangikajik)",
+    "other_names": [
+      "Ittoqqortoormiit",
+      "Cape Brewster",
+      "Nuua",
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      70.54167,
+      -22.04167
+    ],
+    "country": "Greenland",
+    "key": "Scoresbysund (Kangikajik)-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "-400": 3,
+      "1": 5,
+      "350": 3,
+      "1200": 5,
+      "1350": 25,
+      "1500": 41,
+      "1600": 49
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Sermermiut-Greenland": {
+    "name": "Sermermiut",
+    "other_names": [
+      "Ilulissat Icefjord",
+      "Kangia",
+      "Jakobshavn"
+    ],
+    "coords": [
+      69.20833,
+      -50.95833
+    ],
+    "country": "Greenland",
+    "key": "Sermermiut-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2000": 26,
+      "-500": 38,
+      "500": 46,
+      "1300": 98,
+      "1600": 128
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Serratit-Greenland": {
+    "name": "Serratit",
+    "other_names": [
+      "Nunniffiit Norse",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      60.04167,
+      -43.54167
+    ],
+    "country": "Greenland",
+    "key": "Serratit-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1000": 3,
+      "1150": 7,
+      "1200": 4,
+      "1250": 8,
+      "1340": 5,
+      "1350": 9,
+      "1410": 3,
+      "1500": 12,
+      "1600": 11
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Shoran Lake-Canada": {
+    "name": "Shoran Lake",
+    "other_names": [
+      "Thomsen River",
+      "Banks Island",
+      "PjRa-1"
+    ],
+    "coords": [
+      73.5333,
+      -120.3667
+    ],
+    "country": "Canada",
+    "key": "Shoran Lake-Canada",
+    "region_id": "ncan_western_central_arctic",
+    "region": "ncan_western_central_arctic",
+    "population": {
+      "-1800": 35,
+      "-1200": 55
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Sillisit (Norse E20)-Greenland": {
+    "name": "Sillisit (Norse E20)",
+    "other_names": [
+      "Sissarissoq",
+      "Tunulliarfik West",
+      "E20"
+    ],
+    "coords": [
+      61.125,
+      -45.54167
+    ],
+    "country": "Greenland",
+    "key": "Sillisit (Norse E20)-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1050": 8,
+      "1250": 16,
+      "1380": 10
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Simiutaluk-Greenland": {
+    "name": "Simiutaluk",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      67.79167,
+      -53.625
+    ],
+    "country": "Greenland",
+    "key": "Simiutaluk-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1200": 6,
+      "1350": 10,
+      "1500": 13,
+      "1600": 13
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Siniffik-Greenland": {
+    "name": "Siniffik",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      69.3602,
+      -52.8936
+    ],
+    "country": "Greenland",
+    "key": "Siniffik-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1200": 8,
+      "1350": 13,
+      "1500": 17,
+      "1600": 16
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Skjoldungen-Greenland": {
+    "name": "Skjoldungen",
+    "other_names": [
+      "Saqqisikuik",
+      "Southeast Greenland"
+    ],
+    "coords": [
+      63.2833,
+      -41.4833
+    ],
+    "country": "Greenland",
+    "key": "Skjoldungen-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1350": 28,
+      "1500": 48,
+      "1600": 57
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Skraeling Island Winter Town-Nunavut": {
+    "name": "Skraeling Island Winter Town",
+    "other_names": [
+      "Smith Sound Thule Metropolis"
+    ],
+    "coords": [
+      78.8833,
+      -75.6
+    ],
+    "country": "Nunavut",
+    "key": "Skraeling Island Winter Town-Nunavut",
+    "region_id": "ncan_eastern_high_arctic_baffin",
+    "region": "ncan_eastern_high_arctic_baffin",
+    "population": {
+      "-500": 90,
+      "600": 210,
+      "1250": 360,
+      "1400": 320
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Skraeling Island-Canada": {
+    "name": "Skraeling Island",
+    "other_names": [
+      "Alexandra Fiord",
+      "Bache Peninsula",
+      "SfFk-4"
+    ],
+    "coords": [
+      78.9083,
+      -75.6667
+    ],
+    "country": "Canada",
+    "key": "Skraeling Island-Canada",
+    "region_id": "ncan_eastern_high_arctic_baffin",
+    "region": "ncan_eastern_high_arctic_baffin",
+    "population": {
+      "1150": 85,
+      "1300": 150,
+      "1450": 110
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Skurenæs-Greenland": {
+    "name": "Skurenæs",
+    "other_names": [
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Independence I",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      82.2328,
+      -33.6183
+    ],
+    "country": "Greenland",
+    "key": "Skurenæs-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "-2400": 4,
+      "-2000": 5,
+      "-1700": 3,
+      "-400": 3,
+      "1": 3,
+      "350": 3,
+      "1200": 5,
+      "1350": 6,
+      "1500": 7,
+      "1600": 6
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "South of Qaqqaitsut-Greenland": {
+    "name": "South of Qaqqaitsut",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      79.11833,
+      -66.85167
+    ],
+    "country": "Greenland",
+    "key": "South of Qaqqaitsut-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1200": 4,
+      "1350": 5,
+      "1500": 6,
+      "1600": 5
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Suess Land-Greenland": {
+    "name": "Suess Land",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      73.125,
+      -24.95833
+    ],
+    "country": "Greenland",
+    "key": "Suess Land-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "1200": 7,
+      "1350": 8,
+      "1500": 10,
+      "1600": 8
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Sulussuutikajik-Greenland": {
+    "name": "Sulussuutikajik",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      70.04167,
+      -22.875
+    ],
+    "country": "Greenland",
+    "key": "Sulussuutikajik-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "1200": 4,
+      "1350": 10,
+      "1500": 13,
+      "1600": 12
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Taltheilei Narrows-Canada": {
+    "name": "Taltheilei Narrows",
+    "other_names": [
+      "Great Slave Lake",
+      "McLeod Bay",
+      "KdLw-1"
+    ],
+    "coords": [
+      62.5833,
+      -111.5167
+    ],
+    "country": "Canada",
+    "key": "Taltheilei Narrows-Canada",
+    "region_id": "ncan_mackenzie_dene_subarctic",
+    "region": "ncan_mackenzie_dene_subarctic",
+    "population": {
+      "-600": 45,
+      "200": 85,
+      "1000": 130,
+      "1500": 160
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Tangodden-Greenland": {
+    "name": "Tangodden",
+    "other_names": [
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      76.9261,
+      -20.3422
+    ],
+    "country": "Greenland",
+    "key": "Tangodden-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "-400": 3,
+      "1": 3,
+      "350": 3,
+      "1200": 5,
+      "1350": 6,
+      "1500": 7,
+      "1600": 6
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Tarsartuup Tasersua-Greenland": {
+    "name": "Tarsartuup Tasersua",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      64.99807,
+      -50.09403
+    ],
+    "country": "Greenland",
+    "key": "Tarsartuup Tasersua-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1200": 12,
+      "1350": 20,
+      "1500": 25,
+      "1600": 24
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Tasiusaq (Norse E2)-Greenland": {
+    "name": "Tasiusaq (Norse E2)",
+    "other_names": [
+      "Tingimiut",
+      "Sermilik Fjord",
+      "E2"
+    ],
+    "coords": [
+      61.1417,
+      -45.625
+    ],
+    "country": "Greenland",
+    "key": "Tasiusaq (Norse E2)-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1000": 8,
+      "1200": 17,
+      "1380": 11
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Trout Lake (Sambaa K'e)-Canada": {
+    "name": "Trout Lake (Sambaa K'e)",
+    "other_names": [
+      "Dehcho",
+      "JlRa-1"
+    ],
+    "coords": [
+      60.4333,
+      -121.25
+    ],
+    "country": "Canada",
+    "key": "Trout Lake (Sambaa K'e)-Canada",
+    "region_id": "ncan_mackenzie_dene_subarctic",
+    "region": "ncan_mackenzie_dene_subarctic",
+    "population": {
+      "-1000": 45,
+      "500": 85,
+      "1300": 130,
+      "1600": 150
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Tulugartalik-Greenland": {
+    "name": "Tulugartalik",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      62.45833,
+      -49.95833
+    ],
+    "country": "Greenland",
+    "key": "Tulugartalik-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1200": 7,
+      "1350": 12,
+      "1500": 16,
+      "1600": 15
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Tungatsivvik-Canada": {
+    "name": "Tungatsivvik",
+    "other_names": [
+      "Iqaluit Outer",
+      "Peterhead Inlet",
+      "KkDo-3"
+    ],
+    "coords": [
+      63.79167,
+      -68.625
+    ],
+    "country": "Canada",
+    "key": "Tungatsivvik-Canada",
+    "region_id": "ncan_eastern_high_arctic_baffin",
+    "region": "ncan_eastern_high_arctic_baffin",
+    "population": {
+      "0": 85,
+      "800": 160,
+      "1400": 240,
+      "1600": 280
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Tupersuai (Paamiut)-Greenland": {
+    "name": "Tupersuai (Paamiut)",
+    "other_names": [
+      "Frederikshåb",
+      "Southwest Coast"
+    ],
+    "coords": [
+      62.04167,
+      -49.70833
+    ],
+    "country": "Greenland",
+    "key": "Tupersuai (Paamiut)-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1200": 28,
+      "1450": 48,
+      "1600": 61
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Tuukkaata Illukui-Greenland": {
+    "name": "Tuukkaata Illukui",
+    "other_names": [
+      "Nunniffiit Saqqaq",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      64.45833,
+      -51.54167
+    ],
+    "country": "Greenland",
+    "key": "Tuukkaata Illukui-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2200": 11,
+      "-1500": 20,
+      "-900": 10,
+      "1200": 32,
+      "1350": 55,
+      "1500": 71,
+      "1600": 67
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Tuullittalik-Greenland": {
+    "name": "Tuullittalik",
+    "other_names": [
+      "Nunniffiit Saqqaq",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      70.70833,
+      -51.375
+    ],
+    "country": "Greenland",
+    "key": "Tuullittalik-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2200": 4,
+      "-1500": 8,
+      "-900": 4,
+      "1200": 15,
+      "1350": 25,
+      "1500": 32,
+      "1600": 30
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Uingasoq-Greenland": {
+    "name": "Uingasoq",
+    "other_names": [
+      "Nunniffiit Late Dorset",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      78.95833,
+      -68.625
+    ],
+    "country": "Greenland",
+    "key": "Uingasoq-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "650": 6,
+      "900": 9,
+      "1150": 5,
+      "1200": 6,
+      "1350": 7,
+      "1500": 8,
+      "1600": 7
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Umiatsiaasat-Greenland": {
+    "name": "Umiatsiaasat",
+    "other_names": [
+      "Nunniffiit Saqqaq",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      66.31105,
+      -49.9173
+    ],
+    "country": "Greenland",
+    "key": "Umiatsiaasat-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "-2200": 3,
+      "-1500": 5,
+      "-900": 3,
+      "1200": 8,
+      "1350": 13,
+      "1500": 17,
+      "1600": 16
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Umingmak-Canada": {
+    "name": "Umingmak",
+    "other_names": [
+      "Banks Island Muskox Site",
+      "PjRa-2"
+    ],
+    "coords": [
+      73.4833,
+      -119.3667
+    ],
+    "country": "Canada",
+    "key": "Umingmak-Canada",
+    "region_id": "ncan_western_central_arctic",
+    "region": "ncan_western_central_arctic",
+    "population": {
+      "-1500": 45,
+      "-1200": 60
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Umiviarssuk (V52a)-Greenland": {
+    "name": "Umiviarssuk (V52a)",
+    "other_names": [
+      "Umiiviarsuk",
+      "Ameralla North",
+      "V52a"
+    ],
+    "coords": [
+      64.2333,
+      -50.1
+    ],
+    "country": "Greenland",
+    "key": "Umiviarssuk (V52a)-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1050": 6,
+      "1200": 12,
+      "1340": 6
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Unartoq Convent (Norse E149)-Greenland": {
+    "name": "Unartoq Convent (Norse E149)",
+    "other_names": [
+      "Uunartoq",
+      "Benedictine Nunnery",
+      "E149"
+    ],
+    "coords": [
+      60.5167,
+      -45.3333
+    ],
+    "country": "Greenland",
+    "key": "Unartoq Convent (Norse E149)-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1100": 13,
+      "1280": 26,
+      "1400": 15
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Undir Hofda-Greenland": {
+    "name": "Undir Hofda",
+    "other_names": [
+      "Undir Höfða",
+      "Igaliku Kujalleq",
+      "Søndre Igaliku",
+      "E66"
+    ],
+    "coords": [
+      60.8833,
+      -45.2833
+    ],
+    "country": "Greenland",
+    "key": "Undir Hofda-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1050": 14,
+      "1250": 29,
+      "1380": 19
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Upernavik Kujalleq-Greenland": {
+    "name": "Upernavik Kujalleq",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      72.1578,
+      -55.5308
+    ],
+    "country": "Greenland",
+    "key": "Upernavik Kujalleq-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1200": 11,
+      "1350": 18,
+      "1500": 23,
+      "1600": 22
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Upernivik (65.71,-52.96)-Greenland": {
+    "name": "Upernivik",
+    "other_names": [
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      65.70833,
+      -52.95833
+    ],
+    "country": "Greenland",
+    "key": "Upernivik (65.71,-52.96)-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1200": 13,
+      "1350": 22,
+      "1500": 28,
+      "1600": 26
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Upernivik-Greenland": {
+    "name": "Upernivik",
+    "other_names": [
+      "Nunniffiit Saqqaq",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      66.04167,
+      -36.375
+    ],
+    "country": "Greenland",
+    "key": "Upernivik-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "-2200": 3,
+      "-1500": 4,
+      "-900": 3,
+      "1200": 6,
+      "1350": 14,
+      "1500": 18,
+      "1600": 17
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Vagar-Greenland": {
+    "name": "Vagar",
+    "other_names": [
+      "Vágar",
+      "Qorlortoq South",
+      "E162"
+    ],
+    "coords": [
+      60.6333,
+      -45.3167
+    ],
+    "country": "Greenland",
+    "key": "Vagar-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1050": 11,
+      "1250": 23,
+      "1380": 14
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Vatnahverfi-Greenland": {
+    "name": "Vatnahverfi",
+    "other_names": [
+      "Russip Kuua",
+      "E71",
+      "E167"
+    ],
+    "coords": [
+      60.8167,
+      -45.3833
+    ],
+    "country": "Greenland",
+    "key": "Vatnahverfi-Greenland",
+    "region_id": "ncan_greenland_west_norse_kalaallit",
+    "region": "ncan_greenland_west_norse_kalaallit",
+    "population": {
+      "1050": 21,
+      "1250": 46,
+      "1400": 22
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  },
+  "Zoolog Elv-Greenland": {
+    "name": "Zoolog Elv",
+    "other_names": [
+      "Nunniffiit Greenlandic Dorset",
+      "Nunniffiit Independence I",
+      "Nunniffiit Thule"
+    ],
+    "coords": [
+      82.1767,
+      -31.0622
+    ],
+    "country": "Greenland",
+    "key": "Zoolog Elv-Greenland",
+    "region_id": "ncan_greenland_east_high_north",
+    "region": "ncan_greenland_east_high_north",
+    "population": {
+      "-2400": 4,
+      "-2000": 6,
+      "-1700": 3,
+      "-400": 3,
+      "1": 3,
+      "350": 3,
+      "1200": 5,
+      "1350": 7,
+      "1500": 8,
+      "1600": 6
+    },
+    "sources": [
+      "CENTAUR"
+    ]
+  }
+}

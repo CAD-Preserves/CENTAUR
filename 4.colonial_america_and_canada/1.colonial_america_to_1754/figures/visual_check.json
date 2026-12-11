@@ -1,0 +1,32 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "inspected_at": "2026-11-18T16:35:00Z",
+  "figures": [
+    {
+      "file": "fig1_colonial_america_to_1754_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Dual-panel mainland/borderlands (50°N-20°N) and Alaska contact map; 11 non-overlapping callouts (7 mainland, 4 Alaska) including New York (22k), Nanih Waiya (20k), and Sitka (950); 5-column legend below."
+    },
+    {
+      "file": "fig2_colonial_america_to_1754_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A tracks Indigenous decline alongside colonial Virginia/Massachusetts rise from 1500AD to 1754AD; Panel B aggregate dips near 1,5M then rebounds to ~2,43M."
+    },
+    {
+      "file": "fig3_colonial_america_to_1754_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A stacked shares shift from western/trans-Appalachian dominance toward Atlantic colonies by 1754AD; Panel B horizontal bars span 760k down to 140k with bottom-right legend."
+    },
+    {
+      "file": "fig4_colonial_america_to_1754_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A rank-size plot spans n=1.225 settlements up to 22k; Panel B ranks New York (22k), Philadelphia (20,5k), and Nanih Waiya (20k) down to Fairfield (4,2k) cleanly."
+    }
+  ]
+}

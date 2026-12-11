@@ -1,0 +1,32 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "inspected_at": "2026-11-18T16:35:00Z",
+  "figures": [
+    {
+      "file": "fig1_northern_plains_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Four-zone Missouri-Platte vector basin map with 40N/100W graticules; 7 well-separated badges show Blood Run (3,5k), Sully (2,6k), Utz (2,6k), Mitchell (2,2k), Double Ditch (1,9k), Paint Creek (1,6k), and Burkett (1,5k)."
+    },
+    {
+      "file": "fig2_northern_plains_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A plots 4 sub-regions peaking up to ~114k in Platte-Lower Missouri; Panel B tracks aggregate climbing to ~237k before declining to ~177k at 1600AD within +/-8% shading and 4-sided spines."
+    },
+    {
+      "file": "fig3_northern_plains_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A share evolution stays near 35-48% for Platte-Lower Missouri across 10000BC-1600AD; Panel B paired bars label peaks 114k, 73k, 36,5k, and 29k cleanly inside 0-140k axis bounds."
+    },
+    {
+      "file": "fig4_northern_plains_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A log-log scatter for n=295 Northern Plains sites ranges from ~50 to 3,5k; Panel B ranks Blood Run (3,5k), Sully (2,6k), Utz (2,6k), Mitchell (2,2k) down to Scattered Village (1,3k) with comma-decimal x-ticks."
+    }
+  ]
+}

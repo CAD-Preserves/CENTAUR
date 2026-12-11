@@ -1,0 +1,32 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "inspected_at": "2026-11-18T16:35:00Z",
+  "figures": [
+    {
+      "file": "fig1_colonial_america_to_1783_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Dual-panel mainland and Alaska map with 11 non-overlapping callouts (7 mainland including Philadelphia 36k, Boston 16k and Charleston 12,5k, plus 4 Alaskan including Kodiak 750 and Sitka 700); 26-item 5-column legend cleanly framed below."
+    },
+    {
+      "file": "fig2_colonial_america_to_1783_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A plots 1754AD-1783AD trajectories led by Virginia climbing to 601,4k with plain k ticks; Panel B aggregate rises steadily from 2,43M to 4,07M within +/-8% band; 8-item legend below."
+    },
+    {
+      "file": "fig3_colonial_america_to_1783_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A stacked share evolution shows colonial Atlantic growth from 1754AD to 1783AD; Panel B horizontal paired bars label 601,4k down to 201,5k clearly above bottom-right legend, with 9-item legend below."
+    },
+    {
+      "file": "fig4_colonial_america_to_1783_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A log-log rank-size plot spans n=1.485 settlements with human-readable ticks (100, 1k, 10k; zero scientific notation); Panel B bars rank Philadelphia (36k) and New York (25k) down to Dartmouth (6,8k) with x-ticks to 40k."
+    }
+  ]
+}

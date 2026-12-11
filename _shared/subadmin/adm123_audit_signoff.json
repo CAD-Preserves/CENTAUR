@@ -1,0 +1,251 @@
+{
+  "approved_at": "2026-12-07T08:49:44.241Z",
+  "auditor_conv_id": "7450d5a8-b7ae-4516-8e82-3db5e4517a7a",
+  "auditor_role": "viscount_adm123_auditor",
+  "layers_verified": [
+    {
+      "adm_level": 2,
+      "layer_id": "CENTAUR_ADM2_US_AHCB_CENSUS",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm2/CENTAUR_adm2_1700.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm2/CENTAUR_adm2_1750.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm2/CENTAUR_adm2_1800.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm2/CENTAUR_adm2_1850.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm2/CENTAUR_adm2_1880.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm2/CENTAUR_adm2_1900.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm2/CENTAUR_adm2_1950.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm2/CENTAUR_adm2_2000.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm2/CENTAUR_adm2_2024.png"
+      ],
+      "recorded_at": "2026-12-07T05:01:19.374Z",
+      "source": "Newberry Library Atlas of Historical County Boundaries Gen05 (1629-2000); US Census Bureau CB 2020/2024 Counties; ICPSR 2896 & US Census Apportionment/PopEst",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "CENTAUR_ADM2_CA_BOREALIS_CDS",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm2/CENTAUR_adm2_1700.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm2/CENTAUR_adm2_1800.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm2/CENTAUR_adm2_1850.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm2/CENTAUR_adm2_1880.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm2/CENTAUR_adm2_1900.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm2/CENTAUR_adm2_1950.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm2/CENTAUR_adm2_2000.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm2/CENTAUR_adm2_2024.png"
+      ],
+      "recorded_at": "2026-12-07T05:01:19.453Z",
+      "source": "Borealis UNI-CEN / CCRI Historical Census Divisions (1881-2021); Pre-Confederation LC/UC/Maritime Colonial Districts & Censuses",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "CENTAUR_ADM2_OHM_HI_COLONIAL",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm2/CENTAUR_adm2_1700.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm2/CENTAUR_adm2_1750.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm2/CENTAUR_adm2_1800.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm2/CENTAUR_adm2_1850.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm2/CENTAUR_adm2_1880.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm2/CENTAUR_adm2_1900.png"
+      ],
+      "recorded_at": "2026-12-07T05:01:19.530Z",
+      "source": "OpenHistoricalMap Colonial New France Seigneurial Parishes & Districts (1663-1763); Hawaii Statewide GIS Program (Traditional Moku Boundaries, 1791-1905)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "CENTAUR_ADM3_US_CENSUS_COUSUB",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm3/CENTAUR_adm3_2000.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm3/CENTAUR_adm3_2024.png"
+      ],
+      "recorded_at": "2026-12-07T05:01:19.612Z",
+      "source": "U.S. Census Bureau Cartographic Boundary County Subdivisions MCDs/CCDs (cb_2019/2020/2024_us_cousub_500k) & Subcounty PopEst",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "CENTAUR_ADM3_CA_BOREALIS_CSDS",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm3/CENTAUR_adm3_1880.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm3/CENTAUR_adm3_1900.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm3/CENTAUR_adm3_1950.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm3/CENTAUR_adm3_2000.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm3/CENTAUR_adm3_2024.png"
+      ],
+      "recorded_at": "2026-12-07T05:01:19.694Z",
+      "source": "Borealis / CCRI & Statistics Canada Historical Census Subdivisions (ca_csd 1851-2021) & StatCan Table 17-10-0155",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "CENTAUR_ADM3_OHM_HI_TOWNS_AHUPUAA",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm3/CENTAUR_adm3_1700.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm3/CENTAUR_adm3_1750.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm3/CENTAUR_adm3_1800.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm3/CENTAUR_adm3_1850.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm3/CENTAUR_adm3_1880.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm3/CENTAUR_adm3_1900.png"
+      ],
+      "recorded_at": "2026-12-07T05:01:19.776Z",
+      "source": "OpenHistoricalMap Historical US Towns & Townships (1643-2026); Hawaii Statewide GIS Program (Traditional Ahupuaa 1791-1905)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "CENTAUR_ADM1_OHM_BORDERS",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm1/CENTAUR_adm1_1600.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm1/CENTAUR_adm1_1700.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm1/CENTAUR_adm1_1750.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm1/CENTAUR_adm1_1790.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm1/CENTAUR_adm1_1800.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm1/CENTAUR_adm1_1820.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm1/CENTAUR_adm1_1840.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm1/CENTAUR_adm1_1850.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm1/CENTAUR_adm1_1860.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm1/CENTAUR_adm1_1870.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm1/CENTAUR_adm1_1880.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm1/CENTAUR_adm1_1900.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm1/CENTAUR_adm1_1950.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm1/CENTAUR_adm1_2000.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm1/CENTAUR_adm1_2024.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm1/qa_adm1_1790.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm1/qa_adm1_1800.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm1/qa_adm1_1810.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm1/qa_adm1_1820.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm1/qa_adm1_1840.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm1/qa_adm1_1850.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm1/qa_adm1_1860.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm1/qa_adm1_1870.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm1/qa_adm1_1880.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm1/qa_adm1_1900.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm1/qa_adm1_1950.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm1/qa_adm1_2000.png",
+        "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm1/qa_adm1_2024.png"
+      ],
+      "recorded_at": "2026-12-07T08:11:55.602Z",
+      "source": "OHM + Colonial HGIS + Forstall (1996) U.S. Census Historical State/Territory Series (1790-1900) + US Census (1910-2024) + StatCan + Statbank Greenland + Kingdom of Hawaii Surveys",
+      "tier": "hgis_vector"
+    }
+  ],
+  "protocol_version": "9.0_adm123_swarm",
+  "region": "CENTAUR",
+  "round": 3,
+  "status": "APPROVED",
+  "summary_notes": [
+    {
+      "note": "Round 3 PASS: Verified all Round 1 & Round 2 fixes in CENTAUR_ADM1_OHM_BORDERS (US 1790-1900 historical series, 5% ADM2 completeness guard, county collision guard, NM 1810, qa_adm1_1880 density rendering, HI Island Governorship) plus all 6 ADM2/ADM3 layers, attestation, enumerations, E_audit_and_spotcheck (errors=0), audit_areal_masks (errors=0), and G_audit_adm_comprehensiveness (L1 99.9%, L2 83.4%, L3 59.8%, enum 89.1%)."
+    }
+  ],
+  "verified_by_separate_auditor": true,
+  "visual_audits": [
+    {
+      "audited_at": "2026-12-07T05:47:33.641Z",
+      "auditor_id": "7450d5a8-b7ae-4516-8e82-3db5e4517a7a",
+      "layer_id": "CENTAUR_ADM2_US_AHCB_CENSUS",
+      "notes": "AtlasHCB 1700-2000 & TIGER CB 2020/2024 US counties and 1880 Alaska census districts align crisply with coastlines and survey lines; minor note: 1850 SC/NM county matching gaps and 1950/2024 vector plot crop AK/HI.",
+      "png": "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm2/CENTAUR_adm2_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T05:47:33.723Z",
+      "auditor_id": "7450d5a8-b7ae-4516-8e82-3db5e4517a7a",
+      "layer_id": "CENTAUR_ADM2_CA_BOREALIS_CDS",
+      "notes": "1800 Lower/Upper Canada & Maritime counties clamp 1825/1828/1851 census counts backward (e.g. Halifax NS 49k in 1800); 1850 LC/UC counties largely unenumerated causing 103k/41k ADM1 aggregation failure.",
+      "png": "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm2/CENTAUR_adm2_1800.png",
+      "status": "REJECT"
+    },
+    {
+      "audited_at": "2026-12-07T05:47:33.807Z",
+      "auditor_id": "7450d5a8-b7ae-4516-8e82-3db5e4517a7a",
+      "layer_id": "CENTAUR_ADM2_OHM_HI_COLONIAL",
+      "notes": "1700 and 1750 New France ADM2 maps include anachronistic 1780s-1840s British Eastern Townships & Gaspe Loyalist townships (Stanstead, Sherbrooke, Stoke/Hampden/Ditton, Cox, Hope, New Richmond) from LC 1825-44 census.",
+      "png": "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm2/CENTAUR_adm2_1700.png",
+      "status": "REJECT"
+    },
+    {
+      "audited_at": "2026-12-07T05:47:33.966Z",
+      "auditor_id": "7450d5a8-b7ae-4516-8e82-3db5e4517a7a",
+      "layer_id": "CENTAUR_ADM3_CA_BOREALIS_CSDS",
+      "notes": "Borealis/CCRI and StatCan CSDs (1880-2024) render cleanly across QC/ON/Maritimes (1880), Western/Northern Canada (1900-1950), and Nunavut (2000-2024) with credible CSD census totals.",
+      "png": "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm3/CENTAUR_adm3_1950.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T05:47:34.063Z",
+      "auditor_id": "7450d5a8-b7ae-4516-8e82-3db5e4517a7a",
+      "layer_id": "CENTAUR_ADM3_OHM_HI_TOWNS_AHUPUAA",
+      "notes": "OHM US colonial/early-republic towns & townships (1700-1900) and 727 Hawaii Statewide GIS traditional ahupuaa (1800-1900) render crisply without fabricated polygons or fake populations.",
+      "png": "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm3/CENTAUR_adm3_1850.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T07:37:26.724Z",
+      "auditor_id": "7450d5a8-b7ae-4516-8e82-3db5e4517a7a",
+      "layer_id": "CENTAUR_ADM2_US_AHCB_CENSUS",
+      "notes": "Verified CENTAUR_adm2_1700-2024 and qa_adm2_1700-2024: Newberry AtlasHCB US counties, AK census districts, and TIGER 2020/2024 alignments are crisp with accurate historical boundaries and enumerations.",
+      "png": "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm2/CENTAUR_adm2_1880.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T07:37:26.805Z",
+      "auditor_id": "7450d5a8-b7ae-4516-8e82-3db5e4517a7a",
+      "layer_id": "CENTAUR_ADM2_CA_BOREALIS_CDS",
+      "notes": "Verified CENTAUR_adm2_1850-2024: Borealis CCRI and StatCan historical CDs align cleanly across provinces/territories, and Round 1 1700/1750 Loyalist township and 1800 clamping bugs are fixed.",
+      "png": "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm2/CENTAUR_adm2_1900.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T07:37:26.909Z",
+      "auditor_id": "7450d5a8-b7ae-4516-8e82-3db5e4517a7a",
+      "layer_id": "CENTAUR_ADM2_OHM_HI_COLONIAL",
+      "notes": "Verified CENTAUR_adm2_1700-1900 and qa_adm2_1700/1750/1800: Hawaiian moku, New France parishes, and pre-1851 LC/UC/NB/NS districts render cleanly without anachronistic 1700/1750 townships or 1800 clamping.",
+      "png": "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm2/qa_adm2_1800.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T07:37:27.012Z",
+      "auditor_id": "7450d5a8-b7ae-4516-8e82-3db5e4517a7a",
+      "layer_id": "CENTAUR_ADM3_US_CENSUS_COUSUB",
+      "notes": "Verified CENTAUR_adm3_2000/2024 and qa_adm3_2000/2024: full US MCDs/CCDs across all 50 states including AK and HI render cleanly with 40k+ divisions and near-complete census enumerations.",
+      "png": "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm3/CENTAUR_adm3_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T07:37:27.106Z",
+      "auditor_id": "7450d5a8-b7ae-4516-8e82-3db5e4517a7a",
+      "layer_id": "CENTAUR_ADM3_CA_BOREALIS_CSDS",
+      "notes": "Verified CENTAUR_adm3_1880-2024 and qa_adm3_1880/1950/2000/2024: Borealis/StatCan historical Canadian CSDs align crisply across eastern, prairie, and northern territories with credible series.",
+      "png": "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm3/qa_adm3_1950.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T07:37:27.196Z",
+      "auditor_id": "7450d5a8-b7ae-4516-8e82-3db5e4517a7a",
+      "layer_id": "CENTAUR_ADM3_OHM_HI_TOWNS_AHUPUAA",
+      "notes": "Verified CENTAUR_adm3_1700-1900: OHM colonial New England and Mid-Atlantic towns and Hawaii Statewide GIS ahupuaa boundaries and enumerations render crisply with accurate dating.",
+      "png": "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm3/CENTAUR_adm3_1800.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T08:17:55.028Z",
+      "auditor_id": "7450d5a8-b7ae-4516-8e82-3db5e4517a7a",
+      "layer_id": "CENTAUR_ADM1_OHM_BORDERS",
+      "notes": "Round 3 PASS: Verified ADM1 US historical series 1790-1900 (CT/GA/SC/SW-Terr 1790, GA/TN/NC/MS-Terr 1800, IN 1820, TX 1850-1870, Dakota-Terr/MO/SC 1880) and cross-checked 5% child_adm2_aggregation thresholds without county collisions or grey-density rasters.",
+      "png": "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm1/CENTAUR_adm1_1850.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T08:18:01.910Z",
+      "auditor_id": "7450d5a8-b7ae-4516-8e82-3db5e4517a7a",
+      "layer_id": "CENTAUR_ADM1_OHM_BORDERS",
+      "notes": "Round 3 raster PASS: Verified qa_adm1_1790..2024 Log10 Density and Population panels; Missouri (2.17M), South Carolina (996k), Dakota Terr (135k), and Hawaii Island Governorship render cleanly with zero grey-density drops.",
+      "png": "histmap/1.data_raw/population_regional/CENTAUR/_shared/subadmin/qa_visuals/adm1/qa_adm1_1880.png",
+      "status": "PASS"
+    }
+  ],
+  "worker_conv_id": "31b8c405-44c2-4a79-97d6-b8063ddae167"
+}

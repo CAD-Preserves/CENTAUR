@@ -1,0 +1,38 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "inspected_at": "2026-11-18T16:30:00Z",
+  "figures": [
+    {
+      "file": "fig1_centaur_macro_zones.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Two-panel continent overview showing 31 regional study perimeters and macro-zone distribution cleanly inside panel bounds with zero scientific notation or overlap."
+    },
+    {
+      "file": "fig2_precolumbian_kelly_hucs.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Pre-Columbian hydrological unit trajectories (10000BC-1600AD) across 18 contiguous US HUCs and northern regions; all axis labels and k/M semantic ticks crisp without collision."
+    },
+    {
+      "file": "fig3_colonial_transition_trajectories.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Colonial parish and enumeration transition series (1500AD-1867AD) across British America, New France and Canada with clean legend and non-overlapping callouts."
+    },
+    {
+      "file": "fig4_modern_us_canada_growth.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Modern US and Canadian federal census trajectories and sub-regional growth rates (1783AD-2026AD); semantic k/M formatting and legends clear inside bounds."
+    },
+    {
+      "file": "fig5_kriging_validation.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Four-panel kriging diagnostic: Panel A maps n=3.824 domestic & 97 buffer centroids; Panel B 1200AD kriged field; Panel C 1500AD density; Panel D semivariogram fits (NA tau1=1,35 R^2=0,999; HI tau1=1,1 R^2=0,997) cleanly framed with zero scientific notation."
+    }
+  ]
+}

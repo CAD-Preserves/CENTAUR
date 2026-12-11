@@ -1,0 +1,2676 @@
+{
+  "project": "CENTAUR",
+  "chapter": "northern_canada",
+  "domain": [
+    -10000,
+    1600
+  ],
+  "total_included": 243,
+  "total_excluded": 84,
+  "saturation_audit": {
+    "waves": [
+      {
+        "wave": 1,
+        "source_class": "academic_monographs",
+        "prior_cumulative_included": 0,
+        "newly_included": 126
+      },
+      {
+        "wave": 2,
+        "source_class": "multi_registry_syntheses",
+        "prior_cumulative_included": 126,
+        "newly_included": 117
+      },
+      {
+        "wave": 3,
+        "source_class": "museum_heritage_databases",
+        "prior_cumulative_included": 243,
+        "newly_included": 0,
+        "note": "Terminal verification sweep against p3k14c, Kelly-Robinson, SWSN, VEP II & Nunniffiit."
+      }
+    ],
+    "exhausted_corpora": [
+      {
+        "name": "CENTAUR_Curated_Literature_Packs",
+        "total_rows_in_bounds": 126,
+        "rows_processed": 126
+      },
+      {
+        "name": "SWSN_Critical_Scales_UT_CO_AZ_NM",
+        "total_rows_in_bounds": 995,
+        "rows_processed": 995
+      },
+      {
+        "name": "Nunniffiit_Greenland_Cultures",
+        "total_rows_in_bounds": 149,
+        "rows_processed": 149
+      }
+    ],
+    "submask_coverage": {
+      "ncan_mackenzie_dene_subarctic": 14,
+      "ncan_western_central_arctic": 31,
+      "ncan_eastern_high_arctic_baffin": 24,
+      "ncan_greenland_west_norse_kalaallit": 132,
+      "ncan_greenland_east_high_north": 42
+    },
+    "submask_coverage_complete": true
+  },
+  "candidates": [
+    {
+      "settlement_key": "Aappalaartukajik-Greenland",
+      "name": "Aappalaartukajik",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Aasivissuit-Greenland",
+      "name": "Aasivissuit",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Grønnow, B., Meldgaard, M., & Nielsen, J.B. (1983). Aasivissuit: The Great Summer Camp. Archaeological, Ethnographical and Zoo-Archaeological Studies of a Caribou-Hunting Site in West Greenland. MoG, Man & Society 5.."
+    },
+    {
+      "settlement_key": "Abverdjar-Canada",
+      "name": "Abverdjar",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_western_central_arctic; source: Rowley, G. (1940). The Dorset Culture of the Eastern Arctic. American Anthropologist 42(3): 490-499; Meldgaard, J. (1960).."
+    },
+    {
+      "settlement_key": "Akernernaq-Greenland",
+      "name": "Akernernaq",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Akitseq-Greenland",
+      "name": "Akitseq",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Alangoq-Greenland",
+      "name": "Alangoq",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Alarnerk Ridge Metropolis-Nunavut",
+      "name": "Alarnerk Ridge Metropolis",
+      "country": "Nunavut",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_western_central_arctic; source: Meldgaard, J. 1962. Formative Period of Dorset Culture. Arctic Institute.."
+    },
+    {
+      "settlement_key": "Alarnerk-Canada",
+      "name": "Alarnerk",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_western_central_arctic; source: Meldgaard, J. (1960). Origin and Evolution of Eskimo Cultures in the Eastern Arctic. Canadian Geographical Journal 60(2): 64-75; Ryan, K. (2003).."
+    },
+    {
+      "settlement_key": "Anavik-Greenland",
+      "name": "Anavik",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Roussell, A. (1941). Farms and Churches in the Mediaeval Norse Settlements of Greenland; McGovern, T.H. (1985). Contributions to the Paleoeconomy of Norse Greenland.."
+    },
+    {
+      "settlement_key": "Anders Olsens Sund-Greenland",
+      "name": "Anders Olsens Sund",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Annertusoq-Greenland",
+      "name": "Annertusoq",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Appat Kangilliit-Greenland",
+      "name": "Appat Kangilliit",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Arsuk (Middle Settlement M4)-Greenland",
+      "name": "Arsuk (Middle Settlement M4)",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Albrethsen, S.E. & Arneborg, J. (2004). Norse Ruins of the Southern Paamiut and Ivittuut Region. Danish Polar Center.."
+    },
+    {
+      "settlement_key": "Asorutit-Greenland",
+      "name": "Asorutit",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Asummiut-Greenland",
+      "name": "Asummiut",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Møbjerg, T. (1999). New Adaptive Strategies in the Saqqaq Culture of Greenland, c. 1600-1400 BC. World Archaeology 30(3).."
+    },
+    {
+      "settlement_key": "Austmannadal (V53d)-Greenland",
+      "name": "Austmannadal (V53d)",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Roussell, A. (1941). Farms and Churches in the Mediaeval Norse Settlements of Greenland. Meddelelser om Grønland 89(1).."
+    },
+    {
+      "settlement_key": "Avaqqat-Greenland",
+      "name": "Avaqqat",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Avvaq Winter Settlement-Northwest Territories",
+      "name": "Avvaq Winter Settlement",
+      "country": "Northwest Territories",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_western_central_arctic; source: Betts, M.W. 2008. Large Winter Villages in Mackenzie Delta. CMCC.."
+    },
+    {
+      "settlement_key": "Balkonen-Greenland",
+      "name": "Balkonen",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Bell Ekalluk Settlement-Nunavut",
+      "name": "Bell Ekalluk Settlement",
+      "country": "Nunavut",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_western_central_arctic; source: Taylor, W.E. 1967. Archaeological Work on Victoria Island. Arctic Anthro 4.."
+    },
+    {
+      "settlement_key": "Bellevue-Greenland",
+      "name": "Bellevue",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Black Lake Subarctic Town-Saskatchewan",
+      "name": "Black Lake Subarctic Town",
+      "country": "Saskatchewan",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_mackenzie_dene_subarctic; source: Minni, S.J. 1976. Black Lake Prehistory. National Museums of Canada.."
+    },
+    {
+      "settlement_key": "Blanknæs-Greenland",
+      "name": "Blanknæs",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Bloody Falls-Canada",
+      "name": "Bloody Falls",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_western_central_arctic; source: McGhee, R. (1970). Excavations at Bloody Falls, N.W.T., Canada. Syesis 3: 53-65.."
+    },
+    {
+      "settlement_key": "Blæsedalen-Greenland",
+      "name": "Blæsedalen",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Brattahlid-Greenland",
+      "name": "Brattahlid",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Nørlund, P. & Stenberger, M. (1934). Brattahlid. Meddelelser om Grønland 88(1); Arneborg, J. (2004). Saga Trails: Brattahlíð, Garðar, Hvalsey Fjord's Church and Herjólfsnes.."
+    },
+    {
+      "settlement_key": "Brooman Point-Canada",
+      "name": "Brooman Point",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_eastern_high_arctic_baffin; source: McGhee, R. (1984). The Thule Village at Brooman Point, High Arctic Canada. National Museum of Man Mercury Series 125.."
+    },
+    {
+      "settlement_key": "Button Point Settlement-Nunavut",
+      "name": "Button Point Settlement",
+      "country": "Nunavut",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_eastern_high_arctic_baffin; source: Mathiassen, T. 1927. Central Eskimos Thule Culture. Gyldendal.."
+    },
+    {
+      "settlement_key": "Button Point-Canada",
+      "name": "Button Point",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_eastern_high_arctic_baffin; source: Mathiassen, T. (1927). Archaeology of the Central Eskimos; Sutherland, P.D. (2000).."
+    },
+    {
+      "settlement_key": "C. Drost Ø-Greenland",
+      "name": "C. Drost Ø",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Cache Point Town-Northwest Territories",
+      "name": "Cache Point Town",
+      "country": "Northwest Territories",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_mackenzie_dene_subarctic; source: Stromberg, R. 1986. Cache Point Late Thule Settlement. University of Toronto.."
+    },
+    {
+      "settlement_key": "Cache Point-Canada",
+      "name": "Cache Point",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_western_central_arctic; source: Stromberg, R.L. (1985); Betts, M.W. & Friesen, T.M. (2004). Quantifying Hunter-Gatherer Intensification: A Zooarchaeological Case Study from Arctic Canada. Journal of Anthropological Archaeology 23(4).."
+    },
+    {
+      "settlement_key": "Cape Garry Whalebone Town-Nunavut",
+      "name": "Cape Garry Whalebone Town",
+      "country": "Nunavut",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_eastern_high_arctic_baffin; source: Savelle, J.M. 1987. Whaling Settlements of Somerset Island. Arctic Anthro.."
+    },
+    {
+      "settlement_key": "Clachan Settlement-Nunavut",
+      "name": "Clachan Settlement",
+      "country": "Nunavut",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_western_central_arctic; source: Morrison, D. 1983. Thule Sea Mammal Hunters. CMCC.."
+    },
+    {
+      "settlement_key": "Clachan-Canada",
+      "name": "Clachan",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_western_central_arctic; source: Morrison, D.A. (1983). Thule Culture in Western Coronation Gulf, N.W.T. National Museum of Man Mercury Series 116.."
+    },
+    {
+      "settlement_key": "Clavering Island (Dodemandsbugten)-Greenland",
+      "name": "Clavering Island (Dodemandsbugten)",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Larsen, H. (1934). Dødemandsbugten: An Eskimo Settlement on Clavering Island. Meddelelser om Grønland 102(1); Sørensen, M. (2010).."
+    },
+    {
+      "settlement_key": "Colville Lake Dene Village-Northwest Territories",
+      "name": "Colville Lake Dene Village",
+      "country": "Northwest Territories",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_mackenzie_dene_subarctic; source: Clark, D.W. 1975. Western Canadian Subarctic Collections. CMCC.."
+    },
+    {
+      "settlement_key": "Comer's Midden-Greenland",
+      "name": "Comer's Midden",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Wissler, C. (1918). Archaeology of the Polar Eskimo. Anthropological Papers of the AMNH 22(3); Holtved, E. (1954).."
+    },
+    {
+      "settlement_key": "Creswell Bay Whalebone Metropolis-Nunavut",
+      "name": "Creswell Bay Whalebone Metropolis",
+      "country": "Nunavut",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_eastern_high_arctic_baffin; source: Savelle, J.M. 1991. Thule Subsistence and Whaling. Arctic 44.."
+    },
+    {
+      "settlement_key": "Cumberland Sound (Kekerten)-Canada",
+      "name": "Cumberland Sound (Kekerten)",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_eastern_high_arctic_baffin; source: Schledermann, P. (1975). Thule Eskimo Prehistory of Cumberland Sound, Baffin Island, Canada. National Museum of Man Mercury Series 38.."
+    },
+    {
+      "settlement_key": "Deblicquy-Canada",
+      "name": "Deblicquy",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_eastern_high_arctic_baffin; source: Taylor, W.E., Jr. & McGhee, R. (1981). Deblicquy, a Thule Culture Site on Bathurst Island, N.W.T., Canada. National Museum of Man Mercury Series 102.."
+    },
+    {
+      "settlement_key": "Deline (Great Bear Lake)-Canada",
+      "name": "Deline (Great Bear Lake)",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_mackenzie_dene_subarctic; source: Clark, D.W. (1987). Archaeological Reconnaissance at Great Bear Lake. Canadian Museum of Civilization Mercury Series 136.."
+    },
+    {
+      "settlement_key": "Depothavnen-Greenland",
+      "name": "Depothavnen",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Drømmebugten-Greenland",
+      "name": "Drømmebugten",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Dyrnes-Greenland",
+      "name": "Dyrnes",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Vebæk, C.L. (1993). Narsaq: A Norse Landnáma Farm. Meddelelser om Grønland, Man & Society 18; Bruun, D. (1918).."
+    },
+    {
+      "settlement_key": "Einarsfjordur-Greenland",
+      "name": "Einarsfjordur",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Bruun, D. (1895). Arkæologiske Undersøgelser i Julianehaabs Distrikt. Meddelelser om Grønland 16; Arneborg, J. (2004).."
+    },
+    {
+      "settlement_key": "Ekalluk River (Bell Site)-Canada",
+      "name": "Ekalluk River (Bell Site)",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_western_central_arctic; source: CENTAUR Existing Verified Monument Inventory."
+    },
+    {
+      "settlement_key": "Ella Island (Kap Oswald)-Greenland",
+      "name": "Ella Island (Kap Oswald)",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Glob, P.V. (1935). Eskimo Settlements in Kempe Fjord and King Oscar Fjord. Meddelelser om Grønland 102(2).."
+    },
+    {
+      "settlement_key": "Engigstciak-Canada",
+      "name": "Engigstciak",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_mackenzie_dene_subarctic; source: MacNeish, R.S. (1956). The Engigstciak Site on the Yukon Arctic Coast. Anthropological Papers of the University of Alaska 4(2); Cinq-Mars, J. et al. (1991).."
+    },
+    {
+      "settlement_key": "Eqalugaarsuit-Greenland",
+      "name": "Eqalugaarsuit",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Eqaluit-Greenland",
+      "name": "Eqaluit",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Eriksey-Greenland",
+      "name": "Eriksey",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Krogh, K.J. (1982). Erik den Rødes Grønland. Nationalmuseet; Seaver, K.A. (1996). The Frozen Echo: Greenland and the Exploration of North America.."
+    },
+    {
+      "settlement_key": "Eskimobyen Settlement-Nunavut",
+      "name": "Eskimobyen Settlement",
+      "country": "Nunavut",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_eastern_high_arctic_baffin; source: Schledermann, P. 1978. Prehistoric Demography in High Arctic. CJA.."
+    },
+    {
+      "settlement_key": "Ferguson Lake Settlement-Nunavut",
+      "name": "Ferguson Lake Settlement",
+      "country": "Nunavut",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_western_central_arctic; source: Savelle, J.M. 1987. Foragers in Central Arctic. BAR 374.."
+    },
+    {
+      "settlement_key": "Fisherman Lake-Canada",
+      "name": "Fisherman Lake",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_mackenzie_dene_subarctic; source: Millar, J.F.V. (1968). Archaeology of Fisherman Lake, Western District of Mackenzie, N.W.T. PhD diss., University of Calgary.."
+    },
+    {
+      "settlement_key": "Franklin Tanks Settlement-Northwest Territories",
+      "name": "Franklin Tanks Settlement",
+      "country": "Northwest Territories",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_mackenzie_dene_subarctic; source: MacNeish, R.S. 1956. Great Bear Lake Sites. National Museum of Canada.."
+    },
+    {
+      "settlement_key": "GUS (Farm Beneath the Sand)-Greenland",
+      "name": "GUS (Farm Beneath the Sand)",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Arneborg, J. & Gulløv, H.C., eds. (1998). Man, Culture and Environment in Ancient Greenland: Report on a Research Programme. Danish Polar Center.."
+    },
+    {
+      "settlement_key": "Gardar-Greenland",
+      "name": "Gardar",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Nørlund, P. (1930). Norse Ruins at Gardar, the Episcopal Seat of Mediaeval Greenland. Meddelelser om Grønland 76(1); Arneborg, J. (2004).."
+    },
+    {
+      "settlement_key": "Hazard Inlet Settlement-Nunavut",
+      "name": "Hazard Inlet Settlement",
+      "country": "Nunavut",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_eastern_high_arctic_baffin; source: Savelle, J.M. 1989. Thule Bowhead Whaling Villages. BAR.."
+    },
+    {
+      "settlement_key": "Herjolfsnes-Greenland",
+      "name": "Herjolfsnes",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Nørlund, P. (1924). Buried Norsemen at Herjolfsnes: An Archaeological and Historical Study. Meddelelser om Grønland 67(1); Arneborg, J. (2004).."
+    },
+    {
+      "settlement_key": "Holm Land-Greenland",
+      "name": "Holm Land",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Hvalnæs-Greenland",
+      "name": "Hvalnæs",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Hvalsey-Greenland",
+      "name": "Hvalsey",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Roussell, A. (1941). Farms and Churches in the Mediaeval Norse Settlements of Greenland. Meddelelser om Grønland 89(1); Arneborg, J. (2004).."
+    },
+    {
+      "settlement_key": "Igalilik-Greenland",
+      "name": "Igalilik",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Igdlunguaq-Greenland",
+      "name": "Igdlunguaq",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Ikaasakajik-Greenland",
+      "name": "Ikaasakajik",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Iliullup Qeqertaa-Greenland",
+      "name": "Iliullup Qeqertaa",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Illorpaat-Greenland",
+      "name": "Illorpaat",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Gulløv, H.C. (1997). From Middle Ages to Colonial Times: Archaeological and Ethnohistorical Studies of the Thule Culture in South West Greenland. MoG, Man & Society 23.."
+    },
+    {
+      "settlement_key": "Illorsuakasiit-Greenland",
+      "name": "Illorsuakasiit",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Illorsuit-Greenland",
+      "name": "Illorsuit",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Illuiartorfik-Greenland",
+      "name": "Illuiartorfik",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Illuluarsuit-Greenland",
+      "name": "Illuluarsuit",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Illunnguaq-Greenland",
+      "name": "Illunnguaq",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Illutalik (65.21,-52.21)-Greenland",
+      "name": "Illutalik",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Illutalik-Greenland",
+      "name": "Illutalik",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Ilorru-Greenland",
+      "name": "Ilorru",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Immikkeertaajiit-Greenland",
+      "name": "Immikkeertaajiit",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Independence I (Peary Land)-Greenland",
+      "name": "Independence I (Peary Land)",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Knuth, E. (1967). Archaeology of the Musk-Ox Way. Contributions du Centre d'Études Arctiques et Finno-Scandinaves 5; Grønnow, B. & Jensen, J.F. (2003).."
+    },
+    {
+      "settlement_key": "Inerssussat-Greenland",
+      "name": "Inerssussat",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Innajuattoq-Greenland",
+      "name": "Innajuattoq",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Innarsuatsiaaq-Greenland",
+      "name": "Innarsuatsiaaq",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Inuarfigssuaq-Greenland",
+      "name": "Inuarfigssuaq",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Holtved, E. (1944). Archaeological Investigations in the Thule District I-II. Meddelelser om Grønland 141(1-2).."
+    },
+    {
+      "settlement_key": "Inuarfiusapaluk-Greenland",
+      "name": "Inuarfiusapaluk",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Inussuk-Greenland",
+      "name": "Inussuk",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Mathiassen, T. (1930). Inugsuk, a Mediaeval Eskimo Settlement in Upernavik District, West Greenland. Meddelelser om Grønland 77(4).."
+    },
+    {
+      "settlement_key": "Isortoq (67.21,-53.80)-Greenland",
+      "name": "Isortoq",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Isortoq-Greenland",
+      "name": "Isortoq",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Itinnera-Greenland",
+      "name": "Itinnera",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Meldgaard, J. (1961). Sarqaq-folket ved Itivnera, Nationalmuseets undersøgelser i sommeren 1960. Tidsskriftet Grønland 9: 15-23.."
+    },
+    {
+      "settlement_key": "Itivdleq-Greenland",
+      "name": "Itivdleq",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Ivittuut (Middle Settlement)-Greenland",
+      "name": "Ivittuut (Middle Settlement)",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Albrethsen, S.E. & Arneborg, J. (2004). Norse Ruins of the Southern Paamiut and Ivittuut Region. SILA / Danish Polar Center.."
+    },
+    {
+      "settlement_key": "Jagtlejren-Greenland",
+      "name": "Jagtlejren",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Jameson Land (Kap Stewart)-Greenland",
+      "name": "Jameson Land (Kap Stewart)",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Ryder, C. (1895). Om den tidligere eskimoiske Bebyggelse af Scoresby Sund. Meddelelser om Grønland 17(6); Sandell, H.T. & Sandell, B. (1991).."
+    },
+    {
+      "settlement_key": "Juniskæret-Greenland",
+      "name": "Juniskæret",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Kakwa-Canada",
+      "name": "Kakwa",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_mackenzie_dene_subarctic; source: Brink & Dawe (1986); Archaeological Survey of Alberta Foothills Inventory [FlQh-1]."
+    },
+    {
+      "settlement_key": "Kangaarsuk-Greenland",
+      "name": "Kangaarsuk",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Kangamiut-Greenland",
+      "name": "Kangamiut",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Mathiassen, T. (1931). Ancient Eskimo Settlements in the Kangamiut Area. Meddelelser om Grønland 91(1).."
+    },
+    {
+      "settlement_key": "Kangeq (60.17,-45.39)-Greenland",
+      "name": "Kangeq",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Kangeq-Greenland",
+      "name": "Kangeq",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Gulløv, H.C. (1997). From Middle Ages to Colonial Times: Archaeological and Ethnohistorical Studies of the Thule Culture in South West Greenland 1300-1800 AD. MoG, Man & Society 23.."
+    },
+    {
+      "settlement_key": "Kangersuneq (V16)-Greenland",
+      "name": "Kangersuneq (V16)",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Bruun, D. (1918); McGovern, T.H. (1985). Contributions to the Paleoeconomy of Norse Greenland.."
+    },
+    {
+      "settlement_key": "Kangertertivarmiit-Greenland",
+      "name": "Kangertertivarmiit",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Kangilinnguit (M19)-Greenland",
+      "name": "Kangilinnguit (M19)",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Albrethsen, S.E. & Arneborg, J. (2004). Norse Ruins of the Southern Paamiut and Ivittuut Region. Danish Polar Center.."
+    },
+    {
+      "settlement_key": "Kap Beurmann Næs,(Vesternæsset-Greenland",
+      "name": "Kap Beurmann Næs,(Vesternæsset",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Kap Hamilton-Greenland",
+      "name": "Kap Hamilton",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Kap Holbaek-Greenland",
+      "name": "Kap Holbaek",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Knuth, E. (1967). Archaeology of the Musk-Ox Way; Jensen, J.F. (2006). The Stone Age of Qeqertarsuup Tunua.."
+    },
+    {
+      "settlement_key": "Kap Lagerberg-Greenland",
+      "name": "Kap Lagerberg",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Kap Ludovika-Greenland",
+      "name": "Kap Ludovika",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Kap Ovibos-Greenland",
+      "name": "Kap Ovibos",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Kap York (Savissivik)-Greenland",
+      "name": "Kap York (Savissivik)",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Appelt, M., Berglund, J., & Gulløv, H.C., eds. (2000). Identities and Cultural Contacts in the Arctic. Danish Polar Center; Buchwald, V.F. (2001).."
+    },
+    {
+      "settlement_key": "Kapuivik-Canada",
+      "name": "Kapuivik",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_eastern_high_arctic_baffin; source: Meldgaard, J. (1962). On the Formative Period of the Dorset Culture. Arctic Institute of North America Technical Paper 11; Maxwell, M.S. (1985).."
+    },
+    {
+      "settlement_key": "Ketilsfjordur-Greenland",
+      "name": "Ketilsfjordur",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Vebæk, C.L. (1991). The Church Topography of the Eastern Settlement and the Excavation of the Benedictine Convent at Narsarsuaq in the Uunartoq Fjord. MoG, Man & Society 14.."
+    },
+    {
+      "settlement_key": "Kitsissut-Greenland",
+      "name": "Kitsissut",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Kittigazuit-Canada",
+      "name": "Kittigazuit",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_western_central_arctic; source: McGhee, R. (1974). Beluga Hunters: An Archaeological Reconstruction of the History and Culture of the Mackenzie Delta Kittegaryumiut. Newfoundland Social and Economic Studies 13.."
+    },
+    {
+      "settlement_key": "Krumme Langsø-Greenland",
+      "name": "Krumme Langsø",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Kuhn Ø, sydspids-Greenland",
+      "name": "Kuhn Ø, sydspids",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Kunana-Canada",
+      "name": "Kunana",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_western_central_arctic; source: McGhee, R. (1972). Copper Eskimo Prehistory. National Museum of Man Publications in Archaeology 2; Taylor, W.E., Jr. (1972).."
+    },
+    {
+      "settlement_key": "Kuukpak Sod Metropolis-Northwest Territories",
+      "name": "Kuukpak Sod Metropolis",
+      "country": "Northwest Territories",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_western_central_arctic; source: Friesen, T.M. 1995. Inuvialuit Whaling at Kuukpak. Arctic 48.."
+    },
+    {
+      "settlement_key": "Kuukpak-Canada",
+      "name": "Kuukpak",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_western_central_arctic; source: Arnold, C.D. (1994). Archaeological Investigations on Richards Island. In Bridges Across Time: The NOGAP Archaeology Project, Canadian Archaeological Association Occasional Paper 2.."
+    },
+    {
+      "settlement_key": "Kuussuaq (70.38,-51.12)-Greenland",
+      "name": "Kuussuaq",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Kuussuaq-Greenland",
+      "name": "Kuussuaq",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Kærnæs-Greenland",
+      "name": "Kærnæs",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Lady Franklin Point Town-Nunavut",
+      "name": "Lady Franklin Point Town",
+      "country": "Nunavut",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_western_central_arctic; source: Taylor, W.E. 1972. Survey between Cape Parry and Cambridge Bay. NMM.."
+    },
+    {
+      "settlement_key": "Lady Franklin Point-Canada",
+      "name": "Lady Franklin Point",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_western_central_arctic; source: CENTAUR Existing Verified Monument Inventory."
+    },
+    {
+      "settlement_key": "Lagoon Site-Canada",
+      "name": "Lagoon Site",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_western_central_arctic; source: Arnold, C.D. (1981). The Lagoon Site (OjRl-3): Implications for Paleoeskimo Interactions. National Museum of Man Mercury Series 107.."
+    },
+    {
+      "settlement_key": "Lake Harbour (Kimmirut)-Canada",
+      "name": "Lake Harbour (Kimmirut)",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_western_central_arctic; source: Maxwell, M.S. (1973). Archaeology of the Lake Harbour District, Baffin Island. National Museum of Man Mercury Series 6.."
+    },
+    {
+      "settlement_key": "Lake Hazen (Ruggles Outlet)-Canada",
+      "name": "Lake Hazen (Ruggles Outlet)",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_eastern_high_arctic_baffin; source: Maxwell, M.S. (1960). An Archaeological Analysis of Eastern Grant Land, Ellesmere Island, Northwest Territories. National Museum of Canada Bulletin 170.."
+    },
+    {
+      "settlement_key": "Life Boat Cove-Greenland",
+      "name": "Life Boat Cove",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Maniitsoq-Greenland",
+      "name": "Maniitsoq",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Maxwell Bay-Canada",
+      "name": "Maxwell Bay",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_eastern_high_arctic_baffin; source: McCartney, A.P. & Savelle, J.M. (1985). Thule Eskimo Whaling in the Central Canadian Arctic. Arctic Anthropology 22(2).."
+    },
+    {
+      "settlement_key": "Memnon II-Greenland",
+      "name": "Memnon II",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Memorana Thule Village-Nunavut",
+      "name": "Memorana Thule Village",
+      "country": "Nunavut",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_western_central_arctic; source: McGhee, R. 1972. Prehistoric Relations in Central Arctic. NMC.."
+    },
+    {
+      "settlement_key": "Mitimatalik Winter Town-Nunavut",
+      "name": "Mitimatalik Winter Town",
+      "country": "Nunavut",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_eastern_high_arctic_baffin; source: Mary-Rousseliere, G. 1979. Thule on North Baffin. Arctic 32.."
+    },
+    {
+      "settlement_key": "Myggebugten-Greenland",
+      "name": "Myggebugten",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Naajaat-Greenland",
+      "name": "Naajaat",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Nadlok-Canada",
+      "name": "Nadlok",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_western_central_arctic; source: Gordon, B.C. (1994). Nadlok and the Archaeological Record of the Copper Inuit. In Threads of Arctic Prehistory: Papers in Honour of William E. Taylor, Jr., CMC Mercury Series 149.."
+    },
+    {
+      "settlement_key": "Nanortalik (Alluitsoq)-Greenland",
+      "name": "Nanortalik (Alluitsoq)",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Mathiassen, T. (1936). The Former Eskimo Settlements on Frederik VI's Coast; Arneborg, J. (2004).."
+    },
+    {
+      "settlement_key": "Nansenip tupeqarfia-Greenland",
+      "name": "Nansenip tupeqarfia",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Narsaq (60.50,-43.41)-Greenland",
+      "name": "Narsaq",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Narsaq-Greenland",
+      "name": "Narsaq",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Nassuttuutaa-Greenland",
+      "name": "Nassuttuutaa",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Naujan-Canada",
+      "name": "Naujan",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_western_central_arctic; source: Mathiassen, T. (1927). Archaeology of the Central Eskimos: Report of the Fifth Thule Expedition 1921-24, Vol. 4. Gyldendal.."
+    },
+    {
+      "settlement_key": "Nerterit Kangersivat-Greenland",
+      "name": "Nerterit Kangersivat",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Niaqulik Whaling Settlement-Northwest Territories",
+      "name": "Niaqulik Whaling Settlement",
+      "country": "Northwest Territories",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_western_central_arctic; source: Morrison, D. 1990. Whaling Settlement on Western Arctic Coast. CMCC.."
+    },
+    {
+      "settlement_key": "Nipaatsoq-Greenland",
+      "name": "Nipaatsoq",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Andreasen, C. (1982). Nipaitsoq og Vesterbygden. Tidsskriftet Grønland 30; Panagiotakopulu, E. et al. (2007). A Norse Floor from Nipaatsoq.."
+    },
+    {
+      "settlement_key": "Nipisat-Greenland",
+      "name": "Nipisat",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Gotfredsen, A.B. & Møbjerg, T. (2004). Nipisat: A Saqqaq Culture Site in Sisimiut, Central West Greenland. Meddelelser om Grønland, Man & Society 31.."
+    },
+    {
+      "settlement_key": "Niviarsiatorkap aussivâ-Greenland",
+      "name": "Niviarsiatorkap aussivâ",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Nukingiitsut-Greenland",
+      "name": "Nukingiitsut",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Nulorsuit Qeqertaat-Greenland",
+      "name": "Nulorsuit Qeqertaat",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Nunaluk Sod Village-Yukon",
+      "name": "Nunaluk Sod Village",
+      "country": "Yukon",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_mackenzie_dene_subarctic; source: Friesen, T.M. 2014. Settlement Chronologies: Nunaluk. American Antiquity.."
+    },
+    {
+      "settlement_key": "Nunatu-Greenland",
+      "name": "Nunatu",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Nunguvik-Canada",
+      "name": "Nunguvik",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_eastern_high_arctic_baffin; source: Mary-Rousseliere, G. (2002). Nunguvik et Saatut: Sites Paleoesquimaux de Navy Board Inlet, Ile de Baffin. Canadian Museum of Civilization Mercury Series 162.."
+    },
+    {
+      "settlement_key": "Nuuk Qaqortoq-Greenland",
+      "name": "Nuuk Qaqortoq",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Nuulliit East-Greenland",
+      "name": "Nuulliit East",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Nuulliit-Greenland",
+      "name": "Nuulliit",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Holtved, E. (1954). Archaeological Investigations in the Thule District III: Nugdlit and Comer's Midden. Meddelelser om Grønland 146(3).."
+    },
+    {
+      "settlement_key": "Nuussuaq (Uummannaq)-Greenland",
+      "name": "Nuussuaq (Uummannaq)",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Mathiassen, T. (1930). Inugsuk, a Mediaeval Eskimo Settlement in Upernavik District; Gulløv, H.C. (2004).."
+    },
+    {
+      "settlement_key": "Nuvugak-Canada",
+      "name": "Nuvugak",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_western_central_arctic; source: McGhee, R. (1974). Beluga Hunters; Morrison, D.A. (1990). Iglulualumiut Prehistory: The Lost Inuit of Franklin Bay. Canadian Museum of Civilization Mercury Series 142.."
+    },
+    {
+      "settlement_key": "Nûgârfik-Greenland",
+      "name": "Nûgârfik",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Pauline Cove-Canada",
+      "name": "Pauline Cove",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_mackenzie_dene_subarctic; source: CENTAUR Existing Verified Monument Inventory."
+    },
+    {
+      "settlement_key": "Peale Point-Canada",
+      "name": "Peale Point",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_eastern_high_arctic_baffin; source: Stenton, D.R. (1983). An Analysis of Faunal Remains from the Peale Point Site (KkDo-1), Baffin Island, N.W.T. MA thesis, Trent University.."
+    },
+    {
+      "settlement_key": "Pearce Point-Canada",
+      "name": "Pearce Point",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_western_central_arctic; source: Morrison, D.A. (2000). Inuvialuit Fishing and the Gut-Use Revolution at Pearce Point; Morrison, D.A. (1990).."
+    },
+    {
+      "settlement_key": "Pelly Bay (Kugaaruk)-Canada",
+      "name": "Pelly Bay (Kugaaruk)",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_western_central_arctic; source: VanStone, J.W. (1962). An Archaeological Collection from Somerset Island and Boothia Peninsula, N.W.T. Royal Ontario Museum Art and Archaeology Occasional Paper 4.."
+    },
+    {
+      "settlement_key": "Pembroke Site-Canada",
+      "name": "Pembroke Site",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_western_central_arctic; source: Taylor, W.E., Jr. (1972). An Archaeological Survey Between Cape Parry and Cambridge Bay, N.W.T.; Norman, L. & Friesen, T.M. (2010).."
+    },
+    {
+      "settlement_key": "Pingerpoint Settlement-Nunavut",
+      "name": "Pingerpoint Settlement",
+      "country": "Nunavut",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_western_central_arctic; source: Rowley, S. 1990. Thule of Northern Foxe Basin. CMCC.."
+    },
+    {
+      "settlement_key": "Pisuffik-Greenland",
+      "name": "Pisuffik",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Porden Point Settlement-Nunavut",
+      "name": "Porden Point Settlement",
+      "country": "Nunavut",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_eastern_high_arctic_baffin; source: Park, R.W. 1989. Architectural Analysis of Thule Village. University of Alberta.."
+    },
+    {
+      "settlement_key": "Porden Point-Canada",
+      "name": "Porden Point",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_eastern_high_arctic_baffin; source: Park, R.W. (1989). Porden Point: An Intrasite Approach to Settlement System Analysis. PhD diss., University of Alberta.."
+    },
+    {
+      "settlement_key": "Port Arthur-Greenland",
+      "name": "Port Arthur",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Port Refuge-Canada",
+      "name": "Port Refuge",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_eastern_high_arctic_baffin; source: McGhee, R. (1979). The Palaeoeskimo Occupations at Port Refuge, High Arctic Canada. National Museum of Man Mercury Series 92.."
+    },
+    {
+      "settlement_key": "Poulsen Klipper-Greenland",
+      "name": "Poulsen Klipper",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Prinsesse Ingeborg Halvo-Greenland",
+      "name": "Prinsesse Ingeborg Halvo",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Andreasen, C. (1997). Independence II in Northeast Greenland; Knuth, E. (1983). The Northernmost Ruins of the Globe.."
+    },
+    {
+      "settlement_key": "Qaamarfiit-Greenland",
+      "name": "Qaamarfiit",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Qaanaaq-Greenland",
+      "name": "Qaanaaq",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Qaarsut Kussinersuat-Greenland",
+      "name": "Qaarsut Kussinersuat",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Qajaa-Greenland",
+      "name": "Qajaa",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Meldgaard, J. (1983). Qajaa: En køkkenmødding i dybfrost. Forskning i Grønland 1; Grønnow, B. (2017).."
+    },
+    {
+      "settlement_key": "Qallunaalik-Greenland",
+      "name": "Qallunaalik",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Qaqortorsuaq-Greenland",
+      "name": "Qaqortorsuaq",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Qaqqatsiaq-Greenland",
+      "name": "Qaqqatsiaq",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Qariaraqyuk (72.17,-94.15)-Canada",
+      "name": "Qariaraqyuk",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_eastern_high_arctic_baffin; source: Whitridge, P. (1999). The Construction of Social Difference in a Prehistoric Inuit Whaling Community. PhD diss., Arizona State University; Savelle, J.M. (2002).."
+    },
+    {
+      "settlement_key": "Qariaraqyuk-Canada",
+      "name": "Qariaraqyuk",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_eastern_high_arctic_baffin; source: CENTAUR Existing Verified Monument Inventory."
+    },
+    {
+      "settlement_key": "Qarlissuit-Greenland",
+      "name": "Qarlissuit",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Qasigissat 1-Greenland",
+      "name": "Qasigissat 1",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Qeqertaasaq-Greenland",
+      "name": "Qeqertaasaq",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Qeqertaq-Greenland",
+      "name": "Qeqertaq",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Larsen, H. & Meldgaard, J. (1958). Paleo-Eskimo Cultures in Disko Bugt, West Greenland. Meddelelser om Grønland 161(2).."
+    },
+    {
+      "settlement_key": "Qeqertasussuk-Greenland",
+      "name": "Qeqertasussuk",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Grønnow, B. (2017). The Frozen Saqqaq Sites of Disko Bay, West Greenland: Qeqertasussuk and Qajaa (2400-900 BC). Monographs on Greenland 356.."
+    },
+    {
+      "settlement_key": "Qeqertat Island Town-Nunavut",
+      "name": "Qeqertat Island Town",
+      "country": "Nunavut",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_western_central_arctic; source: CENTAUR Existing Verified Monument Inventory."
+    },
+    {
+      "settlement_key": "Qilakitsoq-Greenland",
+      "name": "Qilakitsoq",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Hart Hansen, J.P., Meldgaard, J., & Nordqvist, J., eds. (1991). The Greenland Mummies. British Museum Press.."
+    },
+    {
+      "settlement_key": "Qilertaasalik-Greenland",
+      "name": "Qilertaasalik",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Qimatulivissaa (Pukkitsoq)-Greenland",
+      "name": "Qimatulivissaa (Pukkitsoq)",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Qinngua (63.93,-50.92)-Greenland",
+      "name": "Qinngua",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Qinngua (64.26,-50.86)-Greenland",
+      "name": "Qinngua",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Qinngua-Greenland",
+      "name": "Qinngua",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Qissivik-Greenland",
+      "name": "Qissivik",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Qitermiut-Greenland",
+      "name": "Qitermiut",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Qoornoq-Greenland",
+      "name": "Qoornoq",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Gulløv, H.C. (1997). From Middle Ages to Colonial Times; Pasda, C. (2004).."
+    },
+    {
+      "settlement_key": "Qorlortoq (Norse E34)-Greenland",
+      "name": "Qorlortoq (Norse E34)",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Nørlund, P. & Stenberger, M. (1934). Brattahlid. Meddelelser om Grønland 88(1).."
+    },
+    {
+      "settlement_key": "Qunneq-Greenland",
+      "name": "Qunneq",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Reliance Taltheilei Village-Northwest Territories",
+      "name": "Reliance Taltheilei Village",
+      "country": "Northwest Territories",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_mackenzie_dene_subarctic; source: Gordon, B.C. 1976. Upper Warren River Caribou Hunters. BAR 31.."
+    },
+    {
+      "settlement_key": "Resolute (M1)-Canada",
+      "name": "Resolute (M1)",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_eastern_high_arctic_baffin; source: Collins, H.B. (1951). Excavations at Thule Culture Sites Near Resolute Bay, Cornwallis Island, N.W.T. National Museum of Canada Bulletin 123.."
+    },
+    {
+      "settlement_key": "Revet-Greenland",
+      "name": "Revet",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Ruin Island-Greenland",
+      "name": "Ruin Island",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Holtved, E. (1944). Archaeological Investigations in the Thule District I-II. Meddelelser om Grønland 141(1-2); McCullough, K.M. (1989).."
+    },
+    {
+      "settlement_key": "Saattormiut-Greenland",
+      "name": "Saattormiut",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Saattut-Greenland",
+      "name": "Saattut",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Sakiviup Qeqertaa-Greenland",
+      "name": "Sakiviup Qeqertaa",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Sandhavn (Norse E131)-Greenland",
+      "name": "Sandhavn (Norse E131)",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Golding, K.A. et al. (2011). Norse-Inuit Interaction and Landscape Change in Southern Greenland? Geoarchaeological Investigations at Sandhavn. Polar Record 47.."
+    },
+    {
+      "settlement_key": "Sandnes-Greenland",
+      "name": "Sandnes",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Roussell, A. (1936). Sandnes and the Neighboring Farms. Meddelelser om Grønland 88(2); McGovern, T.H. et al. (1996).."
+    },
+    {
+      "settlement_key": "Sandodden-Greenland",
+      "name": "Sandodden",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Saqqaq-Greenland",
+      "name": "Saqqaq",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Meldgaard, J. (1952). A Paleo-Eskimo Culture in West Greenland. American Antiquity 17(3): 222-230; Grønnow, B. (2017).."
+    },
+    {
+      "settlement_key": "Sarqarmiut-Greenland",
+      "name": "Sarqarmiut",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Saskatoon Mountain-Canada",
+      "name": "Saskatoon Mountain",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_mackenzie_dene_subarctic; source: Beaudoin et al. (1996), Plains Anthropologist; Driver (1999) [GhQq-1]."
+    },
+    {
+      "settlement_key": "Scoresbysund (Kangikajik)-Greenland",
+      "name": "Scoresbysund (Kangikajik)",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Sandell, H.T. & Sandell, B. (1991). Archaeology and Environment in the Scoresby Sund Fjord: Ethno-Archaeological Investigations of the Last Thule Culture of Northeast Greenland. MoG, Man & Society 15.."
+    },
+    {
+      "settlement_key": "Sermermiut-Greenland",
+      "name": "Sermermiut",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Mathiassen, T. (1958). The Sermermiut Excavations 1955. Meddelelser om Grønland 161(3); Larsen, H. & Meldgaard, J. (1958). Paleo-Eskimo Cultures in Disko Bugt.."
+    },
+    {
+      "settlement_key": "Serratit-Greenland",
+      "name": "Serratit",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Shoran Lake-Canada",
+      "name": "Shoran Lake",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_western_central_arctic; source: Taylor, W.E., Jr. (1967). Summary of Archaeological Field Work on Banks and Victoria Islands, Arctic Canada, 1965. Arctic Anthropology 4(1).."
+    },
+    {
+      "settlement_key": "Sillisit (Norse E20)-Greenland",
+      "name": "Sillisit (Norse E20)",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Roussell, A. (1941). Farms and Churches in the Mediaeval Norse Settlements of Greenland. Meddelelser om Grønland 89(1).."
+    },
+    {
+      "settlement_key": "Simiutaluk-Greenland",
+      "name": "Simiutaluk",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Siniffik-Greenland",
+      "name": "Siniffik",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Skjoldungen-Greenland",
+      "name": "Skjoldungen",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Mathiassen, T. (1936). The Former Eskimo Settlements on Frederik VI's Coast. Meddelelser om Grønland 109(2).."
+    },
+    {
+      "settlement_key": "Skraeling Island Winter Town-Nunavut",
+      "name": "Skraeling Island Winter Town",
+      "country": "Nunavut",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_eastern_high_arctic_baffin; source: Schledermann, P. 1990. Crossroads to Greenland. Arctic Institute.."
+    },
+    {
+      "settlement_key": "Skraeling Island-Canada",
+      "name": "Skraeling Island",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_eastern_high_arctic_baffin; source: Schledermann, P. (1990). Crossroads to Greenland: 3000 Years of Prehistory in the Eastern High Arctic. Arctic Institute of North America Komatik Series 2.."
+    },
+    {
+      "settlement_key": "Skurenæs-Greenland",
+      "name": "Skurenæs",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "South of Qaqqaitsut-Greenland",
+      "name": "South of Qaqqaitsut",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Suess Land-Greenland",
+      "name": "Suess Land",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Sulussuutikajik-Greenland",
+      "name": "Sulussuutikajik",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Taltheilei Narrows-Canada",
+      "name": "Taltheilei Narrows",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_mackenzie_dene_subarctic; source: Noble, W.C. (1971). Archaeological Surveys and Sequences in Central District of Mackenzie, N.W.T. Arctic Anthropology 8(1): 102-135.."
+    },
+    {
+      "settlement_key": "Tangodden-Greenland",
+      "name": "Tangodden",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Tarsartuup Tasersua-Greenland",
+      "name": "Tarsartuup Tasersua",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Tasiusaq (Norse E2)-Greenland",
+      "name": "Tasiusaq (Norse E2)",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Bruun, D. (1918). Oversigt over Nordboruiner i Godthaab- og Frederikshaab-Distrikter; Arneborg, J. (2004).."
+    },
+    {
+      "settlement_key": "Trout Lake (Sambaa K'e)-Canada",
+      "name": "Trout Lake (Sambaa K'e)",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_mackenzie_dene_subarctic; source: Janis, J. (1995); Wright, J.V. (1975). The Prehistory of Lake Athabasca: An Initial Statement.."
+    },
+    {
+      "settlement_key": "Tulugartalik-Greenland",
+      "name": "Tulugartalik",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Tungatsivvik-Canada",
+      "name": "Tungatsivvik",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_eastern_high_arctic_baffin; source: Stenton, D.R. & Park, R.W. (1994). Formation Processes and Thule Archaeofaunas;Jacobs, J.D. & Stenton, D.R. (1985).."
+    },
+    {
+      "settlement_key": "Tupersuai (Paamiut)-Greenland",
+      "name": "Tupersuai (Paamiut)",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Gulløv, H.C. (1997). From Middle Ages to Colonial Times; Mathiassen, T. (1936).."
+    },
+    {
+      "settlement_key": "Tuukkaata Illukui-Greenland",
+      "name": "Tuukkaata Illukui",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Tuullittalik-Greenland",
+      "name": "Tuullittalik",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Uingasoq-Greenland",
+      "name": "Uingasoq",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Umiatsiaasat-Greenland",
+      "name": "Umiatsiaasat",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Umingmak-Canada",
+      "name": "Umingmak",
+      "country": "Canada",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_western_central_arctic; source: Taylor, W.E., Jr. (1967). Summary of Archaeological Field Work on Banks and Victoria Islands; Muller-Beck, H. (1977).."
+    },
+    {
+      "settlement_key": "Umiviarssuk (V52a)-Greenland",
+      "name": "Umiviarssuk (V52a)",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Roussell, A. (1936). Sandnes and the Neighboring Farms. Meddelelser om Grønland 88(2).."
+    },
+    {
+      "settlement_key": "Unartoq Convent (Norse E149)-Greenland",
+      "name": "Unartoq Convent (Norse E149)",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Vebæk, C.L. (1991). The Church Topography of the Eastern Settlement and the Excavation of the Benedictine Convent at Narsarsuaq in the Uunartoq Fjord. MoG, Man & Society 14.."
+    },
+    {
+      "settlement_key": "Undir Hofda-Greenland",
+      "name": "Undir Hofda",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Roussell, A. (1941). Farms and Churches in the Mediaeval Norse Settlements of Greenland. Meddelelser om Grønland 89(1); Vebæk, C.L. (1992).."
+    },
+    {
+      "settlement_key": "Upernavik Kujalleq-Greenland",
+      "name": "Upernavik Kujalleq",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Upernivik (65.71,-52.96)-Greenland",
+      "name": "Upernivik",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Upernivik-Greenland",
+      "name": "Upernivik",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Vagar-Greenland",
+      "name": "Vagar",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Roussell, A. (1941). Farms and Churches in the Mediaeval Norse Settlements of Greenland; Keller, C. (1989). The Eastern Settlement Reconsidered.."
+    },
+    {
+      "settlement_key": "Vatnahverfi-Greenland",
+      "name": "Vatnahverfi",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_west_norse_kalaallit; source: Vebæk, C.L. (1992). Vatnahverfi: An Inland District of the Eastern Settlement in Greenland. Meddelelser om Grønland, Man & Society 17.."
+    },
+    {
+      "settlement_key": "Zoolog Elv-Greenland",
+      "name": "Zoolog Elv",
+      "country": "Greenland",
+      "status": "included",
+      "reason": "archaeological_settlement_verified",
+      "justification": "Verified northern_canada settlement mapped to ncan_greenland_east_high_north; source: Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004)."
+    },
+    {
+      "settlement_key": "Kittigazuit-Canada",
+      "name": "Kittigazuit",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Kittigazuit' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Alarnerk Ridge Metropolis-Nunavut",
+      "name": "Alarnerk Ridge Metropolis",
+      "country": "Nunavut",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Alarnerk Ridge Metropolis' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Qeqertat Island Town-Nunavut",
+      "name": "Qeqertat Island Town",
+      "country": "Nunavut",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Qeqertat Island Town' (Meldgaard, J. 1960. Eskimo Cultures in Igloolik. Folk 2.)."
+    },
+    {
+      "settlement_key": "Kuukpak-Canada",
+      "name": "Kuukpak",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Kuukpak' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Pauline Cove-Canada",
+      "name": "Pauline Cove",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Pauline Cove' (Friesen, T.M. (1995). 'Periphery' as Centre: Long-Term Patterns of Intersocietal Interaction on Herschel Island, Northern Yukon Territory. PhD diss., McGill University.)."
+    },
+    {
+      "settlement_key": "Alarnerk-Canada",
+      "name": "Alarnerk",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Alarnerk' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Skraeling Island Winter Town-Nunavut",
+      "name": "Skraeling Island Winter Town",
+      "country": "Nunavut",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Skraeling Island Winter Town' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Kapuivik-Canada",
+      "name": "Kapuivik",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Kapuivik' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Tungatsivvik-Canada",
+      "name": "Tungatsivvik",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Tungatsivvik' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Ekalluk River (Bell Site)-Canada",
+      "name": "Ekalluk River (Bell Site)",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Ekalluk River (Bell Site)' (Taylor, W.E., Jr. (1967). Summary of Archaeological Field Work on Banks and Victoria Islands, Arctic Canada, 1965. Arctic Anthropology 4(1); Friesen, T.M. (2004).)."
+    },
+    {
+      "settlement_key": "Deline (Great Bear Lake)-Canada",
+      "name": "Deline (Great Bear Lake)",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Deline (Great Bear Lake)' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Lake Harbour (Kimmirut)-Canada",
+      "name": "Lake Harbour (Kimmirut)",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Lake Harbour (Kimmirut)' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Nunguvik-Canada",
+      "name": "Nunguvik",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Nunguvik' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Abverdjar-Canada",
+      "name": "Abverdjar",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Abverdjar' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Bloody Falls-Canada",
+      "name": "Bloody Falls",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Bloody Falls' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Taltheilei Narrows-Canada",
+      "name": "Taltheilei Narrows",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Taltheilei Narrows' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Trout Lake (Sambaa K'e)-Canada",
+      "name": "Trout Lake (Sambaa K'e)",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Trout Lake (Sambaa K'e)' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Engigstciak-Canada",
+      "name": "Engigstciak",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Engigstciak' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Fisherman Lake-Canada",
+      "name": "Fisherman Lake",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Fisherman Lake' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Kuukpak Sod Metropolis-Northwest Territories",
+      "name": "Kuukpak Sod Metropolis",
+      "country": "Northwest Territories",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Kuukpak Sod Metropolis' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Creswell Bay Whalebone Metropolis-Nunavut",
+      "name": "Creswell Bay Whalebone Metropolis",
+      "country": "Nunavut",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Creswell Bay Whalebone Metropolis' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Qariaraqyuk-Canada",
+      "name": "Qariaraqyuk",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Qariaraqyuk' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Avvaq Winter Settlement-Northwest Territories",
+      "name": "Avvaq Winter Settlement",
+      "country": "Northwest Territories",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Avvaq Winter Settlement' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Nuvugak-Canada",
+      "name": "Nuvugak",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Nuvugak' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Cumberland Sound (Kekerten)-Canada",
+      "name": "Cumberland Sound (Kekerten)",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Cumberland Sound (Kekerten)' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Mitimatalik Winter Town-Nunavut",
+      "name": "Mitimatalik Winter Town",
+      "country": "Nunavut",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Mitimatalik Winter Town' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Naujan-Canada",
+      "name": "Naujan",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Naujan' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Nunaluk Sod Village-Yukon",
+      "name": "Nunaluk Sod Village",
+      "country": "Yukon",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Nunaluk Sod Village' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Cache Point Town-Northwest Territories",
+      "name": "Cache Point Town",
+      "country": "Northwest Territories",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Cache Point Town' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Pingerpoint Settlement-Nunavut",
+      "name": "Pingerpoint Settlement",
+      "country": "Nunavut",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Pingerpoint Settlement' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Cache Point-Canada",
+      "name": "Cache Point",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Cache Point' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Reliance Taltheilei Village-Northwest Territories",
+      "name": "Reliance Taltheilei Village",
+      "country": "Northwest Territories",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Reliance Taltheilei Village' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Bell Ekalluk Settlement-Nunavut",
+      "name": "Bell Ekalluk Settlement",
+      "country": "Nunavut",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Bell Ekalluk Settlement' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Black Lake Subarctic Town-Saskatchewan",
+      "name": "Black Lake Subarctic Town",
+      "country": "Saskatchewan",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Black Lake Subarctic Town' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Cape Garry Whalebone Town-Nunavut",
+      "name": "Cape Garry Whalebone Town",
+      "country": "Nunavut",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Cape Garry Whalebone Town' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Clachan-Canada",
+      "name": "Clachan",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Clachan' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Lady Franklin Point-Canada",
+      "name": "Lady Franklin Point",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Lady Franklin Point' (Taylor, W.E., Jr. (1972). An Archaeological Survey Between Cape Parry and Cambridge Bay, N.W.T., Canada, in 1963. National Museum of Man Mercury Series 1.)."
+    },
+    {
+      "settlement_key": "Niaqulik Whaling Settlement-Northwest Territories",
+      "name": "Niaqulik Whaling Settlement",
+      "country": "Northwest Territories",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Niaqulik Whaling Settlement' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Peale Point-Canada",
+      "name": "Peale Point",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Peale Point' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Button Point Settlement-Nunavut",
+      "name": "Button Point Settlement",
+      "country": "Nunavut",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Button Point Settlement' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Button Point-Canada",
+      "name": "Button Point",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Button Point' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Colville Lake Dene Village-Northwest Territories",
+      "name": "Colville Lake Dene Village",
+      "country": "Northwest Territories",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Colville Lake Dene Village' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Ferguson Lake Settlement-Nunavut",
+      "name": "Ferguson Lake Settlement",
+      "country": "Nunavut",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Ferguson Lake Settlement' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Kunana-Canada",
+      "name": "Kunana",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Kunana' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Lady Franklin Point Town-Nunavut",
+      "name": "Lady Franklin Point Town",
+      "country": "Nunavut",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Lady Franklin Point Town' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Pearce Point-Canada",
+      "name": "Pearce Point",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Pearce Point' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Pelly Bay (Kugaaruk)-Canada",
+      "name": "Pelly Bay (Kugaaruk)",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Pelly Bay (Kugaaruk)' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Resolute (M1)-Canada",
+      "name": "Resolute (M1)",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Resolute (M1)' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Brooman Point-Canada",
+      "name": "Brooman Point",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Brooman Point' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Clachan Settlement-Nunavut",
+      "name": "Clachan Settlement",
+      "country": "Nunavut",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Clachan Settlement' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Franklin Tanks Settlement-Northwest Territories",
+      "name": "Franklin Tanks Settlement",
+      "country": "Northwest Territories",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Franklin Tanks Settlement' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Memorana Thule Village-Nunavut",
+      "name": "Memorana Thule Village",
+      "country": "Nunavut",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Memorana Thule Village' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Nadlok-Canada",
+      "name": "Nadlok",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Nadlok' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Porden Point Settlement-Nunavut",
+      "name": "Porden Point Settlement",
+      "country": "Nunavut",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Porden Point Settlement' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Porden Point-Canada",
+      "name": "Porden Point",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Porden Point' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Eskimobyen Settlement-Nunavut",
+      "name": "Eskimobyen Settlement",
+      "country": "Nunavut",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Eskimobyen Settlement' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Hazard Inlet Settlement-Nunavut",
+      "name": "Hazard Inlet Settlement",
+      "country": "Nunavut",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Hazard Inlet Settlement' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Washout-Canada",
+      "name": "Washout",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Pauline Cove' (Yorga, B.W.D. (1980). Washout: A Western Thule Site on Herschel Island, Yukon Territory. National Museum of Man Mercury Series 98.)."
+    },
+    {
+      "settlement_key": "Pembroke Site-Canada",
+      "name": "Pembroke Site",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Pembroke Site' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Skraeling Island-Canada",
+      "name": "Skraeling Island",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Skraeling Island' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Buchanan Site-Canada",
+      "name": "Buchanan Site",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Ekalluk River (Bell Site)' (Taylor, W.E., Jr. (1967). Summary of Archaeological Field Work on Banks and Victoria Islands; Milne, S.B. (2003).)."
+    },
+    {
+      "settlement_key": "Deblicquy-Canada",
+      "name": "Deblicquy",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Deblicquy' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Maxwell Bay-Canada",
+      "name": "Maxwell Bay",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Maxwell Bay' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Saskatoon Mountain-Canada",
+      "name": "Saskatoon Mountain",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Saskatoon Mountain' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Kakwa-Canada",
+      "name": "Kakwa",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Kakwa' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Port Refuge-Canada",
+      "name": "Port Refuge",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Port Refuge' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Upernavik Old Village-Greenland",
+      "name": "Upernavik Old Village",
+      "country": "Greenland",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Inussuk' (Mathiassen, T. (1930). Inugsuk, a Mediaeval Eskimo Settlement in Upernavik District; Gulløv, H.C. (2004). Grønlands Forhistorie.)."
+    },
+    {
+      "settlement_key": "Lake Hazen (Ruggles Outlet)-Canada",
+      "name": "Lake Hazen (Ruggles Outlet)",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Lake Hazen (Ruggles Outlet)' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Charlie Lake Cave-Canada",
+      "name": "Charlie Lake Cave",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "seasonal_encampment_unquantified",
+      "justification": "Excluded non-habitation archaeological feature (cave/rockshelter/mine/quarry/medicine wheel/cemetery/kill site) from permanent habitation gazetteer (Driver, J.C. et al. (1996). Stratigraphy, Radiocarbon Dating, and Culture History of Charlie Lake Cave, British Columbia. Arctic 49(3): 265-277.)."
+    },
+    {
+      "settlement_key": "Niaquusat-Greenland",
+      "name": "Niaquusat",
+      "country": "Greenland",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'GUS (Farm Beneath the Sand)' (McGovern, T.H. (1985). Contributions to the Paleoeconomy of Norse Greenland. Acta Archaeologica 54: 73-122; Arneborg, J. (2008).)."
+    },
+    {
+      "settlement_key": "Lagoon Site-Canada",
+      "name": "Lagoon Site",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Lagoon Site' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Umingmak-Canada",
+      "name": "Umingmak",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Umingmak' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Shoran Lake-Canada",
+      "name": "Shoran Lake",
+      "country": "Canada",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Shoran Lake' (CENTAUR Existing Verified Monument Inventory)."
+    },
+    {
+      "settlement_key": "Kingittorsuaq-Greenland",
+      "name": "Kingittorsuaq",
+      "country": "Greenland",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Inussuk' (Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004))."
+    },
+    {
+      "settlement_key": "Qoornoq-Greenland",
+      "name": "Qoornoq",
+      "country": "Greenland",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Qoornoq' (Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004))."
+    },
+    {
+      "settlement_key": "Nipisat-Greenland",
+      "name": "Nipisat",
+      "country": "Greenland",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Nipisat' (Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004))."
+    },
+    {
+      "settlement_key": "Tuugaatilik-Greenland",
+      "name": "Tuugaatilik",
+      "country": "Greenland",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Kangeq' (Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004))."
+    },
+    {
+      "settlement_key": "Store Finsch Ø-Greenland",
+      "name": "Store Finsch Ø",
+      "country": "Greenland",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Clavering Island (Dodemandsbugten)' (Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004))."
+    },
+    {
+      "settlement_key": "Kap Holbæk-Greenland",
+      "name": "Kap Holbæk",
+      "country": "Greenland",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Kap Holbaek' (Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004))."
+    },
+    {
+      "settlement_key": "Brattahlid, Sydgârden.-Greenland",
+      "name": "Brattahlid, Sydgârden.",
+      "country": "Greenland",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Brattahlid' (Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004))."
+    },
+    {
+      "settlement_key": "Siaqqissoq-Greenland",
+      "name": "Siaqqissoq",
+      "country": "Greenland",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Herjolfsnes' (Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004))."
+    },
+    {
+      "settlement_key": "Ikerasannguaq-Greenland",
+      "name": "Ikerasannguaq",
+      "country": "Greenland",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Qeqertaq' (Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004))."
+    },
+    {
+      "settlement_key": "Nuua-Greenland",
+      "name": "Nuua",
+      "country": "Greenland",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Scoresbysund (Kangikajik)' (Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004))."
+    },
+    {
+      "settlement_key": "Glacier Bugt-Greenland",
+      "name": "Glacier Bugt",
+      "country": "Greenland",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Merged duplicate coordinate/alias within 2 km into 'Ruin Island' (Greenland National Museum Nunniffiit Archaeological Register; Lynnerup (1998, 2014); Gullov (1997, 2004); Gronnow (2004))."
+    }
+  ]
+}

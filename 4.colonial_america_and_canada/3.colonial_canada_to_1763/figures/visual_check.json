@@ -1,0 +1,32 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "inspected_at": "2026-11-18T16:35:00Z",
+  "figures": [
+    {
+      "file": "fig1_colonial_canada_to_1763_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Conic map of Canada and Greenland with 7 non-overlapping callouts including Marpole (1,4k), Yuquot (1,2k), Québec (9k), Montréal (6k), Louisbourg (5,2k), Halifax City NS (4k) and St. John's (2,4k); 8-item 4-column legend below."
+    },
+    {
+      "file": "fig2_colonial_canada_to_1763_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A shows Pacific NW Coast near 168k-150k alongside New France surge after 1660AD; Panel B aggregate dips near 263k then rises to ~331k by 1763AD within +/-8% band; 8-item legend below."
+    },
+    {
+      "file": "fig3_colonial_canada_to_1763_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A stacked area shows 1500AD-1763AD transition across 8 domains; Panel B horizontal bars label 168k down to 8k (Greenland) cleanly clear of bottom-right legend, with 8-item legend below."
+    },
+    {
+      "file": "fig4_colonial_canada_to_1763_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A log-log curve plots n=1.352 settlements with plain ticks (100, 1k, 10k; zero scientific notation); Panel B ranks Québec (9k), Montréal (6k), and Louisbourg (5,2k) down to Beaupré (1,2k) cleanly with x-ticks to 10k."
+    }
+  ]
+}

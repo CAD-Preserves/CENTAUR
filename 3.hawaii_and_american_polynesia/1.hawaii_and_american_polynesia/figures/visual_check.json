@@ -1,0 +1,32 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "inspected_at": "2026-11-18T16:30:00Z",
+  "figures": [
+    {
+      "file": "fig1_hawaii_and_american_polynesia_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Dual-panel map with Hawaiian Islands (20°N/155°W) and American Samoa; non-overlapping callouts including Hanalei Valley (3,9k), Honolulu (34,2k), Lahaina (6,2k), Waipi'o Valley (6,8k), Kailua-Kona (6,5k), Hilo (5,8k), Pago Pago (1,2k), 'Aoa (750) and Amanave (195); 5-item legend below."
+    },
+    {
+      "file": "fig2_hawaii_and_american_polynesia_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A captures late Polynesian surge to ~145k on Hawai'i Island before 1898AD decline; Panel B aggregate peaks near 385k with +/- 8% band; semantic k ticks and 5-item legend below with zero scientific notation."
+    },
+    {
+      "file": "fig3_hawaii_and_american_polynesia_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A stacked share begins near 1000BC with Samoa before Hawaiian expansion to 1898AD; Panel B paired bars label 145k, 102k, 82k, 46k and 7,2k cleanly with zero occlusion."
+    },
+    {
+      "file": "fig4_hawaii_and_american_polynesia_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A rank-size scatter covers n=216 Polynesian sites with 1k/10k log ticks; Panel B displays Honolulu (34,2k) far leading Waikiki (8,5k) through Waimea-Kaua'i (2,9k) with 0 to 40k x-ticks and zero scientific notation."
+    }
+  ]
+}

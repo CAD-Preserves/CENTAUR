@@ -1,0 +1,32 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "inspected_at": "2026-11-18T16:35:00Z",
+  "figures": [
+    {
+      "file": "fig1_southeast_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Four-subregion HU 03/06 vector map spanning Carolinas to Florida Keys and Mobile Bay; 7 unoccluded callouts mark Etowah (4,2k), Moundville (3,5k), Mound Key (2,4k), Coosa (2,2k), Mabila (2,2k), Okmulgi (2,1k), Mulberry (1,8k)."
+    },
+    {
+      "file": "fig2_southeast_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A traces all 4 southeastern basins rising smoothly from 10000BC to 149-196k peaks before post-1540AD collapse; Panel B aggregate hits ~707k then plunges to ~336k at 1600AD inside +/-8% band with zero scientific notation."
+    },
+    {
+      "file": "fig3_southeast_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A shows remarkably steady ~28%/26%/24%/22% regional shares across 10000BC-1600AD; Panel B paired bars compare peak values 196k, 186k, 176k, and 149k against halved 1600AD terminal bars."
+    },
+    {
+      "file": "fig4_southeast_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A log-log rank-size scatter (n=115, ticks 1/10/100 and 100/1k with zero scientific notation) spans ~45 to 4,2k; Panel B horizontal bars list Etowah (4,2k), Moundville (3,5k), Mound Key (2,4k), Coosa (2,2k) down to Irene Mound (1,1k) cleanly inside 0-5k."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "inspected_at": "2026-11-18T16:35:00Z",
+  "figures": [
+    {
+      "file": "fig1_maritimes_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Vector polygons frame Labrador Plateau, Newfoundland, Nova Scotia, and Wolastoq Basin; 4 clear non-overlapping callouts inside panel bounds show Truro Cobequid Ca... (810), Annapolis Royal E... (760), Fredericton Saint... (740), and Saint John Revers... (890)."
+    },
+    {
+      "file": "fig2_maritimes_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A uses European comma y-ticks (2,5k, 7,5k, 12,5k) up to ~16,5k for Nova Scotia and shows late contact-era decline; Panel B plots aggregate reaching ~36k and dropping to ~28k at 1600AD inside +/-8% shading."
+    },
+    {
+      "file": "fig3_maritimes_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A stacked shares cover 10000BC-1600AD with Nova Scotia holding ~40-46%; Panel B paired bars label peaks 16,5k, 11k, 5k, and 3,7k cleanly against 2,5k-stepped x-axis ticks up to 20k."
+    },
+    {
+      "file": "fig4_maritimes_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A log-log rank-size scatter for n=159 Maritime settlements spans ~70 to 890; Panel B lists top 15 sites from Saint John Reversing... (890) and Truro Cobequid Capital (810) to Antigonish Harbour Town (630)."
+    }
+  ]
+}

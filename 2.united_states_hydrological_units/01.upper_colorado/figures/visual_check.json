@@ -1,0 +1,32 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "inspected_at": "2026-11-18T16:35:00Z",
+  "figures": [
+    {
+      "file": "fig1_upper_colorado_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Three-subregion Upper Colorado HU 14 vector map with 40N graticule; 6 non-overlapping callouts inside panel bounds mark Tsé Bíyó' Áshkhii (3,2k), Cliff Palace (1,9k), Aztec Ruins (1,4k), Yellow Jacket Pueblo (1,4k), Coombs Site (1,1k), and Bluff Great House (1,1k)."
+    },
+    {
+      "file": "fig2_upper_colorado_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A displays sharp Pueblo III peak (~34,5k in San Juan Basin) followed by late-1200sAD collapse; Panel B traces aggregate peaking ~62k before falling to ~27k at 1600AD inside +/-8% envelope."
+    },
+    {
+      "file": "fig3_upper_colorado_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A area chart captures late-Holocene Puebloan demographic swing in San Juan Basin share; Panel B paired bars contrast peaks 34,5k, 19,8k, and 16,5k against lower 1600AD terminal bars."
+    },
+    {
+      "file": "fig4_upper_colorado_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A rank-size curve (n=241) exhibits flat multi-site tier at 1,1k; Panel B ranks Tsé Bíyó' Áshkhii (3,2k), Cliff Palace (1,9k), Aztec Ruins (1,4k), Yellow Jacket Pueblo (1,4k) and eleven 1,1k pueblos down to Kiet Siel."
+    }
+  ]
+}

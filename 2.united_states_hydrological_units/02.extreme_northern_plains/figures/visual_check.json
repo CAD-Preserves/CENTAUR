@@ -1,0 +1,32 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "inspected_at": "2026-11-18T16:35:00Z",
+  "figures": [
+    {
+      "file": "fig1_extreme_northern_plains_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Vector polygons span Red River, Souris-Devils Lake, Rainy River, and western Milk River headwater; 7 unoccluded badges label Biesterfeldt (480), Arvilla (360), McKinstry (360), Shea (310), Devils Lake-Narrows (290), Schocker (290), and Nett Lake (265)."
+    },
+    {
+      "file": "fig2_extreme_northern_plains_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A shows three sub-regions peaking ~13,6k, ~7,6k, and ~5,5k before contact-era decline; Panel B plots aggregate peaking ~27k and ending ~19,5k at 1600AD inside +/-8% bounds with boxed spines."
+    },
+    {
+      "file": "fig3_extreme_northern_plains_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A share plot rises from 10000BC baseline to steady ~50%/30%/20% split; Panel B horizontal paired bars show peak values 13,6k, 7,6k, and 5,5k with European decimal commas and bottom-right legend."
+    },
+    {
+      "file": "fig4_extreme_northern_plains_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A rank-size plot covers n=100 Extreme Northern Plains settlements from ~40 to 480; Panel B bars rank Biesterfeldt (480) and Biesterfeldt... (450) down to Sprunk (240) and Warroad (235)."
+    }
+  ]
+}

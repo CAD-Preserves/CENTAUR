@@ -1,0 +1,32 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "inspected_at": "2026-11-18T16:35:00Z",
+  "figures": [
+    {
+      "file": "fig1_lower_mississippi_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Lower Mississippi HU 08 vector map from St. Francis Basin to Atchafalaya Delta; 7 non-overlapping callouts highlight Parkin (2,8k), Winterville (2,4k), Emerald Mound (2,4k), Nodena (2,2k), Carson Mounds Meg... (2,2k), Lake George (2,2k), and Poverty Point (1,6k) with zero scientific notation."
+    },
+    {
+      "file": "fig2_lower_mississippi_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A traces St. Francis (~129k), Yazoo (~118,5k), and Natchez Bluffs (~78,5k) peaking pre-contact then falling sharply after 1540AD; Panel B aggregate peaks ~326k and ends near ~106k at 1600AD."
+    },
+    {
+      "file": "fig3_lower_mississippi_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A share plot stays near ~41%/36%/23% through 10000BC-1600AD; Panel B paired bars display peak labels 129k, 118,5k, and 78,5k with European decimal notation and unoccluded bottom-right legend."
+    },
+    {
+      "file": "fig4_lower_mississippi_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A rank-size curve (n=107) spans ~60 to 2,8k; Panel B bars rank Parkin (2,8k), Emerald Mound (2,4k), Winterville (2,4k), Bradley (2,2k) down to Poverty Point (1,6k) and Chucalissa (1,4k) with comma x-ticks."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "inspected_at": "2026-11-18T16:35:00Z",
+  "figures": [
+    {
+      "file": "fig1_prairies_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Crisp 4-zone vector basin across Foothills, Aspen Parkland, South Saskatchewan, and Red-Assiniboine Plains; 7 clear non-overlapping callouts show Lockport (680), Estipah-skikikini... (650), Sagkeeng Fort Ale... (560), Cluny Earthlodge ... (520), Cumberland House ... (520), Stott Blackduck M... (520), Sjovold Layered M... (510)."
+    },
+    {
+      "file": "fig2_prairies_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Dual trajectories 10000BC-1600AD with boxed spines; Panel A traces 4 prairie sub-regions rising from near-zero to 9k-13,5k (y-ticks 0-14k), and Panel B shows aggregate population climbing to ~46k plateau (~45,3k red terminal dot) with +/-8% ribbon (y-ticks 0-50k)."
+    },
+    {
+      "file": "fig3_prairies_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A shows 0-100% stacked shares stabilising across four prairie sub-regions after 4000BC; Panel B horizontal bars display peak labels 13,5k, 12,5k, 11k, and 9k (x-ticks 0-16k) cleanly spaced from the bottom-right legend."
+    },
+    {
+      "file": "fig4_prairies_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Log-log rank-size curve for n=192 prairie settlements in Panel A with plain human ticks (1-100, 100-500) and zero scientific notation alongside Panel B horizontal bars from Lockport (680) and Estipah-skikikini-kots (650) down to Grand Mound (450) and Wanuskewin (450) across 0-800 ticks."
+    }
+  ]
+}

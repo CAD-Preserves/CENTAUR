@@ -1,0 +1,32 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "inspected_at": "2026-11-18T16:35:00Z",
+  "figures": [
+    {
+      "file": "fig1_canada_post_confederation_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Conic map of 13 Canadian provinces/territories, Greenland and Saint-Pierre-et-Miquelon with 7 crisp callouts including Vancouver (748,8k), Calgary (1,66M), Edmonton (1,28M), Winnipeg (868,4k), Toronto (3,34M), Montréal (1,95M) and Québec (602,5k); 15-item 4-column legend below."
+    },
+    {
+      "file": "fig2_canada_post_confederation_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A plots 1867AD-2026AD trajectories led by Ontario peaking near 17M and Québec above 9M; Panel B aggregate rises past 41M within +/-8% band; 8-item legend below."
+    },
+    {
+      "file": "fig3_canada_post_confederation_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A stacked area charts 1867AD-2026AD provincial shares; Panel B horizontal bars span Ontario (16,99M peak) down to Prince Edward Island (183k) cleanly above bottom-right legend, with 9-item legend below."
+    },
+    {
+      "file": "fig4_canada_post_confederation_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A log-log curve plots n=5.882 settlements with human-readable ticks (10 to 1M; zero scientific notation); Panel B bars rank Toronto (3,34M) and Montréal (1,95M) down to Halifax (531,5k) cleanly with x-ticks to 4M."
+    }
+  ]
+}

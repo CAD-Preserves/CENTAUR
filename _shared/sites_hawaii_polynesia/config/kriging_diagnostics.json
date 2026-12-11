@@ -1,0 +1,431 @@
+{
+  "active_domestic_catchments": 156,
+  "adm2_coverage_ratio": 1,
+  "domestic_catchments": 156,
+  "domestic_site_count_unique_sum": 20670,
+  "generated_at_gmt0": "2026-12-07T23:27:44.867Z",
+  "kriged_raster_stats": {
+    "colonisation_founder": {
+      "active_cells": 344,
+      "filename": "01_founder_h1.png",
+      "max_value": 31.383518,
+      "mean_value": 4.023256,
+      "p50_value": 2.507232,
+      "p90_value": 10.148041,
+      "p99_value": 22.511393,
+      "valid_mask_cells": 511
+    },
+    "expansion_wetland": {
+      "active_cells": 344,
+      "filename": "02_wetland_h2.png",
+      "max_value": 50.712166,
+      "mean_value": 8.5,
+      "p50_value": 5.732295,
+      "p90_value": 20.748236,
+      "p99_value": 37.63805,
+      "valid_mask_cells": 511
+    },
+    "dryland_intensification": {
+      "active_cells": 344,
+      "filename": "03_dryland_h3.png",
+      "max_value": 53.854347,
+      "mean_value": 11.502907,
+      "p50_value": 9.029057,
+      "p90_value": 26.942331,
+      "p99_value": 45.87949,
+      "valid_mask_cells": 511
+    },
+    "protohistoric_archaic_state": {
+      "active_cells": 346,
+      "filename": "04_archaic_h4.png",
+      "max_value": 123.074127,
+      "mean_value": 14,
+      "p50_value": 8.572763,
+      "p90_value": 36.845615,
+      "p99_value": 64.85276,
+      "valid_mask_cells": 511
+    },
+    "kingdom_missionary_era": {
+      "active_cells": 345,
+      "filename": "05_kingdom_h5.png",
+      "max_value": 156.304474,
+      "mean_value": 10.971015,
+      "p50_value": 4.1101,
+      "p90_value": 30.775654,
+      "p99_value": 67.987518,
+      "valid_mask_cells": 511
+    },
+    "late_kingdom_plantation": {
+      "active_cells": 344,
+      "filename": "06_plantation_h6.png",
+      "max_value": 146.733246,
+      "mean_value": 10.976744,
+      "p50_value": 3.187513,
+      "p90_value": 33.281723,
+      "p99_value": 80.742744,
+      "valid_mask_cells": 511
+    }
+  },
+  "median_voronoi_radius_km": 5.08,
+  "p90_voronoi_radius_km": 8.08,
+  "raw_tau1_dimensionless": 1.1072,
+  "residual_kriging_wls_betas": {
+    "colonisation_founder": {
+      "beta_0_hab": 0.3957,
+      "beta_1_nat": 0.154,
+      "beta_2_eco": 0.0942,
+      "beta_3_fluvial": 0.1385,
+      "beta_4_coastal": 0.1504
+    },
+    "expansion_wetland": {
+      "beta_0_hab": 0.3356,
+      "beta_1_nat": 0.075,
+      "beta_2_eco": 0.0421,
+      "beta_3_fluvial": 0.1349,
+      "beta_4_coastal": 0.1995
+    },
+    "dryland_intensification": {
+      "beta_0_hab": 0.2758,
+      "beta_1_nat": 0.0354,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.1313,
+      "beta_4_coastal": 0.2251
+    },
+    "protohistoric_archaic_state": {
+      "beta_0_hab": 0.1445,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.1235,
+      "beta_4_coastal": 0.1936
+    },
+    "kingdom_missionary_era": {
+      "beta_0_hab": 0.1413,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.1233,
+      "beta_4_coastal": 0.1382
+    },
+    "late_kingdom_plantation": {
+      "beta_0_hab": 0.1561,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.1242,
+      "beta_4_coastal": 0.1087
+    }
+  },
+  "tau1_dimensionless": 1.1102,
+  "tau2_dimensionless": 2.387,
+  "urban_mask_applied": true,
+  "urban_mask_buffer_radius": 3,
+  "valid_cells": 511,
+  "variogram_models": {
+    "colonisation_founder": {
+      "c0_nugget": 0.001219,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 5.94,
+      "empirical_gammas": [
+        0.007527,
+        0.007527,
+        0.014891,
+        0.017491,
+        0.016724,
+        0.022884,
+        0.023052,
+        0.022336,
+        0.018198,
+        0.021616
+      ],
+      "empirical_u_lags": [
+        0.6392,
+        0.9866,
+        1.4814,
+        2.2986,
+        3.3949,
+        5.0401,
+        7.3329,
+        10.668,
+        15.0103,
+        20.4709
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.1683,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.3957,
+        "beta_1_nat": 0.154,
+        "beta_2_eco": 0.0942,
+        "beta_3_fluvial": 0.1385,
+        "beta_4_coastal": 0.1504
+      },
+      "residual_r2": 0.9975,
+      "tau1_dimensionless": 1.1683,
+      "tau2_dimensionless": 2.5119
+    },
+    "expansion_wetland": {
+      "c0_nugget": 0.001855,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 5.64,
+      "empirical_gammas": [
+        0.015205,
+        0.015205,
+        0.030375,
+        0.033053,
+        0.032152,
+        0.041184,
+        0.038184,
+        0.037996,
+        0.031527,
+        0.039828
+      ],
+      "empirical_u_lags": [
+        0.6392,
+        0.9866,
+        1.4814,
+        2.2986,
+        3.3949,
+        5.0401,
+        7.3329,
+        10.668,
+        15.0103,
+        20.4709
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.1086,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.3356,
+        "beta_1_nat": 0.075,
+        "beta_2_eco": 0.0421,
+        "beta_3_fluvial": 0.1349,
+        "beta_4_coastal": 0.1995
+      },
+      "residual_r2": 0.9969,
+      "tau1_dimensionless": 1.1086,
+      "tau2_dimensionless": 2.3834
+    },
+    "dryland_intensification": {
+      "c0_nugget": 0.002033,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 5.56,
+      "empirical_gammas": [
+        0.018179,
+        0.018179,
+        0.036681,
+        0.039917,
+        0.037136,
+        0.048731,
+        0.04423,
+        0.042363,
+        0.039417,
+        0.043833
+      ],
+      "empirical_u_lags": [
+        0.6392,
+        0.9866,
+        1.4814,
+        2.2986,
+        3.3949,
+        5.0401,
+        7.3329,
+        10.668,
+        15.0103,
+        20.4709
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.0936,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.2758,
+        "beta_1_nat": 0.0354,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.1313,
+        "beta_4_coastal": 0.2251
+      },
+      "residual_r2": 0.9963,
+      "tau1_dimensionless": 1.0936,
+      "tau2_dimensionless": 2.3513
+    },
+    "protohistoric_archaic_state": {
+      "c0_nugget": 0.002414,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 5.63,
+      "empirical_gammas": [
+        0.021124,
+        0.021124,
+        0.04451,
+        0.048227,
+        0.045252,
+        0.058779,
+        0.053627,
+        0.051338,
+        0.048911,
+        0.053241
+      ],
+      "empirical_u_lags": [
+        0.6392,
+        0.9866,
+        1.4814,
+        2.2986,
+        3.3949,
+        5.0401,
+        7.3329,
+        10.668,
+        15.0103,
+        20.4709
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.1082,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.1445,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.1235,
+        "beta_4_coastal": 0.1936
+      },
+      "residual_r2": 0.9963,
+      "tau1_dimensionless": 1.1082,
+      "tau2_dimensionless": 2.3827
+    },
+    "kingdom_missionary_era": {
+      "c0_nugget": 0.002325,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 5.5,
+      "empirical_gammas": [
+        0.020037,
+        0.020037,
+        0.039938,
+        0.04502,
+        0.040691,
+        0.051702,
+        0.048041,
+        0.047673,
+        0.038482,
+        0.048652
+      ],
+      "empirical_u_lags": [
+        0.6392,
+        0.9866,
+        1.4814,
+        2.2986,
+        3.3949,
+        5.0401,
+        7.3329,
+        10.668,
+        15.0103,
+        20.4709
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.0818,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.1413,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.1233,
+        "beta_4_coastal": 0.1382
+      },
+      "residual_r2": 0.9967,
+      "tau1_dimensionless": 1.0818,
+      "tau2_dimensionless": 2.3259
+    },
+    "late_kingdom_plantation": {
+      "c0_nugget": 0.002508,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 5.6,
+      "empirical_gammas": [
+        0.020357,
+        0.020357,
+        0.039945,
+        0.048425,
+        0.042116,
+        0.054197,
+        0.052712,
+        0.051938,
+        0.039336,
+        0.053389
+      ],
+      "empirical_u_lags": [
+        0.6392,
+        0.9866,
+        1.4814,
+        2.2986,
+        3.3949,
+        5.0401,
+        7.3329,
+        10.668,
+        15.0103,
+        20.4709
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.1008,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.1561,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.1242,
+        "beta_4_coastal": 0.1087
+      },
+      "residual_r2": 0.9969,
+      "tau1_dimensionless": 1.1008,
+      "tau2_dimensionless": 2.3668
+    }
+  },
+  "wls_covariates_active": true,
+  "arch_crowd_share": 0,
+  "arch_regional_share": 1,
+  "jurisdiction_arch_coverage": {
+    "alaska_hawaii_territories": {
+      "catchments": 156,
+      "crowd_share": 0,
+      "primary_sites": 20670,
+      "regional_sites": 20670,
+      "registers": [
+        "Hawaii State GIS HistoricCultural Ahupuaa",
+        "Dye (2011, 2014) LKFS",
+        "Ladefoged & Kirch (2010)",
+        "Rieth & Hunt (2008) Samoa"
+      ],
+      "total_sites": 20670
+    },
+    "united_states": {
+      "crowd_share": 0,
+      "paired_domain": "sites_northern_america",
+      "primary_sites": 165065,
+      "regional_sites": 165065,
+      "total_sites": 205454
+    },
+    "canada": {
+      "crowd_share": 0,
+      "paired_domain": "sites_northern_america",
+      "primary_sites": 43062,
+      "regional_sites": 43062,
+      "total_sites": 53573
+    },
+    "greenland": {
+      "crowd_share": 0,
+      "paired_domain": "sites_northern_america",
+      "primary_sites": 7068,
+      "regional_sites": 7068,
+      "total_sites": 10071
+    }
+  },
+  "source_provenance_breakdown": {
+    "crowd_share": 0,
+    "global_c14_share": 0,
+    "regional_share": 1
+  }
+}

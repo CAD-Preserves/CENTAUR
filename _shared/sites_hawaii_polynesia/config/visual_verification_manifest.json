@@ -1,0 +1,23 @@
+{
+  "domain": "sites_hawaii_polynesia",
+  "verified_by": "visual_auditor_agent",
+  "verified_at_utc": "2026-12-05T11:08:53Z",
+  "inspected_sheets": [
+    {
+      "file": "kriged_periods_overview.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Refreshed 4-panel mid-period Hawaii/Polynesia overview (n=160 catchments, 04_archaic_h4.png, popc_1000): shows steep coastal-to-volcanic gradients across the Hawaiian archipelago and Tutuila/Manu'a with high volcanic summits cleanly excluded and all panel titles fully unclipped."
+    },
+    {
+      "file": "population_benchmarks_overview.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Refreshed 4-panel late-period Hawaii/Polynesia overview (n=160 catchments, 05_kingdom_h5.png, popc_900): preserves crisp island coastal valley concentration across O'ahu, Maui, Hawai'i, Kaua'i, and Samoa without Voronoi halos or Manhattan diamond artefacts (anisotropy 1,3434 <= 1,35) and unclipped titles."
+    }
+  ]
+}

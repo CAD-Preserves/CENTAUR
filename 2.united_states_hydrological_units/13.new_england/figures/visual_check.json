@@ -1,0 +1,32 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "inspected_at": "2026-11-18T16:35:00Z",
+  "figures": [
+    {
+      "file": "fig1_new_england_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Three crisp vector watershed zones from Maine to Connecticut with 7 stacked non-overlapping callouts including Norridgewock Fort... (1,2k), Sowams (1,4k), and Mystic (1,6k); 3-item legend below."
+    },
+    {
+      "file": "fig2_new_england_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A plots three smooth curves rising to ~24k-56k; Panel B aggregate rises near 120k with +/-8% envelope and terminal red point at 1600AD; 3-item bottom legend clear."
+    },
+    {
+      "file": "fig3_new_england_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A 10000BC-1600AD stacked area stabilizes near 48% blue share; Panel B compares peak vs terminal bars labelled 56,2k, 36,2k, and 24,1k with clean bottom-right legend."
+    },
+    {
+      "file": "fig4_new_england_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A log-log rank-size scatter covers n=99 settlements from ~60 to 2,5k with no scientific notation; Panel B ranks Great Swamp... (2,5k) through Mashpee Wampanoag Town (850) without label overlap."
+    }
+  ]
+}

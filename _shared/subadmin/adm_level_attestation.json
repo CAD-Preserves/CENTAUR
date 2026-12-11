@@ -1,0 +1,132 @@
+{
+  "schema_version": "4.0_adm123_attestation",
+  "region": "CENTAUR",
+  "updated_at_utc": "2026-12-07T08:05:05Z",
+  "entries": [
+    {
+      "polity": "Indigenous North America & Pre-Contact Greenland",
+      "year_start": -10000,
+      "year_end": 1564,
+      "adm1_status": "PARTIAL",
+      "adm2_status": "NOT_ATTESTED",
+      "adm3_status": "NOT_ATTESTED",
+      "primary_sources": [
+        "Fowler (1997) Cahokia Atlas",
+        "Íslendingabók / Landnámabók (Norse Greenland)",
+        "Richter (1992) & Tanner (1987)"
+      ],
+      "notes": "Norse Greenland (986-1545), Cahokia (1000-1300), and Haudenosaunee/Powhatan polities attested at ADM1 where archaeologically/historically bounded; continent-wide indigenous ADM2/ADM3 divisions are unattested and NOT fabricated."
+    },
+    {
+      "polity": "Spanish Northern New Spain, French Louisiana & New France",
+      "year_start": 1565,
+      "year_end": 1763,
+      "adm1_status": "ATTESTED",
+      "adm2_status": "PARTIAL",
+      "adm3_status": "NOT_ATTESTED",
+      "primary_sources": [
+        "OpenHistoricalMap Colonial Jurisdictions",
+        "Gerhard (1982)",
+        "Trudel (1963)",
+        "1765 Census of New France"
+      ],
+      "notes": "Colonial provinces and New France gouvernements attested at ADM1; St. Lawrence seigneurial parishes attested at ADM2 from 1663; western interior and New Spain missions lack continuous ADM2/ADM3 polygons."
+    },
+    {
+      "polity": "Thirteen Colonies (Virginia, New England, Mid-Atlantic, Carolinas, Georgia)",
+      "year_start": 1629,
+      "year_end": 1775,
+      "adm1_status": "ATTESTED",
+      "adm2_status": "ATTESTED",
+      "adm3_status": "PARTIAL",
+      "primary_sources": [
+        "Newberry AtlasHCB Gen05",
+        "OpenHistoricalMap Towns (admin_level=7/8)",
+        "Historical Statistics Series Z 1-19"
+      ],
+      "notes": "Colonies at ADM1, counties/shires/SC parishes at ADM2, and New England/Mid-Atlantic chartered towns attested at ADM3 from 1643."
+    },
+    {
+      "polity": "United States (States, Territories, Indian Territory & Alaska)",
+      "year_start": 1776,
+      "year_end": 1999,
+      "adm1_status": "ATTESTED",
+      "adm2_status": "ATTESTED",
+      "adm3_status": "PARTIAL",
+      "primary_sources": [
+        "Newberry AtlasHCB Gen05",
+        "US 10th/11th/12th Census Alaska Reports (1880-1900)",
+        "ICPSR 2896",
+        "Van Leuven (2020)"
+      ],
+      "notes": "Full ADM1 states/territories and ADM2 counties/judicial divisions/Alaska census districts (1880-1900). ADM3 attested via OHM historic NE/Mid-Atlantic towns/townships; remaining states un-digitised at ADM3 pre-2000."
+    },
+    {
+      "polity": "United States (Modern 50 States + DC)",
+      "year_start": 2000,
+      "year_end": 2026,
+      "adm1_status": "ATTESTED",
+      "adm2_status": "ATTESTED",
+      "adm3_status": "ATTESTED",
+      "primary_sources": [
+        "U.S. Census Bureau Cartographic Boundary COUSUBs (2019, 2020, 2024)",
+        "Census 2000/2010/2020 & Subcounty PopEst"
+      ],
+      "notes": "Full nationwide ADM1 states, ADM2 counties/CT Planning Regions/AK boroughs, and ADM3 Minor Civil Divisions & Census County Divisions (~35,500 units)."
+    },
+    {
+      "polity": "British North America / Canada (Pre-Confederation & Modern Provinces/Territories)",
+      "year_start": 1763,
+      "year_end": 2026,
+      "adm1_status": "ATTESTED",
+      "adm2_status": "ATTESTED",
+      "adm3_status": "PARTIAL",
+      "primary_sources": [
+        "Borealis CCRI & UNI-CEN (1851-2021)",
+        "Statistics Canada 17100155",
+        "LC 1825 / UC 1828 / Maritime Colonial Censuses"
+      ],
+      "notes": "Lower/Upper Canada & Maritime counties at ADM2 (1759-1850), full CDs (1851-2026); CSDs at ADM3 attested for QC/ON 1851+, NB/NS 1871+, and nationwide 1881-2026 (Rupert's Land/High Arctic territories un-subdivided until 1881/1951)."
+    },
+    {
+      "polity": "Newfoundland and Labrador (Pre-Confederation)",
+      "year_start": 1610,
+      "year_end": 1948,
+      "adm1_status": "ATTESTED",
+      "adm2_status": "NOT_ATTESTED",
+      "adm3_status": "NOT_ATTESTED",
+      "primary_sources": [
+        "Census of Newfoundland (1857-1945)",
+        "OpenHistoricalMap Coast of Labrador"
+      ],
+      "notes": "Colony/Dominion Island & Coast of Labrador attested at ADM1; historical electoral/census districts statistically enumerated but electoral polygon boundaries remain undigitised prior to 1951 StatCan CDs/CSDs."
+    },
+    {
+      "polity": "Kingdom / Republic of Hawaii (Mokupuni / Moku / Ahupua'a)",
+      "year_start": 1791,
+      "year_end": 1905,
+      "adm1_status": "ATTESTED",
+      "adm2_status": "ATTESTED",
+      "adm3_status": "ATTESTED",
+      "primary_sources": [
+        "Hawaii Statewide GIS Program (Moku & Ahupua'a)",
+        "Kingdom of Hawaii Censuses (1831-1900)"
+      ],
+      "notes": "Complete traditional 3-tier hierarchy: 4 Island Governorships (ADM1), 33 Moku (ADM2), and 727 Ahupua'a (ADM3) until Territory county creation on 1905-07-01."
+    },
+    {
+      "polity": "Greenland (Kalaallit Nunaat)",
+      "year_start": 1728,
+      "year_end": 2026,
+      "adm1_status": "ATTESTED",
+      "adm2_status": "NOT_ATTESTED",
+      "adm3_status": "NOT_ATTESTED",
+      "primary_sources": [
+        "OpenHistoricalMap Greenland (1728-2008)",
+        "Natural Earth 10m & geoBoundaries (2009-2026)",
+        "Statbank Greenland BEXSTC (1977-2026)"
+      ],
+      "notes": "Missions (1728-1781), Inspectorates (1782-1950), Landsdele (1951-2008), and Municipalities (2009-2026) attested at ADM1. Pre-2009 18 municipal counts harvested statistically in subadmin_adm_enumerations.json; historical municipal polygon boundaries remain undigitised."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "inspected_at": "2026-11-18T16:35:00Z",
+  "figures": [
+    {
+      "file": "fig1_southern_plains_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Three crisp vector watersheds with 30°N/100°W graticules; 7 non-overlapping callouts including Pine Tree Mound (640), Waco-Wichita Village (780), Washington Square... (950), and George C. Davis (1,6k); 3-item bottom legend."
+    },
+    {
+      "file": "fig2_southern_plains_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Two-panel 10000BC-1600AD trajectory chart with 0-80k sub-regional lines in Panel A, 0-175k +/-8% envelope in Panel B with red endpoints, and a clean 3-item legend below."
+    },
+    {
+      "file": "fig3_southern_plains_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A shows 0-100% stacked shares from 10000BC to 1600AD; Panel B horizontal grouped bars reach 77k, 58,5k, and 24,5k with bottom-right legend clear of bars."
+    },
+    {
+      "file": "fig4_southern_plains_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A log-log rank-size scatter (n=102) spanning ~45 to 1,6k with no scientific notation; Panel B ranks 15 bars from George C. Davis (1,6k) to Oso Creek-Corpus Christi (460) cleanly."
+    }
+  ]
+}

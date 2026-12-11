@@ -1,0 +1,32 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "inspected_at": "2026-11-18T16:35:00Z",
+  "figures": [
+    {
+      "file": "fig1_central_plains_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Three Arkansas-Cimarron watershed sub-regions with 100°W graticule and 7 well-spaced callouts including Tobias-Quivira (3,6k), Etzanoa (14k), and Spiro (3,1k); 3-item bottom legend; zero occlusion or scientific notation (note: figure suptitle displays HU 10)."
+    },
+    {
+      "file": "fig2_central_plains_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A shows three sub-regional lines peaking between 36k and 72k before 1600AD drop; Panel B aggregate hits ~160k within +/-8% band; crisp 4-sided spines and bottom legend."
+    },
+    {
+      "file": "fig3_central_plains_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A stacked area shows three steady basin shares across 10000BC-1600AD; Panel B horizontal bar pairs label 72k, 58,5k, and 36k cleanly above the bottom-right legend."
+    },
+    {
+      "file": "fig4_central_plains_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A rank-size scatter plots n=143 sites peaking at 14k; Panel B ranks 15 settlements from Etzanoa (14k) to Malone (1,1k) with x-axis ticks to 16k and clear labels."
+    }
+  ]
+}

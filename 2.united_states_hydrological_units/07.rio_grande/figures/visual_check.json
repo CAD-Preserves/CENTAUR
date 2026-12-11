@@ -1,0 +1,32 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "inspected_at": "2026-11-18T16:35:00Z",
+  "figures": [
+    {
+      "file": "fig1_rio_grande_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Rio Grande HU 13 vector map extending from San Luis Valley to Gulf delta; 7 unoccluded callouts in northern NM show Sapawe (2,1k), Têotho (1,8k), Cicuye (2,2k), Isleta Pueblo (1,4k), Haaku (1,6k), Kuaua (1,4k), Gran Quivira (1,5k) cleanly inside bounds."
+    },
+    {
+      "file": "fig2_rio_grande_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A traces Middle Rio Grande (~76k peak), San Luis Valley (~64k), and Pecos Valley (~36,5k) through Pueblo IV expansion and 1500s decline; Panel B plots aggregate peaking ~155,5k to ~96k at 1600AD with zero scientific notation."
+    },
+    {
+      "file": "fig3_rio_grande_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A share chart shows San Luis Valley expanding late while Middle Rio Grande stays ~40-49%; Panel B paired bars display peak labels 76k, 64k, and 36,5k cleanly spaced above bottom legend."
+    },
+    {
+      "file": "fig4_rio_grande_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A log-log rank-size plot (n=258, ticks 50 to 2k with zero scientific notation) spans ~45 to 2,2k; Panel B ranks top 15 pueblos from Cicuye (2,2k), Sapawe (2,1k), Têotho (1,8k) down to Santo Domingo Pueblo (1,4k) and Tonque Pueblo (1,2k) with zero text collision."
+    }
+  ]
+}

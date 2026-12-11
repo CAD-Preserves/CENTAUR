@@ -1,0 +1,32 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "inspected_at": "2026-11-18T16:35:00Z",
+  "figures": [
+    {
+      "file": "fig1_ohio_river_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Four crisp watershed polygons around 40°N/80°W with 7 non-overlapping callouts including Newark Earthworks (1,9k), Angel Mounds (3,2k), and Mound Bottom (1,6k); 4-item legend below."
+    },
+    {
+      "file": "fig2_ohio_river_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A displays four sub-regional curves peaking around 58k-72k before 1600AD decline; Panel B aggregate curve peaks above 250k within +/-8% band; 4-item legend below."
+    },
+    {
+      "file": "fig3_ohio_river_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A stacked share evolution shows four stable bands across 10000BC-1600AD; Panel B horizontal grouped bars label 72,5k, 68,5k, 64,5k, and 58,5k cleanly above legend."
+    },
+    {
+      "file": "fig4_ohio_river_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A rank-size curve plots n=164 sites from 3,2k downward; Panel B displays 15 green horizontal bars from Angel Mounds (3,2k) to Buffalo (880) with legible x-ticks to 3,5k."
+    }
+  ]
+}

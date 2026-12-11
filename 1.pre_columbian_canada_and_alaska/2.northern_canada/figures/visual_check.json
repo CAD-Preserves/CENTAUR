@@ -1,0 +1,32 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "inspected_at": "2026-11-18T16:35:00Z",
+  "figures": [
+    {
+      "file": "fig1_northern_canada_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Vector polygons cover Mackenzie-Peace-Athabasca, Canadian Arctic Archipelago, and East/West Greenland; 7 non-overlapping callouts show Kittigazuit (1k), Alarnerk Ridge Me... (720), Qariaraqyuk (480), Pauline Cove (390), Skraeling Island ... (360), Lady Franklin Point (310), and Cumberland Sound ... (310) inside frame bounds."
+    },
+    {
+      "file": "fig2_northern_canada_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Four-sided boxed axes spanning 10000BC-1600AD; Panel A tracks 5 northern sub-regions (y-ticks 0-10k) with Mackenzie reaching ~11k and W/SW Greenland spiking ~10,5k, while Panel B shows aggregate growth to ~36,3k peak (~35,6k terminal) inside +/-8% shading (y-ticks 0-40k)."
+    },
+    {
+      "file": "fig3_northern_canada_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A area chart depicts post-deglaciation share emergence from ~9000BC through 1600AD; Panel B horizontal paired bars compare Holocene/Epoch peaks of 11k, 10,5k, 6,5k, 6k, and 3k cleanly inside 0-12k+ bounds."
+    },
+    {
+      "file": "fig4_northern_canada_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Rank-size log-log scatter (n=926) in Panel A uses human ticks (1-1k, 10-1k) with zero scientific notation and shows a mid-tier plateau near 29 inhabitants; Panel B displays top 15 settlements from Kittigazuit (1k) and Kuukpak Sod Metropolis (920) down to Lady Franklin Point (310) across 0-1,2k ticks."
+    }
+  ]
+}

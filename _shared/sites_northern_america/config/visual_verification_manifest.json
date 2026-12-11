@@ -1,0 +1,79 @@
+{
+  "domain": "sites_northern_america",
+  "verified_by": "visual_auditor_agent",
+  "verified_at_utc": "2026-12-05T11:08:53Z",
+  "inspected_sheets": [
+    {
+      "file": "06_velkscala_centaur_verification.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Legacy 6-panel Velkscala log-scale verification (4000BC-2020AD, Nov 2026 Stage-E snapshot): displays crisp fluvial drainage networks across Mississippi-Missouri-Ohio basins and Great Basin/Rockies arid voids, with colonial/state boundary overlays in 1750AD-2020AD predating Stage-B2 seam feathering."
+    },
+    {
+      "file": "centaur_six_epoch_cubehelix_pseudolog1.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Legacy 6-epoch Cubehelix Albers Conic sheet (4000BC-2020AD, Nov 2026 snapshot): renders sharp 5-arcminute fluvial drainage channels across Mississippi, Ohio, Red, and Columbia valleys with zero circular Voronoi blobs and Rockies/Great Basin/Shield voids intact; predates Dec 2026 1900AD/1920AD Arctic trim."
+    },
+    {
+      "file": "centaur_six_epoch_turbo_pseudolog1.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Legacy 6-epoch Turbo Albers Conic sheet (4000BC-2020AD, Nov 2026 snapshot): confirms high-frequency fluvial and coastal density alignment without blurry isotropic blobs across all six epochs with Basin & Range/Rockies voids intact; predates Dec 2026 1900s rural/Arctic refinements."
+    },
+    {
+      "file": "cubehelix_01_frontier_evolution_1700_1870.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Legacy 9-panel Cubehelix frontier evolution sheet (1700AD-1870AD, Nov 2026 snapshot): exhibits fine 5-arcminute riverine texture across the Indigenous interior alongside pre-blur county/state border steps (subsequently feathered in Dec 2026 rasters with county_seam_blur_radius_px=4, verified error-free in audit_border_cliffs)."
+    },
+    {
+      "file": "cubehelix_02_frontier_closeups.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Legacy 4-panel Cubehelix frontier close-ups (1790AD-1850AD, Nov 2026 snapshot): confirms crisp 5-arcminute fluvial detail inside counties and territories while capturing pre-blur straight state lines (subsequently smoothed in Dec 2026 popc_1700..1870 rasters, verified in Round 2 epoch audit)."
+    },
+    {
+      "file": "cubehelix_03_plains_and_holocene.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "6-panel Cubehelix Southern Plains & Oklahoma audit (1200AD, 1600AD, 1790AD): displays crisp 5-arcminute dendritic river valleys across Arkansas, Canadian, and Red rivers with zero circular Voronoi blobs and no Oklahoma dip, plus dark arid Llano Estacado voids and Rio Grande domain edge."
+    },
+    {
+      "file": "cubehelix_04_california_and_puebloan_sw.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "6-panel Cubehelix California & Puebloan SW audit (1200AD, 1600AD, 1820AD): California preserves crisp Central Valley, Sierra foothill, and Chumash coastal gradients; Puebloan SW preserves Hopi/Zuni/Rio Grande mesa clusters cleanly up to the southern CENTAUR domain mask boundary."
+    },
+    {
+      "file": "kriged_periods_overview.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Refreshed 4-panel mid-period kriging overview (n=4,528 catchments, 06_late_woodland_dorset_h6, popc_1000): displays dense eastern/central observation catchments, sharp 5-arcminute fluvial alignment with Natural Earth rivers, zero circular Voronoi blobs, and crisp Rockies/Great Basin gradient edges."
+    },
+    {
+      "file": "population_benchmarks_overview.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Refreshed 4-panel late-period kriging & benchmark overview (n=4,528 catchments, 09_late_precontact_thule_oneota_h9, popc_900): confirms tight alignment between kriged intensity, popc_900 benchmark, and continental river networks with strong coastal/valley gradients and zero urban megacity backprojection."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "inspected_at": "2026-11-18T16:35:00Z",
+  "figures": [
+    {
+      "file": "fig1_california_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Four crisp California basin polygons with 40°N/120°W graticules and 7 separated callouts including Patwin-Koru (1,3k), Emeryville Shellm... (1,2k), and Tulare-Telamni (1,8k); 4-item legend."
+    },
+    {
+      "file": "fig2_california_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A shows four rising trajectories reaching 61k-107k at 1600AD; Panel B aggregate climbs smoothly past 330k inside +/-8% band with red terminal dot; 4-item bottom legend."
+    },
+    {
+      "file": "fig3_california_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A stacked area displays four stable California shares across 10000BC-1600AD; Panel B horizontal paired bars label 107k, 96k, 72k, and 61k cleanly above legend."
+    },
+    {
+      "file": "fig4_california_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A log-log rank-size curve covers n=351 sites; Panel B lists 15 leading settlements from Tulare-Telamni (1,8k) to Syukhtun (850) with crisp European decimals and ticks to 2k."
+    }
+  ]
+}

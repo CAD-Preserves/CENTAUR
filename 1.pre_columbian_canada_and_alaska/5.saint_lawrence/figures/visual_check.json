@@ -1,0 +1,32 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "inspected_at": "2026-11-18T16:35:00Z",
+  "figures": [
+    {
+      "file": "fig1_saint_lawrence_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Crisp 4-zone Saint Lawrence Basin vector map with Great Lakes basemap; 7 well-spaced badges highlight Warminster (3,5k), Hochelaga (2,6k), Draper (1,9k), Walker (1,9k), Stadacona (1,8k), Lawson (1,4k), and Roebuck (1,4k) inside frame bounds."
+    },
+    {
+      "file": "fig2_saint_lawrence_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A curves (10000BC-1600AD, y-ticks 0-50k) capture Huronia climbing sharply to ~52k before late-1500s dip; Panel B aggregate peaks near ~92k then drops to ~75k at 1600AD inside +/-8% envelope (y-ticks 0-100k) with boxed axes."
+    },
+    {
+      "file": "fig3_saint_lawrence_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A 0-100% stacked shares depict Huronia expanding to ~65% by 1600AD; Panel B paired bars show sharp gap in St. Lawrence Lowlands (~18,5k peak vs ~6,5k terminal) alongside 52k, 11k, and 10,5k peaks across 0-60k ticks."
+    },
+    {
+      "file": "fig4_saint_lawrence_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A rank-size distribution for n=172 St. Lawrence settlements spans ~55 to 3,5k using plain human ticks (1-100, 50-2k) and zero scientific notation; Panel B ranks Warminster (3,5k), Hochelaga (2,6k), Draper (1,9k), Walker (1,9k) down to Seed-Barker (1,1k) with x-ticks to 4k."
+    }
+  ]
+}

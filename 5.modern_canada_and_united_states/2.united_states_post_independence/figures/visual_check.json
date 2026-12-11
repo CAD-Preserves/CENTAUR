@@ -1,0 +1,32 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "inspected_at": "2026-11-18T16:35:00Z",
+  "figures": [
+    {
+      "file": "fig1_united_states_post_independence_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Four-panel layout covering contiguous US (8 callouts led by New York 8,74M), Alaska (3 callouts led by Anchorage 301,8k), Hawai'i (3 callouts led by Honolulu 371,7k), and American Samoa (Pago Pago 11,5k and Ofu 254) with non-duplicated suptitle and 11-item jurisdictional legend below."
+    },
+    {
+      "file": "fig2_united_states_post_independence_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A tracks 1783AD-2026AD state growth led by California approaching 40M and Texas passing 32M; Panel B aggregate climbs smoothly near 345M within +/-8% envelope; 8-item legend below."
+    },
+    {
+      "file": "fig3_united_states_post_independence_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A stacked area charts state share evolution from 1783AD to 2026AD; Panel B horizontal paired bars label California (39,52M) down to Michigan (10,17M) clearly above bottom-right legend, with 9-item legend below."
+    },
+    {
+      "file": "fig4_united_states_post_independence_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A log-log distribution plots n=36.949 places with plain human ticks (10 to 10M; zero scientific notation); Panel B bars rank New York (8,74M) and Los Angeles (3,98M) down to Charlotte (990,5k) cleanly with x-ticks to 10M."
+    }
+  ]
+}

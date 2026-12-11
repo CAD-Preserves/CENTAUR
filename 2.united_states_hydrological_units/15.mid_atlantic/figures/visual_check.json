@@ -1,0 +1,32 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "inspected_at": "2026-11-18T16:35:00Z",
+  "figures": [
+    {
+      "file": "fig1_mid_atlantic_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Three Chesapeake-Delaware-Hudson zones around 40°N/80°W with 7 non-overlapping callouts including Caughnawaga-Mohawk (1,6k), Schultz-Funk (2,9k), and Werowocomoco (1,4k); 3-item legend."
+    },
+    {
+      "file": "fig2_mid_atlantic_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A plots overlapping Delaware and Chesapeake curves near 78k above Hudson near 44k; Panel B aggregate peaks near 200k with +/-8% envelope and red 1600AD marker."
+    },
+    {
+      "file": "fig3_mid_atlantic_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A 10000BC-1600AD stacked area remains cleanly proportioned around ~40%/38%/22%; Panel B horizontal bars label 78k, 76k, and 44k cleanly above bottom-right legend."
+    },
+    {
+      "file": "fig4_mid_atlantic_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A log-log scatter tracks n=115 settlements from 2,9k downward; Panel B bars span Schultz-Funk (2,9k) to Cayadutta (1,1k) with European decimal labels and 3,5k axis bound."
+    }
+  ]
+}

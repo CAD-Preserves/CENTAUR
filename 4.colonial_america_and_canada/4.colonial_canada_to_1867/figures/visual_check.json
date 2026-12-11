@@ -1,0 +1,32 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "inspected_at": "2026-11-18T16:35:00Z",
+  "figures": [
+    {
+      "file": "fig1_colonial_canada_to_1867_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Albers colonial Canada and Greenland map (12 sub-regions, 12-item 4-column bottom legend) with seven non-crossing leader callouts (York Upper Canada 44,8k, Kingston 13,7k, Montréal 90,3k, Québec 51,1k, Saint John City 27,3k, Halifax 25k, St. John's 27,5k) cleanly spaced."
+    },
+    {
+      "file": "fig2_colonial_canada_to_1867_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Dual-panel 1763AD to 1867AD population curves reaching ~1,54M for Upper Canada/Canada West and ~1,13M for Lower Canada in Panel A (0-1,6M y-axis) alongside the aggregate ~330k to ~3,64M +/-8% trajectory in Panel B, with an unoccluded 8-item bottom legend."
+    },
+    {
+      "file": "fig3_colonial_canada_to_1867_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Dual-panel regional composition view pairing 0-100% stacked colonial shares across 1763AD-1867AD in Panel A with descending comparative benchmark bars from Upper Canada (1,54M) and Lower Canada (1,12M) down to District of Assiniboia (18,5k) clear of the bottom-right legend."
+    },
+    {
+      "file": "fig4_colonial_canada_to_1867_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Two-panel settlement hierarchy displaying n=1.149 log-log rank-size points (ticks 100 to 100k, zero scientific notation) in Panel A and 15 top settlement bars from Montréal (90,3k), Québec (51,1k) and York Upper Canada (44,8k) down to Charlottetown City (6,7k) with crisp bar labels in Panel B."
+    }
+  ]
+}

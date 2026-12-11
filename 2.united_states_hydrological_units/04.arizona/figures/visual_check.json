@@ -1,0 +1,32 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "inspected_at": "2026-11-18T16:35:00Z",
+  "figures": [
+    {
+      "file": "fig1_arizona_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Crisp HU 15 vector sub-regions cover Salt-Verde-Gila, Little Colorado, Santa Cruz, and Lower Colorado; 7 non-colliding callouts show S-Kiukchu'k (3,2k), Pueblo Grande (3,1k), Sivan Vah'ki (2,6k), Orayvi (2,1k), Hawikku (1,6k), Homol'ovi (1,4k), Los Morteros-Poin... (1,4k)."
+    },
+    {
+      "file": "fig2_arizona_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A captures Hohokam Classic peak (~65k in Salt-Verde-Gila) and late-1400sAD drop; Panel B shows aggregate peaking ~157k then descending to ~76k by 1600AD inside +/-8% band with clear legend."
+    },
+    {
+      "file": "fig3_arizona_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A stacked shares reflect Salt-Verde-Gila growing from ~25% to ~44% peak before post-1450AD shift; Panel B paired bars label peaks 65k, 49k, 28,5k, and 16,4k cleanly against 0-80k x-ticks."
+    },
+    {
+      "file": "fig4_arizona_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A rank-size curve (n=588) shows wide plateau at 1,1k settlements; Panel B ranks S-Kiukchu'k (3,2k), Pueblo Grande (3,1k), Sivan Vah'ki (2,6k), Orayvi (2,1k) down to Apache Creek Pueblo (1,1k)."
+    }
+  ]
+}

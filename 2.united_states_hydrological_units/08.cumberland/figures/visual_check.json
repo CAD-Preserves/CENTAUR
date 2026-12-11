@@ -1,0 +1,32 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "inspected_at": "2026-11-18T16:35:00Z",
+  "figures": [
+    {
+      "file": "fig1_cumberland_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Clean vector map of Upper East, Middle, and Lower Tennessee-Cumberland basins; 7 widely spaced badges show Kincaid Mounds (2,4k), Hiwassee Island Town (1,3k), Toqua Dallas Town (1,2k), Jonathan Creek Pa... (1,1k), Savannah Mound Town (1,1k), Shiloh Indian Mounds (1,1k), Muscle Shoals Town (1k)."
+    },
+    {
+      "file": "fig2_cumberland_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A shows Upper East Tennessee (~68,5k) and Middle Tennessee (~64,5k) tracking closely through Mississippian peak before 1500s collapse; Panel B aggregate peaks ~157k and falls to ~65k at 1600AD."
+    },
+    {
+      "file": "fig3_cumberland_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A area chart displays Upper East Tennessee rising to ~58% share by 1600AD as middle/lower basins contract; Panel B paired bars mark peaks 68,5k, 64,5k, and 24,5k inside 0-80k axis limits."
+    },
+    {
+      "file": "fig4_cumberland_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A log-log rank-size scatter (ticks 1 to 100 and 50 to 2k with zero scientific notation) covers n=90 settlements from 50 to 2,4k; Panel B bars rank Kincaid Mounds (2,4k), Hiwassee Island Town (1,3k), Hiwassee Island (1,2k) down to Link Duck River Town (800)."
+    }
+  ]
+}

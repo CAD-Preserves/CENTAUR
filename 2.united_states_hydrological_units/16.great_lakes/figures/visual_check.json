@@ -1,0 +1,32 @@
+{
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "inspected_at": "2026-11-18T16:35:00Z",
+  "figures": [
+    {
+      "file": "fig1_great_lakes_spatial.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Three Great Lakes watershed zones around 40°N/80°W with 7 separated callouts including Lake Winnebago (1,4k), Ganondagan (2,6k), and Genoa Fort (980); 3-item bottom legend."
+    },
+    {
+      "file": "fig2_great_lakes_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A rises smoothly to 1500AD peaks around 88k, 54k, and 22k before a slight 1600AD dip; Panel B aggregate peaks at 164k within +/-8% envelope across 10000BC-1600AD; crisp 4-sided boxed spines."
+    },
+    {
+      "file": "fig3_great_lakes_shares.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A stacked area highlights Saginaw-Huron share near 50% by 1600AD; Panel B horizontal grouped bars label 88k, 54k, and 22k cleanly clear of bottom-right legend."
+    },
+    {
+      "file": "fig4_great_lakes_settlements.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A log-log distribution spans n=105 settlements from 2,6k down below 100; Panel B ranks Ganondagan (2,6k) to Nichols Pond (950) with European decimals and ticks to 3k."
+    }
+  ]
+}
