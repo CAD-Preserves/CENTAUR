@@ -1,130 +1,130 @@
 {
-  "generated_at_gmt0": "2026-12-08T23:06:34.534Z",
+  "generated_at_gmt0": "2026-12-12T04:14:23.828Z",
   "mass_conservation_passed": true,
   "sample_years": {
     "1600": {
       "active_units": 2,
-      "max_unit_rel_err": 7.686e-16,
+      "max_unit_rel_err": 3.399e-15,
       "scaled_units_by_level": {
         "adm1": 2,
         "adm2": 0,
         "adm3": 0,
         "legacy": 0
       },
-      "total_actual_pop": 198853,
-      "total_target_pop": 198853
+      "total_actual_pop": 189815,
+      "total_target_pop": 189815
     },
     "1700": {
-      "active_units": 13,
-      "max_unit_rel_err": 5.945e-15,
+      "active_units": 12,
+      "max_unit_rel_err": 1.514e-15,
       "scaled_units_by_level": {
-        "adm1": 6,
+        "adm1": 5,
         "adm2": 0,
         "adm3": 7,
         "legacy": 0
       },
-      "total_actual_pop": 508064,
-      "total_target_pop": 508064
+      "total_actual_pop": 175480,
+      "total_target_pop": 175480
     },
     "1750": {
-      "active_units": 21,
-      "max_unit_rel_err": 1.503e-15,
+      "active_units": 20,
+      "max_unit_rel_err": 5.489e-15,
       "scaled_units_by_level": {
-        "adm1": 7,
+        "adm1": 6,
         "adm2": 5,
         "adm3": 9,
         "legacy": 0
       },
-      "total_actual_pop": 527287,
-      "total_target_pop": 527287
+      "total_actual_pop": 154969,
+      "total_target_pop": 154969
     },
     "1790": {
       "active_units": 332,
-      "max_unit_rel_err": 4.167e-15,
+      "max_unit_rel_err": 2.458e-15,
       "scaled_units_by_level": {
         "adm1": 29,
         "adm2": 283,
         "adm3": 20,
         "legacy": 0
       },
-      "total_actual_pop": 9141833,
-      "total_target_pop": 9141833
+      "total_actual_pop": 9129707,
+      "total_target_pop": 9129707
     },
     "1800": {
       "active_units": 455,
-      "max_unit_rel_err": 3.952e-15,
+      "max_unit_rel_err": 2.416e-15,
       "scaled_units_by_level": {
         "adm1": 36,
         "adm2": 396,
         "adm3": 23,
         "legacy": 0
       },
-      "total_actual_pop": 12356680,
-      "total_target_pop": 12356680
+      "total_actual_pop": 11998424,
+      "total_target_pop": 11998424
     },
     "1820": {
-      "active_units": 834,
-      "max_unit_rel_err": 3.814e-15,
+      "active_units": 832,
+      "max_unit_rel_err": 2.537e-15,
       "scaled_units_by_level": {
-        "adm1": 44,
-        "adm2": 759,
-        "adm3": 31,
+        "adm1": 41,
+        "adm2": 761,
+        "adm3": 30,
         "legacy": 0
       },
-      "total_actual_pop": 21502843,
-      "total_target_pop": 21502843
+      "total_actual_pop": 21058366,
+      "total_target_pop": 21058366
     },
     "1850": {
-      "active_units": 1764,
-      "max_unit_rel_err": 3.143e-15,
+      "active_units": 1741,
+      "max_unit_rel_err": 2.976e-15,
       "scaled_units_by_level": {
-        "adm1": 46,
-        "adm2": 1668,
-        "adm3": 50,
+        "adm1": 44,
+        "adm2": 1648,
+        "adm3": 49,
         "legacy": 0
       },
-      "total_actual_pop": 51887200,
-      "total_target_pop": 51887200
+      "total_actual_pop": 50900450,
+      "total_target_pop": 50900450
     },
     "1900": {
-      "active_units": 5305,
-      "max_unit_rel_err": 5.029e-15,
+      "active_units": 5217,
+      "max_unit_rel_err": 3.582e-15,
       "scaled_units_by_level": {
         "adm1": 76,
-        "adm2": 2958,
-        "adm3": 2271,
+        "adm2": 2919,
+        "adm3": 2222,
         "legacy": 0
       },
-      "total_actual_pop": 165976576,
-      "total_target_pop": 165976576
+      "total_actual_pop": 165309216,
+      "total_target_pop": 165309216
     },
     "1955": {
-      "active_units": 7034,
-      "max_unit_rel_err": 3.8e-15,
+      "active_units": 7121,
+      "max_unit_rel_err": 6.785e-15,
       "scaled_units_by_level": {
         "adm1": 70,
-        "adm2": 3254,
-        "adm3": 3710,
+        "adm2": 3251,
+        "adm3": 3800,
         "legacy": 0
       },
-      "total_actual_pop": 372360192,
-      "total_target_pop": 372360192
+      "total_actual_pop": 365758068,
+      "total_target_pop": 365758068
     },
     "1970": {
-      "active_units": 5984,
-      "max_unit_rel_err": 4.981e-15,
+      "active_units": 6058,
+      "max_unit_rel_err": 8.568e-15,
       "scaled_units_by_level": {
         "adm1": 70,
-        "adm2": 3280,
-        "adm3": 2634,
+        "adm2": 3273,
+        "adm3": 2715,
         "legacy": 0
       },
-      "total_actual_pop": 454609640,
-      "total_target_pop": 454609640
+      "total_actual_pop": 440820293,
+      "total_target_pop": 440820293
     }
   },
   "scaling_mode": "discrete_scanline",
   "scaling_order": "chapter_then_topdown_normalised_adm1_to_adm3",
-  "worst_unit_rel_err": 9.774e-15,
+  "worst_unit_rel_err": 9.918e-15,
   "years_scaled": 51
 }
