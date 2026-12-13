@@ -350,6 +350,9 @@ let { ViscountUrbanMask } = require(path.resolve(__dirname, "../../../../../3.da
       let valid_indices = mask_data.valid_indices;
       let b_px = (cfg.kriging_config.bermuda_pixel) ?
         mask_data.pixel_to_valid_idx[cfg.kriging_config.bermuda_pixel.row*grid_w + cfg.kriging_config.bermuda_pixel.col] : -1;
+      let hu_ctx = bundle._hu_ctx || ViscountHUResidualKriging.A_buildHUAdmixtureAndSettlementContext(mask_data, bio_covs, cfg);
+      let t0_arr = (hu_ctx && hu_ctx.t0_arr) ? hu_ctx.t0_arr : null;
+      let t1_arr = (hu_ctx && hu_ctx.t1_arr) ? hu_ctx.t1_arr : null;
 
       //Function body
       fs.mkdirSync(out_dir, { recursive: true });
@@ -434,7 +437,26 @@ let { ViscountUrbanMask } = require(path.resolve(__dirname, "../../../../../3.da
             for (let i = 0; i < n_valid; i++) out_field[i] *= sc;
           }
 
-          //Continuous 1871..1974 boreal/Indigenous & satellite rural bridge (zero 1920->1930 drop or 1955->1960 jump)
+          //Continuous 1871..1974 per-HU kriged Indigenous refugia & satellite rural bridge (zero 1870->1880 or 1920->1930 drop)
+          let hu_ref_sum = 0;
+          let hu_cur_sum = 0;
+          let w_krig_hu = new Float32Array(n_valid);
+
+          for (let i = 0; i < n_valid; i++) {
+            if (!t0_arr || !t1_arr || !pop_1870_ref) continue;
+            let t0 = t0_arr[i];
+            let t1 = t1_arr[i];
+            if (t1 <= 1870 || !(pop_1870_ref[i] > 0)) continue;
+            let span = Math.max(1, t1 - t0);
+            let wk = (yr <= t0) ? 1.0 : ((yr >= t1) ? 0.0 : 0.5*(1 + Math.cos(Math.PI*(yr - t0)/span)));
+            w_krig_hu[i] = wk;
+            if (wk > 0.001) {
+              hu_ref_sum += pop_1870_ref[i];
+              if (out_field[i] > 0) hu_cur_sum += out_field[i];
+            }
+          }
+          let ref_scale = (hu_ref_sum > 0 && hu_cur_sum > 0) ? (hu_cur_sum/hu_ref_sum) : 1.0;
+
           let w_sat_full = Math.pow(Math.max(0, Math.min(1, (yr - 1870)/105.0)), 1.65);
           let w_sat_late = (yr >= 1951) ? Math.pow(Math.max(0, Math.min(1, (yr - 1950)/25.0)), 1.35) : 0.0;
 
@@ -443,11 +465,21 @@ let { ViscountUrbanMask } = require(path.resolve(__dirname, "../../../../../3.da
             let r_v = out_field[i];
             let g_v = ghsl_1975_rur ? ghsl_1975_rur[i] : 0;
             let p70 = pop_1870_ref ? pop_1870_ref[i] : 0;
+            let wk = w_krig_hu[i];
 
+            if (wk > 0.001 && p70 > 0) {
+              let r_target = (w_sat_late > 0 && g_v > 0 && r_v > 0) ? ((1.0 - w_sat_late)*r_v + w_sat_late*g_v) : r_v;
+              let v_hu = wk*(p70*ref_scale) + (1.0 - wk)*r_target;
+
+              if (v_hu >= 1e-4) {
+                out_field[i] = v_hu;
+                continue;
+              }
+            }
             if (r_v > 0) {
               if (w_sat_late > 0 && g_v > 0) out_field[i] = (1.0 - w_sat_late)*r_v + w_sat_late*g_v;
             } else if (hab_mask && hab_mask[i] === 1 && p70 > 0) {
-              let v_bridge = (1.0 - w_sat_full)*0.35*p70 + w_sat_full*g_v;
+              let v_bridge = (1.0 - w_sat_full)*p70 + w_sat_full*g_v;
 
               if (v_bridge >= 1e-4) out_field[i] = v_bridge;
             } else if (g_v > 0 && yr >= 1920) {

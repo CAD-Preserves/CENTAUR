@@ -1,7 +1,7 @@
 {
   "schema_version": "4.0_adm123_attestation",
   "region": "CENTAUR",
-  "updated_at_utc": "2026-12-07T08:05:05Z",
+  "updated_at_utc": "2026-12-12T14:56:14Z",
   "entries": [
     {
       "polity": "Indigenous North America & Pre-Contact Greenland",
@@ -15,7 +15,7 @@
         "Íslendingabók / Landnámabók (Norse Greenland)",
         "Richter (1992) & Tanner (1987)"
       ],
-      "notes": "Norse Greenland (986-1545), Cahokia (1000-1300), and Haudenosaunee/Powhatan polities attested at ADM1 where archaeologically/historically bounded; continent-wide indigenous ADM2/ADM3 divisions are unattested and NOT fabricated."
+      "notes": "Missions (1728-1781), Inspectorates (1782-1950), and Statbank Greenland BEXSTC Landsdele/Municipalities (1977-2026) attested at ADM1; Pituffik assigned Outside Municipalities (961) and Northeast Greenland National Park marked unenumerated_boundaries_only; pre-1977 Landsdele synthetic splits removed."
     },
     {
       "polity": "Spanish Northern New Spain, French Louisiana & New France",
@@ -64,7 +64,7 @@
     {
       "polity": "United States (Modern 50 States + DC)",
       "year_start": 2000,
-      "year_end": 2026,
+      "year_end": 2025,
       "adm1_status": "ATTESTED",
       "adm2_status": "ATTESTED",
       "adm3_status": "ATTESTED",
@@ -72,7 +72,7 @@
         "U.S. Census Bureau Cartographic Boundary COUSUBs (2019, 2020, 2024)",
         "Census 2000/2010/2020 & Subcounty PopEst"
       ],
-      "notes": "Full nationwide ADM1 states, ADM2 counties/CT Planning Regions/AK boroughs, and ADM3 Minor Civil Divisions & Census County Divisions (~35,500 units)."
+      "notes": "Full nationwide ADM1 states, ADM2 counties/CT Planning Regions/AK boroughs (2000-2025 via Vintage 2025 PEP), and ADM3 Minor Civil Divisions (2000-2024 via Subcounty PopEst) & decennial CCDs (2000, 2010, 2020, with interior intercensal log-interpolation 2001/2005/2015). Post-2024 CCDs, county residual apportionments, and 2025-2026 subcounty extrapolations are unenumerated_boundaries_only."
     },
     {
       "polity": "British North America / Canada (Pre-Confederation & Modern Provinces/Territories)",
@@ -86,7 +86,7 @@
         "Statistics Canada 17100155",
         "LC 1825 / UC 1828 / Maritime Colonial Censuses"
       ],
-      "notes": "Lower/Upper Canada & Maritime counties at ADM2 (1759-1850), full CDs (1851-2026); CSDs at ADM3 attested for QC/ON 1851+, NB/NS 1871+, and nationwide 1881-2026 (Rupert's Land/High Arctic territories un-subdivided until 1881/1951)."
+      "notes": "Lower/Upper Canada & Maritime counties at ADM2 (1765-1850, unenumerated where unattested pre-Confederation), full CDs from Borealis UNI-CEN (1881-2021) & StatCan Table 17-10-0155-01 (2001-2025); CSDs at ADM3 attested from Borealis UNI-CEN (1861-2001) & StatCan Table 17-10-0155-01 (2001-2025). Year 2026 CDs/CSDs remain unenumerated_boundaries_only."
     },
     {
       "polity": "Newfoundland and Labrador (Pre-Confederation)",
@@ -126,7 +126,7 @@
         "Natural Earth 10m & geoBoundaries (2009-2026)",
         "Statbank Greenland BEXSTC (1977-2026)"
       ],
-      "notes": "Missions (1728-1781), Inspectorates (1782-1950), Landsdele (1951-2008), and Municipalities (2009-2026) attested at ADM1. Pre-2009 18 municipal counts harvested statistically in subadmin_adm_enumerations.json; historical municipal polygon boundaries remain undigitised."
+      "notes": "Missions (1728-1781), Inspectorates (1782-1950), and Statbank Greenland BEXSTC Landsdele/Municipalities (1977-2026) attested at ADM1; Pituffik assigned Outside Municipalities (961) and Northeast Greenland National Park marked unenumerated_boundaries_only; pre-1977 Landsdele synthetic splits removed."
     }
   ]
 }

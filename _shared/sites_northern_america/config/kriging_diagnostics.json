@@ -3,205 +3,205 @@
   "adm2_coverage_ratio": 0.6547,
   "domestic_catchments": 4277,
   "domestic_site_count_unique_sum": 275073.45000000024,
-  "generated_at_gmt0": "2026-12-07T23:28:45.224Z",
+  "generated_at_gmt0": "2026-12-13T07:10:14.995Z",
   "kriged_raster_stats": {
     "palaeoindian_early_archaic": {
-      "active_cells": 136937,
+      "active_cells": 136927,
       "filename": "01_palaeoindian_early_archaic_h1.png",
-      "max_value": 0.253056,
-      "mean_value": 0.020314,
-      "p50_value": 0.017377,
-      "p90_value": 0.037217,
-      "p99_value": 0.084403,
-      "valid_mask_cells": 551448
+      "max_value": 0.244182,
+      "mean_value": 0.020315,
+      "p50_value": 0.017417,
+      "p90_value": 0.037349,
+      "p99_value": 0.083558,
+      "valid_mask_cells": 455194
     },
     "middle_archaic": {
-      "active_cells": 154090,
+      "active_cells": 154254,
       "filename": "02_middle_archaic_h2.png",
-      "max_value": 0.555098,
-      "mean_value": 0.035189,
-      "p50_value": 0.027035,
-      "p90_value": 0.067567,
-      "p99_value": 0.164444,
-      "valid_mask_cells": 551448
+      "max_value": 0.55237,
+      "mean_value": 0.035151,
+      "p50_value": 0.027148,
+      "p90_value": 0.067993,
+      "p99_value": 0.163775,
+      "valid_mask_cells": 455194
     },
     "late_archaic": {
-      "active_cells": 168832,
+      "active_cells": 168836,
       "filename": "03_late_archaic_h3.png",
-      "max_value": 1.5065,
-      "mean_value": 0.060753,
-      "p50_value": 0.045038,
-      "p90_value": 0.128938,
-      "p99_value": 0.286403,
-      "valid_mask_cells": 551448
+      "max_value": 1.430054,
+      "mean_value": 0.060752,
+      "p50_value": 0.044959,
+      "p90_value": 0.129372,
+      "p99_value": 0.289175,
+      "valid_mask_cells": 455194
     },
     "early_woodland_formative": {
-      "active_cells": 169974,
+      "active_cells": 170494,
       "filename": "04_early_woodland_formative_h4.png",
-      "max_value": 5.450498,
-      "mean_value": 0.062584,
-      "p50_value": 0.04214,
-      "p90_value": 0.139362,
-      "p99_value": 0.343623,
-      "valid_mask_cells": 551448
+      "max_value": 2.61651,
+      "mean_value": 0.062393,
+      "p50_value": 0.040958,
+      "p90_value": 0.141747,
+      "p99_value": 0.343621,
+      "valid_mask_cells": 455194
     },
     "middle_woodland_hopewell": {
-      "active_cells": 172506,
+      "active_cells": 172112,
       "filename": "05_middle_woodland_hopewell_h5.png",
-      "max_value": 15.719995,
-      "mean_value": 0.13893,
-      "p50_value": 0.086894,
-      "p90_value": 0.318329,
-      "p99_value": 0.826877,
-      "valid_mask_cells": 551448
+      "max_value": 5.026375,
+      "mean_value": 0.139248,
+      "p50_value": 0.086075,
+      "p90_value": 0.321293,
+      "p99_value": 0.840283,
+      "valid_mask_cells": 455194
     },
     "late_woodland_dorset": {
-      "active_cells": 170421,
+      "active_cells": 170947,
       "filename": "06_late_woodland_dorset_h6.png",
-      "max_value": 22.017141,
-      "mean_value": 0.174183,
-      "p50_value": 0.106853,
-      "p90_value": 0.39994,
-      "p99_value": 1.10111,
-      "valid_mask_cells": 551448
+      "max_value": 15.768885,
+      "mean_value": 0.173648,
+      "p50_value": 0.100334,
+      "p90_value": 0.408942,
+      "p99_value": 1.159941,
+      "valid_mask_cells": 455194
     },
     "early_mississippian_pueblo_ii": {
-      "active_cells": 169311,
+      "active_cells": 169418,
       "filename": "07_early_mississippian_pueblo_ii_h7.png",
-      "max_value": 18.860506,
-      "mean_value": 0.243287,
-      "p50_value": 0.128467,
-      "p90_value": 0.586243,
-      "p99_value": 1.78002,
-      "valid_mask_cells": 551448
+      "max_value": 21.885736,
+      "mean_value": 0.243133,
+      "p50_value": 0.130422,
+      "p90_value": 0.58397,
+      "p99_value": 1.765528,
+      "valid_mask_cells": 455194
     },
     "middle_mississippian_pueblo_iii": {
-      "active_cells": 171434,
+      "active_cells": 171697,
       "filename": "08_middle_mississippian_pueblo_iii_h8.png",
-      "max_value": 19.891016,
-      "mean_value": 0.292915,
-      "p50_value": 0.145386,
-      "p90_value": 0.708486,
-      "p99_value": 2.259719,
-      "valid_mask_cells": 551448
+      "max_value": 21.618114,
+      "mean_value": 0.292467,
+      "p50_value": 0.143925,
+      "p90_value": 0.707246,
+      "p99_value": 2.294153,
+      "valid_mask_cells": 455194
     },
     "late_precontact_thule_oneota": {
-      "active_cells": 172812,
+      "active_cells": 172599,
       "filename": "09_late_precontact_thule_oneota_h9.png",
-      "max_value": 36.358128,
-      "mean_value": 0.316851,
-      "p50_value": 0.144149,
-      "p90_value": 0.770307,
-      "p99_value": 2.642695,
-      "valid_mask_cells": 551448
+      "max_value": 33.898396,
+      "mean_value": 0.317242,
+      "p50_value": 0.146579,
+      "p90_value": 0.768074,
+      "p99_value": 2.635923,
+      "valid_mask_cells": 455194
     },
     "protohistoric_contact_horizon": {
-      "active_cells": 172370,
+      "active_cells": 173077,
       "filename": "10_protohistoric_contact_horizon_h10.png",
-      "max_value": 21.146921,
-      "mean_value": 0.267805,
-      "p50_value": 0.115474,
-      "p90_value": 0.650867,
-      "p99_value": 2.329659,
-      "valid_mask_cells": 551448
+      "max_value": 23.28336,
+      "mean_value": 0.266711,
+      "p50_value": 0.112782,
+      "p90_value": 0.642121,
+      "p99_value": 2.386309,
+      "valid_mask_cells": 455194
     }
   },
   "median_voronoi_radius_km": 29.61,
   "p90_voronoi_radius_km": 35.92,
-  "raw_tau1_dimensionless": 1.5912,
+  "raw_tau1_dimensionless": 1.5904,
   "residual_kriging_wls_betas": {
     "palaeoindian_early_archaic": {
-      "beta_0_hab": 0.3103,
-      "beta_1_nat": 0.0777,
-      "beta_2_eco": 0.0671,
-      "beta_3_fluvial": 0.1104,
-      "beta_4_coastal": 0.1119
+      "beta_0_hab": 0.31,
+      "beta_1_nat": 0.0768,
+      "beta_2_eco": 0.0672,
+      "beta_3_fluvial": 0.1102,
+      "beta_4_coastal": 0.1108
     },
     "middle_archaic": {
-      "beta_0_hab": 0.2973,
-      "beta_1_nat": 0.0659,
-      "beta_2_eco": 0.061,
+      "beta_0_hab": 0.2976,
+      "beta_1_nat": 0.0651,
+      "beta_2_eco": 0.0615,
       "beta_3_fluvial": 0.1059,
-      "beta_4_coastal": 0.1109
+      "beta_4_coastal": 0.1097
     },
     "late_archaic": {
-      "beta_0_hab": 0.2868,
-      "beta_1_nat": 0.0523,
+      "beta_0_hab": 0.2861,
+      "beta_1_nat": 0.0509,
       "beta_2_eco": 0.0573,
-      "beta_3_fluvial": 0.1029,
-      "beta_4_coastal": 0.1103
+      "beta_3_fluvial": 0.1026,
+      "beta_4_coastal": 0.1089
     },
     "early_woodland_formative": {
-      "beta_0_hab": 0.2666,
-      "beta_1_nat": 0.0328,
-      "beta_2_eco": 0.047,
-      "beta_3_fluvial": 0.0972,
-      "beta_4_coastal": 0.1086
+      "beta_0_hab": 0.2755,
+      "beta_1_nat": 0.04,
+      "beta_2_eco": 0.0523,
+      "beta_3_fluvial": 0.0995,
+      "beta_4_coastal": 0.1082
     },
     "middle_woodland_hopewell": {
-      "beta_0_hab": 0.2719,
-      "beta_1_nat": 0.0331,
-      "beta_2_eco": 0.0478,
-      "beta_3_fluvial": 0.0973,
-      "beta_4_coastal": 0.1092
+      "beta_0_hab": 0.2739,
+      "beta_1_nat": 0.0339,
+      "beta_2_eco": 0.0497,
+      "beta_3_fluvial": 0.0978,
+      "beta_4_coastal": 0.1083
     },
     "late_woodland_dorset": {
-      "beta_0_hab": 0.2552,
-      "beta_1_nat": 0.0159,
-      "beta_2_eco": 0.0392,
-      "beta_3_fluvial": 0.092,
-      "beta_4_coastal": 0.108
+      "beta_0_hab": 0.2598,
+      "beta_1_nat": 0.0148,
+      "beta_2_eco": 0.0417,
+      "beta_3_fluvial": 0.0929,
+      "beta_4_coastal": 0.1073
     },
     "early_mississippian_pueblo_ii": {
-      "beta_0_hab": 0.2538,
-      "beta_1_nat": 0.0119,
+      "beta_0_hab": 0.2516,
+      "beta_1_nat": 0.01,
       "beta_2_eco": 0.0353,
-      "beta_3_fluvial": 0.0916,
-      "beta_4_coastal": 0.1085
+      "beta_3_fluvial": 0.0908,
+      "beta_4_coastal": 0.107
     },
     "middle_mississippian_pueblo_iii": {
-      "beta_0_hab": 0.234,
+      "beta_0_hab": 0.2276,
       "beta_1_nat": 0.01,
-      "beta_2_eco": 0.0251,
-      "beta_3_fluvial": 0.0864,
-      "beta_4_coastal": 0.1075
+      "beta_2_eco": 0.0231,
+      "beta_3_fluvial": 0.0845,
+      "beta_4_coastal": 0.1059
     },
     "late_precontact_thule_oneota": {
-      "beta_0_hab": 0.217,
+      "beta_0_hab": 0.2111,
       "beta_1_nat": 0.01,
-      "beta_2_eco": 0.0172,
-      "beta_3_fluvial": 0.0821,
-      "beta_4_coastal": 0.1068
+      "beta_2_eco": 0.0155,
+      "beta_3_fluvial": 0.0803,
+      "beta_4_coastal": 0.1052
     },
     "protohistoric_contact_horizon": {
-      "beta_0_hab": 0.199,
+      "beta_0_hab": 0.1933,
       "beta_1_nat": 0.01,
-      "beta_2_eco": 0.0114,
-      "beta_3_fluvial": 0.0768,
-      "beta_4_coastal": 0.1058
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.0752,
+      "beta_4_coastal": 0.1041
     }
   },
   "tau1_dimensionless": 1.35,
   "tau2_dimensionless": 2.9025,
   "urban_mask_applied": true,
   "urban_mask_buffer_radius": 3,
-  "valid_cells": 551448,
+  "valid_cells": 455194,
   "variogram_models": {
     "palaeoindian_early_archaic": {
       "c0_nugget": 0.000009,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 47.24,
+      "effective_short_range_km": 47.22,
       "empirical_gammas": [
         0.000032,
         0.000032,
-        0.000199,
         0.000198,
+        0.000197,
+        0.00021,
         0.000212,
-        0.000214,
+        0.000218,
         0.000219,
-        0.000221,
-        0.000224
+        0.000222
       ],
       "empirical_u_lags": [
         0.85,
@@ -217,13 +217,13 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.5957,
+      "raw_tau1_dimensionless": 1.5948,
       "residual_kriging_wls_betas": {
-        "beta_0_hab": 0.3103,
-        "beta_1_nat": 0.0777,
-        "beta_2_eco": 0.0671,
-        "beta_3_fluvial": 0.1104,
-        "beta_4_coastal": 0.1119
+        "beta_0_hab": 0.31,
+        "beta_1_nat": 0.0768,
+        "beta_2_eco": 0.0672,
+        "beta_3_fluvial": 0.1102,
+        "beta_4_coastal": 0.1108
       },
       "residual_r2": 0.9991,
       "tau1_dimensionless": 1.35,
@@ -237,13 +237,13 @@
       "empirical_gammas": [
         0.000032,
         0.000032,
-        0.000317,
+        0.000316,
         0.000325,
-        0.000337,
-        0.000341,
-        0.000361,
-        0.000365,
-        0.000372
+        0.000336,
+        0.00034,
+        0.00036,
+        0.000364,
+        0.000371
       ],
       "empirical_u_lags": [
         0.85,
@@ -261,11 +261,11 @@
       "raw_nugget_to_sill_ratio": 0,
       "raw_tau1_dimensionless": 1.6129,
       "residual_kriging_wls_betas": {
-        "beta_0_hab": 0.2973,
-        "beta_1_nat": 0.0659,
-        "beta_2_eco": 0.061,
+        "beta_0_hab": 0.2976,
+        "beta_1_nat": 0.0651,
+        "beta_2_eco": 0.0615,
         "beta_3_fluvial": 0.1059,
-        "beta_4_coastal": 0.1109
+        "beta_4_coastal": 0.1097
       },
       "residual_r2": 0.9991,
       "tau1_dimensionless": 1.35,
@@ -279,13 +279,13 @@
       "empirical_gammas": [
         0.000084,
         0.000084,
-        0.000488,
-        0.000494,
-        0.000515,
-        0.000524,
-        0.000548,
-        0.000562,
-        0.00057
+        0.000486,
+        0.000492,
+        0.000512,
+        0.000522,
+        0.000546,
+        0.000559,
+        0.000568
       ],
       "empirical_u_lags": [
         0.85,
@@ -301,13 +301,13 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.5931,
+      "raw_tau1_dimensionless": 1.593,
       "residual_kriging_wls_betas": {
-        "beta_0_hab": 0.2868,
-        "beta_1_nat": 0.0523,
+        "beta_0_hab": 0.2861,
+        "beta_1_nat": 0.0509,
         "beta_2_eco": 0.0573,
-        "beta_3_fluvial": 0.1029,
-        "beta_4_coastal": 0.1103
+        "beta_3_fluvial": 0.1026,
+        "beta_4_coastal": 0.1089
       },
       "residual_r2": 0.9991,
       "tau1_dimensionless": 1.35,
@@ -317,17 +317,17 @@
       "c0_nugget": 0.00003,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 46.56,
+      "effective_short_range_km": 46.55,
       "empirical_gammas": [
         0.000134,
         0.000134,
+        0.000528,
         0.000532,
-        0.000536,
-        0.000565,
-        0.00058,
-        0.000599,
-        0.000614,
-        0.000623
+        0.000561,
+        0.000576,
+        0.000595,
+        0.00061,
+        0.000619
       ],
       "empirical_u_lags": [
         0.85,
@@ -343,33 +343,33 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.5725,
+      "raw_tau1_dimensionless": 1.5722,
       "residual_kriging_wls_betas": {
-        "beta_0_hab": 0.2666,
-        "beta_1_nat": 0.0328,
-        "beta_2_eco": 0.047,
-        "beta_3_fluvial": 0.0972,
-        "beta_4_coastal": 0.1086
+        "beta_0_hab": 0.2755,
+        "beta_1_nat": 0.04,
+        "beta_2_eco": 0.0523,
+        "beta_3_fluvial": 0.0995,
+        "beta_4_coastal": 0.1082
       },
       "residual_r2": 0.9991,
       "tau1_dimensionless": 1.35,
       "tau2_dimensionless": 2.9025
     },
     "middle_woodland_hopewell": {
-      "c0_nugget": 0.000065,
+      "c0_nugget": 0.000064,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 46.93,
+      "effective_short_range_km": 46.91,
       "empirical_gammas": [
         0.000305,
         0.000305,
-        0.000982,
-        0.001057,
-        0.001121,
-        0.001168,
-        0.001245,
-        0.001328,
-        0.001383
+        0.000977,
+        0.001056,
+        0.001114,
+        0.001162,
+        0.001237,
+        0.00132,
+        0.001373
       ],
       "empirical_u_lags": [
         0.85,
@@ -385,33 +385,33 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.5852,
+      "raw_tau1_dimensionless": 1.5843,
       "residual_kriging_wls_betas": {
-        "beta_0_hab": 0.2719,
-        "beta_1_nat": 0.0331,
-        "beta_2_eco": 0.0478,
-        "beta_3_fluvial": 0.0973,
-        "beta_4_coastal": 0.1092
+        "beta_0_hab": 0.2739,
+        "beta_1_nat": 0.0339,
+        "beta_2_eco": 0.0497,
+        "beta_3_fluvial": 0.0978,
+        "beta_4_coastal": 0.1083
       },
       "residual_r2": 0.9992,
       "tau1_dimensionless": 1.35,
       "tau2_dimensionless": 2.9025
     },
     "late_woodland_dorset": {
-      "c0_nugget": 0.000077,
+      "c0_nugget": 0.000076,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 46.89,
+      "effective_short_range_km": 46.87,
       "empirical_gammas": [
         0.000376,
         0.000376,
-        0.001125,
-        0.001234,
-        0.001294,
-        0.001373,
-        0.001453,
-        0.00157,
-        0.001632
+        0.001122,
+        0.001232,
+        0.001289,
+        0.001368,
+        0.001446,
+        0.001563,
+        0.001624
       ],
       "empirical_u_lags": [
         0.85,
@@ -427,13 +427,13 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.5837,
+      "raw_tau1_dimensionless": 1.5829,
       "residual_kriging_wls_betas": {
-        "beta_0_hab": 0.2552,
-        "beta_1_nat": 0.0159,
-        "beta_2_eco": 0.0392,
-        "beta_3_fluvial": 0.092,
-        "beta_4_coastal": 0.108
+        "beta_0_hab": 0.2598,
+        "beta_1_nat": 0.0148,
+        "beta_2_eco": 0.0417,
+        "beta_3_fluvial": 0.0929,
+        "beta_4_coastal": 0.1073
       },
       "residual_r2": 0.9992,
       "tau1_dimensionless": 1.35,
@@ -443,17 +443,17 @@
       "c0_nugget": 0.000102,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 46.2,
+      "effective_short_range_km": 46.15,
       "empirical_gammas": [
-        0.00072,
-        0.00072,
-        0.001587,
-        0.001772,
-        0.001916,
-        0.002054,
-        0.002163,
-        0.002307,
-        0.0024
+        0.000722,
+        0.000722,
+        0.001586,
+        0.001773,
+        0.001911,
+        0.002048,
+        0.002156,
+        0.002302,
+        0.002393
       ],
       "empirical_u_lags": [
         0.85,
@@ -469,13 +469,13 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.5603,
+      "raw_tau1_dimensionless": 1.5586,
       "residual_kriging_wls_betas": {
-        "beta_0_hab": 0.2538,
-        "beta_1_nat": 0.0119,
+        "beta_0_hab": 0.2516,
+        "beta_1_nat": 0.01,
         "beta_2_eco": 0.0353,
-        "beta_3_fluvial": 0.0916,
-        "beta_4_coastal": 0.1085
+        "beta_3_fluvial": 0.0908,
+        "beta_4_coastal": 0.107
       },
       "residual_r2": 0.9992,
       "tau1_dimensionless": 1.35,
@@ -485,17 +485,17 @@
       "c0_nugget": 0.000125,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 47.13,
+      "effective_short_range_km": 47.09,
       "empirical_gammas": [
-        0.000845,
-        0.000845,
-        0.001993,
-        0.002326,
-        0.0025,
-        0.002699,
-        0.002803,
-        0.002978,
-        0.00312
+        0.000847,
+        0.000847,
+        0.001991,
+        0.002323,
+        0.002496,
+        0.002692,
+        0.002794,
+        0.00297,
+        0.003111
       ],
       "empirical_u_lags": [
         0.85,
@@ -511,33 +511,33 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.5918,
+      "raw_tau1_dimensionless": 1.5904,
       "residual_kriging_wls_betas": {
-        "beta_0_hab": 0.234,
+        "beta_0_hab": 0.2276,
         "beta_1_nat": 0.01,
-        "beta_2_eco": 0.0251,
-        "beta_3_fluvial": 0.0864,
-        "beta_4_coastal": 0.1075
+        "beta_2_eco": 0.0231,
+        "beta_3_fluvial": 0.0845,
+        "beta_4_coastal": 0.1059
       },
       "residual_r2": 0.9992,
       "tau1_dimensionless": 1.35,
       "tau2_dimensionless": 2.9025
     },
     "late_precontact_thule_oneota": {
-      "c0_nugget": 0.000139,
+      "c0_nugget": 0.000138,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 46.71,
+      "effective_short_range_km": 46.63,
       "empirical_gammas": [
         0.00102,
         0.00102,
-        0.002321,
-        0.00265,
-        0.002872,
-        0.003096,
-        0.003201,
-        0.003376,
-        0.003546
+        0.002307,
+        0.002629,
+        0.002849,
+        0.003066,
+        0.003172,
+        0.00335,
+        0.00352
       ],
       "empirical_u_lags": [
         0.85,
@@ -553,33 +553,33 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.5775,
+      "raw_tau1_dimensionless": 1.5749,
       "residual_kriging_wls_betas": {
-        "beta_0_hab": 0.217,
+        "beta_0_hab": 0.2111,
         "beta_1_nat": 0.01,
-        "beta_2_eco": 0.0172,
-        "beta_3_fluvial": 0.0821,
-        "beta_4_coastal": 0.1068
+        "beta_2_eco": 0.0155,
+        "beta_3_fluvial": 0.0803,
+        "beta_4_coastal": 0.1052
       },
       "residual_r2": 0.9992,
       "tau1_dimensionless": 1.35,
       "tau2_dimensionless": 2.9025
     },
     "protohistoric_contact_horizon": {
-      "c0_nugget": 0.000122,
+      "c0_nugget": 0.00012,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 47.83,
+      "effective_short_range_km": 47.78,
       "empirical_gammas": [
         0.00056,
         0.00056,
-        0.001979,
-        0.002246,
-        0.002386,
-        0.002556,
-        0.002614,
-        0.002782,
-        0.002922
+        0.001955,
+        0.002221,
+        0.002358,
+        0.002518,
+        0.002576,
+        0.002744,
+        0.002887
       ],
       "empirical_u_lags": [
         0.85,
@@ -595,13 +595,13 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.6153,
+      "raw_tau1_dimensionless": 1.6138,
       "residual_kriging_wls_betas": {
-        "beta_0_hab": 0.199,
+        "beta_0_hab": 0.1933,
         "beta_1_nat": 0.01,
-        "beta_2_eco": 0.0114,
-        "beta_3_fluvial": 0.0768,
-        "beta_4_coastal": 0.1058
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.0752,
+        "beta_4_coastal": 0.1041
       },
       "residual_r2": 0.9992,
       "tau1_dimensionless": 1.35,
